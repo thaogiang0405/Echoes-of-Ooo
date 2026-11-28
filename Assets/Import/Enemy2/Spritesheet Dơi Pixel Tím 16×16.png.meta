@@ -1,0 +1,764 @@
+fileFormatVersion: 2
+guid: 8b7604d3cf19f9b4abfc66ec888bf33d
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 663295859056871121
+    second: "Spritesheet D\u01A1i Pixel T\xEDm 16\xD716_0"
+  - first:
+      213: -7040407584708498889
+    second: "Spritesheet D\u01A1i Pixel T\xEDm 16\xD716_1"
+  - first:
+      213: -8060045263638423667
+    second: "Spritesheet D\u01A1i Pixel T\xEDm 16\xD716_2"
+  - first:
+      213: -3739248496402885851
+    second: "Spritesheet D\u01A1i Pixel T\xEDm 16\xD716_3"
+  - first:
+      213: -4413427712817340114
+    second: "Spritesheet D\u01A1i Pixel T\xEDm 16\xD716_4"
+  - first:
+      213: 694087476321753081
+    second: "Spritesheet D\u01A1i Pixel T\xEDm 16\xD716_5"
+  - first:
+      213: 5596566742841887215
+    second: "Spritesheet D\u01A1i Pixel T\xEDm 16\xD716_6"
+  - first:
+      213: -3882283317340891708
+    second: "Spritesheet D\u01A1i Pixel T\xEDm 16\xD716_7"
+  - first:
+      213: 1295832602313861327
+    second: "Spritesheet D\u01A1i Pixel T\xEDm 16\xD716_8"
+  - first:
+      213: -9152975513720537977
+    second: "Spritesheet D\u01A1i Pixel T\xEDm 16\xD716_9"
+  - first:
+      213: 7215789757691363547
+    second: "Spritesheet D\u01A1i Pixel T\xEDm 16\xD716_10"
+  - first:
+      213: -8888508228532640620
+    second: "Spritesheet D\u01A1i Pixel T\xEDm 16\xD716_11"
+  - first:
+      213: -66799073058616958
+    second: "Spritesheet D\u01A1i Pixel T\xEDm 16\xD716_12"
+  - first:
+      213: 1091140157216546846
+    second: "Spritesheet D\u01A1i Pixel T\xEDm 16\xD716_13"
+  - first:
+      213: 7925479781847736441
+    second: "Spritesheet D\u01A1i Pixel T\xEDm 16\xD716_14"
+  - first:
+      213: 1888059299615901239
+    second: "Spritesheet D\u01A1i Pixel T\xEDm 16\xD716_15"
+  - first:
+      213: -8483097513705048748
+    second: "Spritesheet D\u01A1i Pixel T\xEDm 16\xD716_16"
+  - first:
+      213: 7607633357111234984
+    second: "Spritesheet D\u01A1i Pixel T\xEDm 16\xD716_17"
+  - first:
+      213: -8595482312245395072
+    second: "Spritesheet D\u01A1i Pixel T\xEDm 16\xD716_18"
+  - first:
+      213: -6292299244096347882
+    second: "Spritesheet D\u01A1i Pixel T\xEDm 16\xD716_19"
+  - first:
+      213: 4318171546037909209
+    second: "Spritesheet D\u01A1i Pixel T\xEDm 16\xD716_20"
+  - first:
+      213: -3895381635531349028
+    second: "Spritesheet D\u01A1i Pixel T\xEDm 16\xD716_21"
+  - first:
+      213: -5872452693291179362
+    second: "Spritesheet D\u01A1i Pixel T\xEDm 16\xD716_22"
+  - first:
+      213: 3090401750501266724
+    second: "Spritesheet D\u01A1i Pixel T\xEDm 16\xD716_23"
+  - first:
+      213: -4725184496981656388
+    second: "Spritesheet D\u01A1i Pixel T\xEDm 16\xD716_24"
+  - first:
+      213: -4040212162946286130
+    second: "Spritesheet D\u01A1i Pixel T\xEDm 16\xD716_25"
+  - first:
+      213: 1702011605171800419
+    second: "Spritesheet D\u01A1i Pixel T\xEDm 16\xD716_26"
+  - first:
+      213: -2057632401446639036
+    second: "Spritesheet D\u01A1i Pixel T\xEDm 16\xD716_27"
+  - first:
+      213: -8204402126021534389
+    second: "Spritesheet D\u01A1i Pixel T\xEDm 16\xD716_28"
+  - first:
+      213: 5955473885447750879
+    second: "Spritesheet D\u01A1i Pixel T\xEDm 16\xD716_29"
+  - first:
+      213: -3919578971239265953
+    second: "Spritesheet D\u01A1i Pixel T\xEDm 16\xD716_30"
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 128
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: "Spritesheet D\u01A1i Pixel T\xEDm 16\xD716_0"
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 768
+        width: 266
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d6821cc110843900800000000000000
+      internalID: 663295859056871121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Spritesheet D\u01A1i Pixel T\xEDm 16\xD716_1"
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 768
+        width: 244
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73aeb777a927b4e90800000000000000
+      internalID: -7040407584708498889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Spritesheet D\u01A1i Pixel T\xEDm 16\xD716_2"
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 768
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8713436987f42090800000000000000
+      internalID: -8060045263638423667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Spritesheet D\u01A1i Pixel T\xEDm 16\xD716_3"
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 768
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5231efccd458b1cc0800000000000000
+      internalID: -3739248496402885851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Spritesheet D\u01A1i Pixel T\xEDm 16\xD716_4"
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 768
+        width: 247
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2168a7e0ea50c2c0800000000000000
+      internalID: -4413427712817340114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Spritesheet D\u01A1i Pixel T\xEDm 16\xD716_5"
+      rect:
+        serializedVersion: 2
+        x: 1271
+        y: 768
+        width: 264
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f7943dd1e4e1a900800000000000000
+      internalID: 694087476321753081
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Spritesheet D\u01A1i Pixel T\xEDm 16\xD716_6"
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 512
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe90bdcfccffaad40800000000000000
+      internalID: 5596566742841887215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Spritesheet D\u01A1i Pixel T\xEDm 16\xD716_7"
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 512
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c5987064eb5f1ac0800000000000000
+      internalID: -3882283317340891708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Spritesheet D\u01A1i Pixel T\xEDm 16\xD716_8"
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 512
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc8a94dd2e8bbf110800000000000000
+      internalID: 1295832602313861327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Spritesheet D\u01A1i Pixel T\xEDm 16\xD716_9"
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 512
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78cb6dac3491af080800000000000000
+      internalID: -9152975513720537977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Spritesheet D\u01A1i Pixel T\xEDm 16\xD716_10"
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 512
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd08811cd82a32460800000000000000
+      internalID: 7215789757691363547
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Spritesheet D\u01A1i Pixel T\xEDm 16\xD716_11"
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 512
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 494ec270cdca5a480800000000000000
+      internalID: -8888508228532640620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Spritesheet D\u01A1i Pixel T\xEDm 16\xD716_12"
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 256
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2890403d89ea21ff0800000000000000
+      internalID: -66799073058616958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Spritesheet D\u01A1i Pixel T\xEDm 16\xD716_13"
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 256
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e106e0f1132842f00800000000000000
+      internalID: 1091140157216546846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Spritesheet D\u01A1i Pixel T\xEDm 16\xD716_14"
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 256
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 970239fded5fcfd60800000000000000
+      internalID: 7925479781847736441
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Spritesheet D\u01A1i Pixel T\xEDm 16\xD716_15"
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 256
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7368a7cfdebb33a10800000000000000
+      internalID: 1888059299615901239
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Spritesheet D\u01A1i Pixel T\xEDm 16\xD716_16"
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 256
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4557c94b1cbf54a80800000000000000
+      internalID: -8483097513705048748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Spritesheet D\u01A1i Pixel T\xEDm 16\xD716_17"
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 256
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a117083b3eb39960800000000000000
+      internalID: 7607633357111234984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Spritesheet D\u01A1i Pixel T\xEDm 16\xD716_18"
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 081c579b066b6b880800000000000000
+      internalID: -8595482312245395072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Spritesheet D\u01A1i Pixel T\xEDm 16\xD716_19"
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 0
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 611ad2fec234da8a0800000000000000
+      internalID: -6292299244096347882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Spritesheet D\u01A1i Pixel T\xEDm 16\xD716_20"
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 0
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d6f9c8742a3deb30800000000000000
+      internalID: 4318171546037909209
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Spritesheet D\u01A1i Pixel T\xEDm 16\xD716_21"
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 0
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd3e2958a03d0f9c0800000000000000
+      internalID: -3895381635531349028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Spritesheet D\u01A1i Pixel T\xEDm 16\xD716_22"
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 0
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e92e718936bd08ea0800000000000000
+      internalID: -5872452693291179362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Spritesheet D\u01A1i Pixel T\xEDm 16\xD716_23"
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 0
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4259fd7b40053ea20800000000000000
+      internalID: 3090401750501266724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: a50c1d800aa65114b893b6ef0a329a4a
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":256.0,"y":256.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      "Spritesheet D\u01A1i Pixel T\xEDm 16\xD716_0": 663295859056871121
+      "Spritesheet D\u01A1i Pixel T\xEDm 16\xD716_1": -7040407584708498889
+      "Spritesheet D\u01A1i Pixel T\xEDm 16\xD716_10": 7215789757691363547
+      "Spritesheet D\u01A1i Pixel T\xEDm 16\xD716_11": -8888508228532640620
+      "Spritesheet D\u01A1i Pixel T\xEDm 16\xD716_12": -66799073058616958
+      "Spritesheet D\u01A1i Pixel T\xEDm 16\xD716_13": 1091140157216546846
+      "Spritesheet D\u01A1i Pixel T\xEDm 16\xD716_14": 7925479781847736441
+      "Spritesheet D\u01A1i Pixel T\xEDm 16\xD716_15": 1888059299615901239
+      "Spritesheet D\u01A1i Pixel T\xEDm 16\xD716_16": -8483097513705048748
+      "Spritesheet D\u01A1i Pixel T\xEDm 16\xD716_17": 7607633357111234984
+      "Spritesheet D\u01A1i Pixel T\xEDm 16\xD716_18": -8595482312245395072
+      "Spritesheet D\u01A1i Pixel T\xEDm 16\xD716_19": -6292299244096347882
+      "Spritesheet D\u01A1i Pixel T\xEDm 16\xD716_2": -8060045263638423667
+      "Spritesheet D\u01A1i Pixel T\xEDm 16\xD716_20": 4318171546037909209
+      "Spritesheet D\u01A1i Pixel T\xEDm 16\xD716_21": -3895381635531349028
+      "Spritesheet D\u01A1i Pixel T\xEDm 16\xD716_22": -5872452693291179362
+      "Spritesheet D\u01A1i Pixel T\xEDm 16\xD716_23": 3090401750501266724
+      "Spritesheet D\u01A1i Pixel T\xEDm 16\xD716_3": -3739248496402885851
+      "Spritesheet D\u01A1i Pixel T\xEDm 16\xD716_4": -4413427712817340114
+      "Spritesheet D\u01A1i Pixel T\xEDm 16\xD716_5": 694087476321753081
+      "Spritesheet D\u01A1i Pixel T\xEDm 16\xD716_6": 5596566742841887215
+      "Spritesheet D\u01A1i Pixel T\xEDm 16\xD716_7": -3882283317340891708
+      "Spritesheet D\u01A1i Pixel T\xEDm 16\xD716_8": 1295832602313861327
+      "Spritesheet D\u01A1i Pixel T\xEDm 16\xD716_9": -9152975513720537977
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

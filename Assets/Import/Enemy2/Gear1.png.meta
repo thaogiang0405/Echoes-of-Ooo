@@ -1,0 +1,1443 @@
+fileFormatVersion: 2
+guid: 6e007d54c5316274a80f1925d1bd0934
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7890917414287276027
+    second: Gear1_0
+  - first:
+      213: -4013838582825049783
+    second: Gear1_1
+  - first:
+      213: 996877560643282736
+    second: Gear1_2
+  - first:
+      213: 7065706606631983219
+    second: Gear1_3
+  - first:
+      213: 2387417127147454728
+    second: Gear1_4
+  - first:
+      213: -5225522499503088546
+    second: Gear1_5
+  - first:
+      213: 715877767777008469
+    second: Gear1_6
+  - first:
+      213: -4401864702249427998
+    second: Gear1_7
+  - first:
+      213: 1531004498293344502
+    second: Gear1_8
+  - first:
+      213: 7762062871488584281
+    second: Gear1_9
+  - first:
+      213: 3502344532704459899
+    second: Gear1_10
+  - first:
+      213: -1715853343526018772
+    second: Gear1_11
+  - first:
+      213: -3914686670213143480
+    second: Gear1_12
+  - first:
+      213: -3878386166417914288
+    second: Gear1_13
+  - first:
+      213: -105612650912568530
+    second: Gear1_14
+  - first:
+      213: -5805422635070012126
+    second: Gear1_15
+  - first:
+      213: 4707778722346097444
+    second: Gear1_16
+  - first:
+      213: -1068662777681998398
+    second: Gear1_17
+  - first:
+      213: -9085213870583278624
+    second: Gear1_18
+  - first:
+      213: -8597995908391166837
+    second: Gear1_19
+  - first:
+      213: -5392499134057799707
+    second: Gear1_20
+  - first:
+      213: 5303191144855971871
+    second: Gear1_21
+  - first:
+      213: -6814878428589778501
+    second: Gear1_22
+  - first:
+      213: 4200790065209584682
+    second: Gear1_23
+  - first:
+      213: -7828345428847089981
+    second: Gear1_24
+  - first:
+      213: -1592311709176631615
+    second: Gear1_25
+  - first:
+      213: 770665409000647297
+    second: Gear1_26
+  - first:
+      213: 8206993647839780903
+    second: Gear1_27
+  - first:
+      213: 8865713014097231216
+    second: Gear1_28
+  - first:
+      213: 7533772258977998980
+    second: Gear1_29
+  - first:
+      213: 8290043663311863503
+    second: Gear1_30
+  - first:
+      213: -6659262991621525691
+    second: Gear1_31
+  - first:
+      213: 773593997469606518
+    second: Gear1_32
+  - first:
+      213: 6871383291091516162
+    second: Gear1_33
+  - first:
+      213: 6642764440759750413
+    second: Gear1_34
+  - first:
+      213: -7533466157676306190
+    second: Gear1_35
+  - first:
+      213: -2611847128002009960
+    second: Gear1_36
+  - first:
+      213: 7972349683623917068
+    second: Gear1_37
+  - first:
+      213: -1626306845807441814
+    second: Gear1_38
+  - first:
+      213: 6243490191399135029
+    second: Gear1_39
+  - first:
+      213: -7830459713164445807
+    second: Gear1_40
+  - first:
+      213: -5014183766345979986
+    second: Gear1_41
+  - first:
+      213: 5154628988996295778
+    second: Gear1_42
+  - first:
+      213: -7029450118866493462
+    second: Gear1_43
+  - first:
+      213: 325151490732952009
+    second: Gear1_44
+  - first:
+      213: 4559960980850320124
+    second: Gear1_45
+  - first:
+      213: -5343204522419166119
+    second: Gear1_46
+  - first:
+      213: 6961970006941450556
+    second: Gear1_47
+  - first:
+      213: 3700203200395124380
+    second: Gear1_48
+  - first:
+      213: 1438819726287823606
+    second: Gear1_49
+  - first:
+      213: -6158415400720477379
+    second: Gear1_50
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 768
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Gear1_0
+      rect:
+        serializedVersion: 2
+        x: 285
+        y: 1078
+        width: 52
+        height: 126
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf77986949b228d60800000000000000
+      internalID: 7890917414287276027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gear1_1
+      rect:
+        serializedVersion: 2
+        x: 587
+        y: 1193
+        width: 17
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 941a4fc331bfb48c0800000000000000
+      internalID: -4013838582825049783
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gear1_2
+      rect:
+        serializedVersion: 2
+        x: 619
+        y: 1183
+        width: 31
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03763b61cde95dd00800000000000000
+      internalID: 996877560643282736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gear1_3
+      rect:
+        serializedVersion: 2
+        x: 649
+        y: 1191
+        width: 40
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3781e6719be6e0260800000000000000
+      internalID: 7065706606631983219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gear1_4
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 17
+        width: 1211
+        height: 1169
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 801ce426a3fc12120800000000000000
+      internalID: 2387417127147454728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gear1_5
+      rect:
+        serializedVersion: 2
+        x: 496
+        y: 1142
+        width: 20
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5c9e4309f63b77b0800000000000000
+      internalID: -5225522499503088546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gear1_6
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 1094
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55bb2f2790f4fe900800000000000000
+      internalID: 715877767777008469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gear1_7
+      rect:
+        serializedVersion: 2
+        x: 319
+        y: 1084
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2eb9719106f69e2c0800000000000000
+      internalID: -4401864702249427998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gear1_8
+      rect:
+        serializedVersion: 2
+        x: 394
+        y: 1078
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f8cc46ca783f3510800000000000000
+      internalID: 1531004498293344502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gear1_9
+      rect:
+        serializedVersion: 2
+        x: 304
+        y: 1060
+        width: 19
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95a53537e0368bb60800000000000000
+      internalID: 7762062871488584281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gear1_10
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 805
+        width: 100
+        height: 115
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7c71e8dbc3da9030800000000000000
+      internalID: 3502344532704459899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gear1_11
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 833
+        width: 27
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c21277c99701038e0800000000000000
+      internalID: -1715853343526018772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gear1_12
+      rect:
+        serializedVersion: 2
+        x: 1067
+        y: 851
+        width: 31
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8442dfed63d3ca9c0800000000000000
+      internalID: -3914686670213143480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gear1_13
+      rect:
+        serializedVersion: 2
+        x: 1091
+        y: 859
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0560fd884543d2ac0800000000000000
+      internalID: -3878386166417914288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gear1_14
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 807
+        width: 19
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2ba1928ad9c88ef0800000000000000
+      internalID: -105612650912568530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gear1_15
+      rect:
+        serializedVersion: 2
+        x: 182
+        y: 824
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 225c3a13fdefe6fa0800000000000000
+      internalID: -5805422635070012126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gear1_16
+      rect:
+        serializedVersion: 2
+        x: 1085
+        y: 827
+        width: 13
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42bd49a1ec3655140800000000000000
+      internalID: 4707778722346097444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gear1_17
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 740
+        width: 11
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2cd059f9dd85b21f0800000000000000
+      internalID: -1068662777681998398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gear1_18
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 710
+        width: 19
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e39e67ce16dae180800000000000000
+      internalID: -9085213870583278624
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gear1_19
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 696
+        width: 17
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8c15148648cda880800000000000000
+      internalID: -8597995908391166837
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gear1_20
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 578
+        width: 58
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ef12e6bb9ef925b0800000000000000
+      internalID: -5392499134057799707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gear1_21
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 680
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f18232daf38b89940800000000000000
+      internalID: 5303191144855971871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gear1_22
+      rect:
+        serializedVersion: 2
+        x: 1141
+        y: 666
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb91f6c0d20bc61a0800000000000000
+      internalID: -6814878428589778501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gear1_23
+      rect:
+        serializedVersion: 2
+        x: 1147
+        y: 664
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2caeccbe443c4a30800000000000000
+      internalID: 4200790065209584682
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gear1_24
+      rect:
+        serializedVersion: 2
+        x: 1165
+        y: 628
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c6248e0f412c5390800000000000000
+      internalID: -7828345428847089981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gear1_25
+      rect:
+        serializedVersion: 2
+        x: 1169
+        y: 621
+        width: 22
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1cee4dadfe8f6e9e0800000000000000
+      internalID: -1592311709176631615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gear1_26
+      rect:
+        serializedVersion: 2
+        x: 1165
+        y: 599
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18a2a283b14f1ba00800000000000000
+      internalID: 770665409000647297
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gear1_27
+      rect:
+        serializedVersion: 2
+        x: 1174
+        y: 602
+        width: 7
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 720a06d7d3915e170800000000000000
+      internalID: 8206993647839780903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gear1_28
+      rect:
+        serializedVersion: 2
+        x: 1180
+        y: 602
+        width: 9
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07db2d58307590b70800000000000000
+      internalID: 8865713014097231216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gear1_29
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 578
+        width: 21
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 488631334f55d8860800000000000000
+      internalID: 7533772258977998980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gear1_30
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 564
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fce7e2c0ac62c0370800000000000000
+      internalID: 8290043663311863503
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gear1_31
+      rect:
+        serializedVersion: 2
+        x: 1139
+        y: 548
+        width: 20
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54f6e76679b8593a0800000000000000
+      internalID: -6659262991621525691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gear1_32
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 505
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 672ec8b54ab5cba00800000000000000
+      internalID: 773593997469606518
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gear1_33
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 497
+        width: 27
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20b701572be0c5f50800000000000000
+      internalID: 6871383291091516162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gear1_34
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 375
+        width: 49
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0fc4126017df2c50800000000000000
+      internalID: 6642764440759750413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gear1_35
+      rect:
+        serializedVersion: 2
+        x: 185
+        y: 417
+        width: 7
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f0e6409170c37790800000000000000
+      internalID: -7533466157676306190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gear1_36
+      rect:
+        serializedVersion: 2
+        x: 1063
+        y: 419
+        width: 17
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 894e0df00ead0cbd0800000000000000
+      internalID: -2611847128002009960
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gear1_37
+      rect:
+        serializedVersion: 2
+        x: 183
+        y: 323
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c06f9954cc973ae60800000000000000
+      internalID: 7972349683623917068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gear1_38
+      rect:
+        serializedVersion: 2
+        x: 311
+        y: 184
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a688cdf4a823e69e0800000000000000
+      internalID: -1626306845807441814
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gear1_39
+      rect:
+        serializedVersion: 2
+        x: 834
+        y: 181
+        width: 23
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5372bf8ef3555a650800000000000000
+      internalID: 6243490191399135029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gear1_40
+      rect:
+        serializedVersion: 2
+        x: 888
+        y: 190
+        width: 10
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19773d0e06e945390800000000000000
+      internalID: -7830459713164445807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gear1_41
+      rect:
+        serializedVersion: 2
+        x: 356
+        y: 158
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea7ea684e6a0a6ab0800000000000000
+      internalID: -5014183766345979986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gear1_42
+      rect:
+        serializedVersion: 2
+        x: 776
+        y: 166
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26c1e0e41cbe88740800000000000000
+      internalID: 5154628988996295778
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gear1_43
+      rect:
+        serializedVersion: 2
+        x: 780
+        y: 162
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aef92aa4c50627e90800000000000000
+      internalID: -7029450118866493462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gear1_44
+      rect:
+        serializedVersion: 2
+        x: 794
+        y: 168
+        width: 15
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c9835fde8b238400800000000000000
+      internalID: 325151490732952009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gear1_45
+      rect:
+        serializedVersion: 2
+        x: 834
+        y: 167
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf2a9353a5c384f30800000000000000
+      internalID: 4559960980850320124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gear1_46
+      rect:
+        serializedVersion: 2
+        x: 860
+        y: 160
+        width: 25
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 954e1fedbcf19d5b0800000000000000
+      internalID: -5343204522419166119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gear1_47
+      rect:
+        serializedVersion: 2
+        x: 509
+        y: 65
+        width: 91
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c314ba0d5d2ed9060800000000000000
+      internalID: 6961970006941450556
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gear1_48
+      rect:
+        serializedVersion: 2
+        x: 675
+        y: 97
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9e905cc433c95330800000000000000
+      internalID: 3700203200395124380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gear1_49
+      rect:
+        serializedVersion: 2
+        x: 731
+        y: 97
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f2e539fae6b7f310800000000000000
+      internalID: 1438819726287823606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gear1_50
+      rect:
+        serializedVersion: 2
+        x: 884
+        y: 47
+        width: 7
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d33d2cc52d9e88aa0800000000000000
+      internalID: -6158415400720477379
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Gear1_0: 7890917414287276027
+      Gear1_1: -4013838582825049783
+      Gear1_10: 3502344532704459899
+      Gear1_11: -1715853343526018772
+      Gear1_12: -3914686670213143480
+      Gear1_13: -3878386166417914288
+      Gear1_14: -105612650912568530
+      Gear1_15: -5805422635070012126
+      Gear1_16: 4707778722346097444
+      Gear1_17: -1068662777681998398
+      Gear1_18: -9085213870583278624
+      Gear1_19: -8597995908391166837
+      Gear1_2: 996877560643282736
+      Gear1_20: -5392499134057799707
+      Gear1_21: 5303191144855971871
+      Gear1_22: -6814878428589778501
+      Gear1_23: 4200790065209584682
+      Gear1_24: -7828345428847089981
+      Gear1_25: -1592311709176631615
+      Gear1_26: 770665409000647297
+      Gear1_27: 8206993647839780903
+      Gear1_28: 8865713014097231216
+      Gear1_29: 7533772258977998980
+      Gear1_3: 7065706606631983219
+      Gear1_30: 8290043663311863503
+      Gear1_31: -6659262991621525691
+      Gear1_32: 773593997469606518
+      Gear1_33: 6871383291091516162
+      Gear1_34: 6642764440759750413
+      Gear1_35: -7533466157676306190
+      Gear1_36: -2611847128002009960
+      Gear1_37: 7972349683623917068
+      Gear1_38: -1626306845807441814
+      Gear1_39: 6243490191399135029
+      Gear1_4: 2387417127147454728
+      Gear1_40: -7830459713164445807
+      Gear1_41: -5014183766345979986
+      Gear1_42: 5154628988996295778
+      Gear1_43: -7029450118866493462
+      Gear1_44: 325151490732952009
+      Gear1_45: 4559960980850320124
+      Gear1_46: -5343204522419166119
+      Gear1_47: 6961970006941450556
+      Gear1_48: 3700203200395124380
+      Gear1_49: 1438819726287823606
+      Gear1_5: -5225522499503088546
+      Gear1_50: -6158415400720477379
+      Gear1_6: 715877767777008469
+      Gear1_7: -4401864702249427998
+      Gear1_8: 1531004498293344502
+      Gear1_9: 7762062871488584281
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,466 @@
+
+using System.Collections;
+using UnityEngine;
+
+[RequireComponent(typeof(Rigidbody2D))]
+public class BatAI : MonoBehaviour
+{
+    [Header("Player")]
+    [SerializeField] private Transform player;
+
+    [Header("Patrol")]
+    [SerializeField] private float patrolRange = 2f;
+    [SerializeField] private float patrolSpeed = 1.2f;
+    [SerializeField] private float hoverHeight = 0.25f;
+    [SerializeField] private float hoverSpeed = 2f;
+
+    [Header("Chase")]
+    [SerializeField] private float detectionRange = 4f;
+    [SerializeField] private float loseRange = 8f;
+    [SerializeField] private float loseDelay = 3f;
+    [SerializeField] private float chaseSpeed = 2.5f;
+
+    [Header("Flying Height")]
+    [SerializeField] private float chaseHeight = 1.1f;
+    [SerializeField] private float minGroundClearance = 0.7f;
+    [SerializeField] private LayerMask groundLayer;
+
+    [Header("Attack")]
+    [SerializeField] private GameObject attackHitbox;
+    [SerializeField] private float attackRange = 0.8f;
+    [SerializeField] private float attackCooldown = 1.5f;
+    [SerializeField] private float attackHitDelay = 0.1f;
+    [SerializeField] private float hitboxDuration = 0.3f;
+    [SerializeField] private float attackDuration = 0.5f;
+
+    [Header("Health")]
+    [SerializeField] private int maxHealth = 30;
+    [SerializeField] private float deathDuration = 1f;
+
+    [Header("Debug")]
+    [SerializeField] private bool showDebug = true;
+
+    private Rigidbody2D rb;
+    private Animator animator;
+    private SpriteRenderer spriteRenderer;
+
+    private Vector2 homePosition;
+    private int currentHealth;
+
+    private float nextAttackTime;
+    private float nextDebugTime;
+    private float lostPlayerTimer;
+
+    private bool isAttacking;
+    private bool isChasing;
+    private bool isDead;
+
+    private Coroutine attackRoutine;
+
+    private void Awake()
+    {
+        rb = GetComponent<Rigidbody2D>();
+        animator = GetComponent<Animator>();
+        spriteRenderer = GetComponent<SpriteRenderer>();
+
+        rb.bodyType = RigidbodyType2D.Kinematic;
+        rb.gravityScale = 0f;
+
+        if (attackHitbox != null)
+        {
+            attackHitbox.SetActive(false);
+        }
+        else
+        {
+            Debug.LogWarning(
+                "BAT: Chua gan AttackHitbox!",
+                this
+            );
+        }
+    }
+
+    private void Start()
+    {
+        homePosition = rb.position;
+        currentHealth = maxHealth;
+
+        if (showDebug)
+        {
+            Debug.Log("BAT AI DA CHAY!", this);
+        }
+
+        if (player == null)
+        {
+            Debug.LogError(
+                "BAT: Chua gan Player trong Inspector!",
+                this
+            );
+        }
+
+        if (groundLayer.value == 0)
+        {
+            Debug.LogWarning(
+                "BAT: Chua chon Ground Layer!",
+                this
+            );
+        }
+    }
+
+    private void FixedUpdate()
+    {
+        if (isDead || isAttacking)
+            return;
+
+        if (player == null)
+        {
+            Patrol();
+            return;
+        }
+
+        Vector2 playerPosition = player.position;
+
+        // Khoang cach phat hien Player
+        float distance = Vector2.Distance(
+            rb.position,
+            playerPosition
+        );
+
+        // Vi tri Bat can bay den
+        Vector2 attackTarget = new Vector2(
+            playerPosition.x,
+            playerPosition.y + chaseHeight
+        );
+
+        // Khoang cach den vi tri tan cong tren cao
+        float distanceToAttack = Vector2.Distance(
+            rb.position,
+            attackTarget
+        );
+
+        // Debug moi giay
+        if (showDebug && Time.time >= nextDebugTime)
+        {
+            nextDebugTime = Time.time + 1f;
+
+            Debug.Log(
+                $"BAT | Distance: {distance:F2}" +
+                $" | AttackDistance: {distanceToAttack:F2}" +
+                $" | Chasing: {isChasing}" +
+                $" | LoseTimer: {lostPlayerTimer:F1}",
+                this
+            );
+        }
+
+        // PHAT HIEN PLAYER
+        if (!isChasing)
+        {
+            if (distance <= detectionRange)
+            {
+                isChasing = true;
+                lostPlayerTimer = 0f;
+
+                if (showDebug)
+                {
+                    Debug.Log(
+                        "BAT: DA PHAT HIEN PLAYER!",
+                        this
+                    );
+                }
+            }
+        }
+        // MAT DAU SAU MOT KHOANG THOI GIAN
+        else
+        {
+            if (distance > loseRange)
+            {
+                lostPlayerTimer += Time.fixedDeltaTime;
+
+                if (lostPlayerTimer >= loseDelay)
+                {
+                    isChasing = false;
+                    lostPlayerTimer = 0f;
+
+                    if (showDebug)
+                    {
+                        Debug.Log(
+                            "BAT: MAT DAU PLAYER!",
+                            this
+                        );
+                    }
+                }
+            }
+            else
+            {
+                lostPlayerTimer = 0f;
+            }
+        }
+
+        // DUOI THEO VA TAN CONG
+        if (isChasing)
+        {
+            if (distanceToAttack <= attackRange)
+            {
+                if (Time.time >= nextAttackTime)
+                {
+                    attackRoutine = StartCoroutine(Attack());
+                }
+
+                return;
+            }
+
+            MoveTowards(
+                attackTarget,
+                chaseSpeed
+            );
+        }
+        else
+        {
+            Patrol();
+        }
+    }
+
+    private void Patrol()
+    {
+        float targetX = homePosition.x +
+            Mathf.Sin(Time.time * patrolSpeed) *
+            patrolRange;
+
+        float targetY = homePosition.y +
+            Mathf.Sin(Time.time * hoverSpeed) *
+            hoverHeight;
+
+        MoveTowards(
+            new Vector2(targetX, targetY),
+            patrolSpeed
+        );
+    }
+
+    private void MoveTowards(Vector2 target, float speed)
+    {
+        Vector2 nextPosition = Vector2.MoveTowards(
+            rb.position,
+            target,
+            speed * Time.fixedDeltaTime
+        );
+
+        // GIU KHOANG CACH VOI MAT DAT
+        if (groundLayer.value != 0)
+        {
+            RaycastHit2D groundHit = Physics2D.Raycast(
+                nextPosition,
+                Vector2.down,
+                minGroundClearance,
+                groundLayer
+            );
+
+            if (groundHit.collider != null)
+            {
+                nextPosition.y +=
+                    minGroundClearance - groundHit.distance;
+            }
+        }
+
+        rb.MovePosition(nextPosition);
+
+        // Xoay mat theo Player
+        float direction = target.x - rb.position.x;
+
+        if (spriteRenderer != null &&
+            Mathf.Abs(direction) > 0.05f)
+        {
+            spriteRenderer.flipX = direction < 0f;
+        }
+    }
+
+    private IEnumerator Attack()
+    {
+        isAttacking = true;
+
+        nextAttackTime = Time.time +
+            Mathf.Max(attackCooldown, attackDuration);
+
+        if (showDebug)
+        {
+            Debug.Log(
+                "BAT: BAT DAU ATTACK!",
+                this
+            );
+        }
+
+        // Phat animation Attack
+        if (animator != null)
+        {
+            animator.SetTrigger("Attack");
+        }
+
+        // Doi den luc gay sat thuong
+        yield return new WaitForSeconds(
+            Mathf.Max(0f, attackHitDelay)
+        );
+
+        // Bat AttackHitbox
+        if (!isDead && attackHitbox != null)
+        {
+            attackHitbox.SetActive(true);
+
+            if (showDebug)
+            {
+                Debug.Log(
+                    "BAT: ATTACK HITBOX DA BAT!",
+                    this
+                );
+            }
+        }
+
+        // Thoi gian Hitbox hoat dong
+        yield return new WaitForSeconds(
+            Mathf.Max(0.02f, hitboxDuration)
+        );
+
+        // Tat AttackHitbox
+        if (attackHitbox != null)
+        {
+            attackHitbox.SetActive(false);
+
+            if (showDebug)
+            {
+                Debug.Log(
+                    "BAT: ATTACK HITBOX DA TAT!",
+                    this
+                );
+            }
+        }
+
+        float remaining = Mathf.Max(
+            0f,
+            attackDuration -
+            attackHitDelay -
+            hitboxDuration
+        );
+
+        yield return new WaitForSeconds(remaining);
+
+        isAttacking = false;
+        attackRoutine = null;
+    }
+
+    public void TakeDamage(int damage)
+    {
+        if (isDead || damage <= 0)
+            return;
+
+        currentHealth -= damage;
+
+        if (showDebug)
+        {
+            Debug.Log(
+                $"BAT NHAN SAT THUONG: {damage}" +
+                $" | HP: {currentHealth}",
+                this
+            );
+        }
+
+        if (currentHealth <= 0)
+        {
+            Die();
+        }
+        else if (animator != null)
+        {
+            animator.SetTrigger("Hurt");
+        }
+    }
+
+    private void Die()
+    {
+        if (isDead)
+            return;
+
+        isDead = true;
+        isChasing = false;
+
+        if (attackRoutine != null)
+        {
+            StopCoroutine(attackRoutine);
+            attackRoutine = null;
+        }
+
+        if (attackHitbox != null)
+        {
+            attackHitbox.SetActive(false);
+        }
+
+        if (animator != null)
+        {
+            animator.ResetTrigger("Attack");
+            animator.ResetTrigger("Hurt");
+            animator.SetTrigger("Die");
+        }
+
+        if (showDebug)
+        {
+            Debug.Log("BAT DA CHET!", this);
+        }
+
+        Destroy(gameObject, deathDuration);
+    }
+
+    private void OnDisable()
+    {
+        if (attackHitbox != null)
+        {
+            attackHitbox.SetActive(false);
+        }
+    }
+
+    private void OnDrawGizmosSelected()
+    {
+        Vector3 home = Application.isPlaying
+            ? (Vector3)homePosition
+            : transform.position;
+
+        // Vung tuan tra
+        Gizmos.color = Color.green;
+
+        Gizmos.DrawWireCube(
+            home,
+            new Vector3(
+                patrolRange * 2f,
+                hoverHeight * 2f + 0.5f,
+                0f
+            )
+        );
+
+        // Vung phat hien
+        Gizmos.color = Color.yellow;
+
+        Gizmos.DrawWireSphere(
+            transform.position,
+            detectionRange
+        );
+
+        // Vung tan cong
+        Gizmos.color = Color.red;
+
+        Gizmos.DrawWireSphere(
+            transform.position,
+            attackRange
+        );
+
+        // Vi tri tan cong mong muon
+        if (player != null)
+        {
+            Gizmos.color = Color.cyan;
+
+            Vector3 attackTarget = new Vector3(
+                player.position.x,
+                player.position.y + chaseHeight,
+                0f
+            );
+
+            Gizmos.DrawWireSphere(
+                attackTarget,
+                0.15f
+            );
+        }
+    }
+}
