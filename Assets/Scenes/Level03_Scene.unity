@@ -6666,8 +6666,9 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::EclipseQueenAI
   player: {fileID: 1009147324}
-  detectionRange: 8
-  slashRange: 2.5
+  detectionRange: 16
+  slashRange: 3.5
+  slashHeightTolerance: 2
   attackCooldown: 1.2
 --- !u!1 &594903121
 GameObject:

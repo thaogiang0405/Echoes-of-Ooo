@@ -21,9 +21,7 @@ public class EclipseQueenMagic : MonoBehaviour
             spawnPosition.y = bossCollider.bounds.min.y + playerCollider.bounds.size.y;
         }
 
-        // CastPoint's side sets the firing direction, independent of the player's position.
-        float angle = castPoint.position.x < transform.position.x ? 180f : 0f;
-        Quaternion rotation = Quaternion.Euler(0f, angle, 0f);
-        Instantiate(projectilePrefab, spawnPosition, rotation);
+        float angle = transform.localScale.x < 0f ? 180f : 0f;
+        Instantiate(projectilePrefab, spawnPosition, Quaternion.Euler(0f, angle, 0f));
     }
 }
