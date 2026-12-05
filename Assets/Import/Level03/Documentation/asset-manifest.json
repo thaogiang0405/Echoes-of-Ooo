@@ -1,0 +1,994 @@
+[
+  {
+    "path": "Assets/Import/Level03/Art/Tiles/Castle_TileSheet_64px.png",
+    "width": 512,
+    "height": 448,
+    "ppu": 64,
+    "pivot": "center",
+    "category": "Tiles",
+    "sprite_count": 51
+  },
+  {
+    "path": "Assets/Import/Level03/Art/TerrainModules/Wall_With_Arch.png",
+    "width": 256,
+    "height": 192,
+    "ppu": 64,
+    "pivot": "bottom",
+    "source": "01_Castle_Terrain.png",
+    "category": "TerrainModules",
+    "sourceRect": [
+      34,
+      27,
+      435,
+      311
+    ]
+  },
+  {
+    "path": "Assets/Import/Level03/Art/TerrainModules/Wall_Long.png",
+    "width": 320,
+    "height": 192,
+    "ppu": 64,
+    "pivot": "bottom",
+    "source": "01_Castle_Terrain.png",
+    "category": "TerrainModules",
+    "sourceRect": [
+      474,
+      48,
+      940,
+      311
+    ]
+  },
+  {
+    "path": "Assets/Import/Level03/Art/TerrainModules/Floor_Straight.png",
+    "width": 256,
+    "height": 64,
+    "ppu": 64,
+    "pivot": "bottom",
+    "source": "01_Castle_Terrain.png",
+    "category": "TerrainModules",
+    "sourceRect": [
+      0,
+      506,
+      628,
+      627
+    ]
+  },
+  {
+    "path": "Assets/Import/Level03/Art/TerrainModules/Platform_Decorated.png",
+    "width": 256,
+    "height": 64,
+    "ppu": 64,
+    "pivot": "bottom",
+    "source": "01_Castle_Terrain.png",
+    "category": "TerrainModules",
+    "sourceRect": [
+      630,
+      477,
+      1254,
+      626
+    ]
+  },
+  {
+    "path": "Assets/Import/Level03/Art/TerrainModules/Bridge.png",
+    "width": 256,
+    "height": 64,
+    "ppu": 64,
+    "pivot": "bottom",
+    "source": "01_Castle_Terrain.png",
+    "category": "TerrainModules",
+    "sourceRect": [
+      950,
+      668,
+      1254,
+      755
+    ]
+  },
+  {
+    "path": "Assets/Import/Level03/Art/TerrainModules/Stairs_Up.png",
+    "width": 192,
+    "height": 64,
+    "ppu": 64,
+    "pivot": "bottom",
+    "source": "01_Castle_Terrain.png",
+    "category": "TerrainModules",
+    "sourceRect": [
+      0,
+      796,
+      466,
+      948
+    ]
+  },
+  {
+    "path": "Assets/Import/Level03/Art/TerrainModules/Stone_Ramp.png",
+    "width": 192,
+    "height": 64,
+    "ppu": 64,
+    "pivot": "bottom",
+    "source": "01_Castle_Terrain.png",
+    "category": "TerrainModules",
+    "sourceRect": [
+      465,
+      822,
+      937,
+      948
+    ]
+  },
+  {
+    "path": "Assets/Import/Level03/Art/TerrainModules/Battlement.png",
+    "width": 192,
+    "height": 64,
+    "ppu": 64,
+    "pivot": "bottom",
+    "source": "01_Castle_Terrain.png",
+    "category": "TerrainModules",
+    "sourceRect": [
+      22,
+      971,
+      450,
+      1093
+    ]
+  },
+  {
+    "path": "Assets/Import/Level03/Art/Props/Column.png",
+    "width": 128,
+    "height": 256,
+    "ppu": 64,
+    "pivot": "bottom",
+    "source": "02_Castle_Props.png",
+    "category": "Props",
+    "cell": 0
+  },
+  {
+    "path": "Assets/Import/Level03/Art/Props/Column_Broken.png",
+    "width": 128,
+    "height": 192,
+    "ppu": 64,
+    "pivot": "bottom",
+    "source": "02_Castle_Props.png",
+    "category": "Props",
+    "cell": 1
+  },
+  {
+    "path": "Assets/Import/Level03/Art/Props/Window_Large.png",
+    "width": 128,
+    "height": 256,
+    "ppu": 64,
+    "pivot": "bottom",
+    "source": "02_Castle_Props.png",
+    "category": "Props",
+    "cell": 2
+  },
+  {
+    "path": "Assets/Import/Level03/Art/Props/Window_Small.png",
+    "width": 64,
+    "height": 128,
+    "ppu": 64,
+    "pivot": "bottom",
+    "source": "02_Castle_Props.png",
+    "category": "Props",
+    "cell": 3
+  },
+  {
+    "path": "Assets/Import/Level03/Art/Props/Gate_Closed.png",
+    "width": 256,
+    "height": 384,
+    "ppu": 64,
+    "pivot": "bottom",
+    "source": "02_Castle_Props.png",
+    "category": "Props",
+    "cell": 4
+  },
+  {
+    "path": "Assets/Import/Level03/Art/Props/Gate_Open.png",
+    "width": 256,
+    "height": 384,
+    "ppu": 64,
+    "pivot": "bottom",
+    "source": "02_Castle_Props.png",
+    "category": "Props",
+    "cell": 5
+  },
+  {
+    "path": "Assets/Import/Level03/Art/Props/BossDoor_Closed.png",
+    "width": 256,
+    "height": 384,
+    "ppu": 64,
+    "pivot": "bottom",
+    "source": "02_Castle_Props.png",
+    "category": "Props",
+    "cell": 6
+  },
+  {
+    "path": "Assets/Import/Level03/Art/Props/BossDoor_Open.png",
+    "width": 256,
+    "height": 384,
+    "ppu": 64,
+    "pivot": "bottom",
+    "source": "02_Castle_Props.png",
+    "category": "Props",
+    "cell": 7
+  },
+  {
+    "path": "Assets/Import/Level03/Art/Props/Banner.png",
+    "width": 128,
+    "height": 256,
+    "ppu": 64,
+    "pivot": "bottom",
+    "source": "02_Castle_Props.png",
+    "category": "Props",
+    "cell": 8
+  },
+  {
+    "path": "Assets/Import/Level03/Art/Props/Statue.png",
+    "width": 128,
+    "height": 256,
+    "ppu": 64,
+    "pivot": "bottom",
+    "source": "02_Castle_Props.png",
+    "category": "Props",
+    "cell": 9
+  },
+  {
+    "path": "Assets/Import/Level03/Art/Props/Throne.png",
+    "width": 256,
+    "height": 320,
+    "ppu": 64,
+    "pivot": "bottom",
+    "source": "02_Castle_Props.png",
+    "category": "Props",
+    "cell": 10
+  },
+  {
+    "path": "Assets/Import/Level03/Art/Props/Chandelier.png",
+    "width": 256,
+    "height": 192,
+    "ppu": 64,
+    "pivot": "bottom",
+    "source": "02_Castle_Props.png",
+    "category": "Props",
+    "cell": 11
+  },
+  {
+    "path": "Assets/Import/Level03/Art/Props/Torch.png",
+    "width": 64,
+    "height": 128,
+    "ppu": 64,
+    "pivot": "bottom",
+    "source": "02_Castle_Props.png",
+    "category": "Props",
+    "cell": 12
+  },
+  {
+    "path": "Assets/Import/Level03/Art/Props/Candles.png",
+    "width": 64,
+    "height": 64,
+    "ppu": 64,
+    "pivot": "bottom",
+    "source": "02_Castle_Props.png",
+    "category": "Props",
+    "cell": 13
+  },
+  {
+    "path": "Assets/Import/Level03/Art/Props/Bookcase.png",
+    "width": 128,
+    "height": 192,
+    "ppu": 64,
+    "pivot": "bottom",
+    "source": "02_Castle_Props.png",
+    "category": "Props",
+    "cell": 14
+  },
+  {
+    "path": "Assets/Import/Level03/Art/Props/Rubble.png",
+    "width": 128,
+    "height": 64,
+    "ppu": 64,
+    "pivot": "bottom",
+    "source": "02_Castle_Props.png",
+    "category": "Props",
+    "cell": 15
+  },
+  {
+    "path": "Assets/Import/Level03/Art/Mechanisms/Spikes.png",
+    "width": 128,
+    "height": 64,
+    "ppu": 64,
+    "pivot": "bottom",
+    "source": "03_Gameplay_Ending.png",
+    "category": "Mechanisms",
+    "cell": 0
+  },
+  {
+    "path": "Assets/Import/Level03/Art/Mechanisms/Saw.png",
+    "width": 128,
+    "height": 128,
+    "ppu": 64,
+    "pivot": "center",
+    "source": "03_Gameplay_Ending.png",
+    "category": "Mechanisms",
+    "cell": 1
+  },
+  {
+    "path": "Assets/Import/Level03/Art/Mechanisms/Chain.png",
+    "width": 32,
+    "height": 64,
+    "ppu": 64,
+    "pivot": "bottom",
+    "source": "03_Gameplay_Ending.png",
+    "category": "Mechanisms",
+    "cell": 2
+  },
+  {
+    "path": "Assets/Import/Level03/Art/Mechanisms/Pressure_Button.png",
+    "width": 64,
+    "height": 32,
+    "ppu": 64,
+    "pivot": "bottom",
+    "source": "03_Gameplay_Ending.png",
+    "category": "Mechanisms",
+    "cell": 3
+  },
+  {
+    "path": "Assets/Import/Level03/Art/Mechanisms/Lift_Assembly.png",
+    "width": 256,
+    "height": 256,
+    "ppu": 64,
+    "pivot": "bottom",
+    "source": "03_Gameplay_Ending.png",
+    "category": "Mechanisms",
+    "cell": 4
+  },
+  {
+    "path": "Assets/Import/Level03/Art/Mechanisms/Gear.png",
+    "width": 128,
+    "height": 128,
+    "ppu": 64,
+    "pivot": "center",
+    "source": "03_Gameplay_Ending.png",
+    "category": "Mechanisms",
+    "cell": 5
+  },
+  {
+    "path": "Assets/Import/Level03/Art/Mechanisms/Checkpoint_Off.png",
+    "width": 128,
+    "height": 192,
+    "ppu": 64,
+    "pivot": "bottom",
+    "source": "03_Gameplay_Ending.png",
+    "category": "Mechanisms",
+    "cell": 6
+  },
+  {
+    "path": "Assets/Import/Level03/Art/Mechanisms/Checkpoint_On.png",
+    "width": 128,
+    "height": 192,
+    "ppu": 64,
+    "pivot": "bottom",
+    "source": "03_Gameplay_Ending.png",
+    "category": "Mechanisms",
+    "cell": 7
+  },
+  {
+    "path": "Assets/Import/Level03/Art/Mechanisms/Final_Shard.png",
+    "width": 64,
+    "height": 64,
+    "ppu": 64,
+    "pivot": "center",
+    "source": "03_Gameplay_Ending.png",
+    "category": "Mechanisms",
+    "cell": 8
+  },
+  {
+    "path": "Assets/Import/Level03/Art/Mechanisms/Restored_Star.png",
+    "width": 128,
+    "height": 128,
+    "ppu": 64,
+    "pivot": "center",
+    "source": "03_Gameplay_Ending.png",
+    "category": "Mechanisms",
+    "cell": 9
+  },
+  {
+    "path": "Assets/Import/Level03/Art/Mechanisms/Altar_Off.png",
+    "width": 192,
+    "height": 128,
+    "ppu": 64,
+    "pivot": "bottom",
+    "source": "03_Gameplay_Ending.png",
+    "category": "Mechanisms",
+    "cell": 10
+  },
+  {
+    "path": "Assets/Import/Level03/Art/Mechanisms/Altar_On.png",
+    "width": 192,
+    "height": 128,
+    "ppu": 64,
+    "pivot": "bottom",
+    "source": "03_Gameplay_Ending.png",
+    "category": "Mechanisms",
+    "cell": 11
+  },
+  {
+    "path": "Assets/Import/Level03/Art/Mechanisms/Curse_Orb.png",
+    "width": 64,
+    "height": 64,
+    "ppu": 64,
+    "pivot": "center",
+    "source": "03_Gameplay_Ending.png",
+    "category": "Mechanisms",
+    "cell": 12
+  },
+  {
+    "path": "Assets/Import/Level03/Art/Mechanisms/Broken_Chains.png",
+    "width": 128,
+    "height": 128,
+    "ppu": 64,
+    "pivot": "center",
+    "source": "03_Gameplay_Ending.png",
+    "category": "Mechanisms",
+    "cell": 13
+  },
+  {
+    "path": "Assets/Import/Level03/Art/Mechanisms/Seal.png",
+    "width": 256,
+    "height": 256,
+    "ppu": 64,
+    "pivot": "center",
+    "source": "03_Gameplay_Ending.png",
+    "category": "Mechanisms",
+    "cell": 14
+  },
+  {
+    "path": "Assets/Import/Level03/Art/Mechanisms/Exit_Portal.png",
+    "width": 256,
+    "height": 384,
+    "ppu": 64,
+    "pivot": "bottom",
+    "source": "03_Gameplay_Ending.png",
+    "category": "Mechanisms",
+    "cell": 15
+  },
+  {
+    "path": "Assets/Import/Level03/Art/Mechanisms/Lift_Platform.png",
+    "width": 256,
+    "height": 64,
+    "ppu": 64,
+    "pivot": "bottom",
+    "source": "03_Gameplay_Ending.png",
+    "category": "Mechanisms",
+    "sourceRect": [
+      14,
+      498,
+      303,
+      616
+    ]
+  },
+  {
+    "path": "Assets/Import/Level03/Art/Backgrounds/Sky_Panorama.png",
+    "width": 3072,
+    "height": 512,
+    "ppu": 64,
+    "pivot": "center",
+    "source": "04_Castle_Backgrounds.png",
+    "category": "Backgrounds",
+    "cell": 0
+  },
+  {
+    "path": "Assets/Import/Level03/Art/Backgrounds/Sky.png",
+    "width": 2048,
+    "height": 1024,
+    "ppu": 64,
+    "pivot": "center",
+    "source": "04_Castle_Backgrounds.png",
+    "category": "Backgrounds",
+    "cell": 0
+  },
+  {
+    "path": "Assets/Import/Level03/Art/Backgrounds/Distant_Castle_Panorama.png",
+    "width": 3072,
+    "height": 512,
+    "ppu": 64,
+    "pivot": "center",
+    "source": "04_Castle_Backgrounds.png",
+    "category": "Backgrounds",
+    "cell": 1
+  },
+  {
+    "path": "Assets/Import/Level03/Art/Backgrounds/Distant_Castle.png",
+    "width": 2048,
+    "height": 1024,
+    "ppu": 64,
+    "pivot": "center",
+    "source": "04_Castle_Backgrounds.png",
+    "category": "Backgrounds",
+    "cell": 1
+  },
+  {
+    "path": "Assets/Import/Level03/Art/Backgrounds/Great_Hall_Panorama.png",
+    "width": 3072,
+    "height": 512,
+    "ppu": 64,
+    "pivot": "center",
+    "source": "04_Castle_Backgrounds.png",
+    "category": "Backgrounds",
+    "cell": 2
+  },
+  {
+    "path": "Assets/Import/Level03/Art/Backgrounds/Great_Hall.png",
+    "width": 2048,
+    "height": 1024,
+    "ppu": 64,
+    "pivot": "center",
+    "source": "04_Castle_Backgrounds.png",
+    "category": "Backgrounds",
+    "cell": 2
+  },
+  {
+    "path": "Assets/Import/Level03/Art/Backgrounds/Boss_Arena_Panorama.png",
+    "width": 3072,
+    "height": 512,
+    "ppu": 64,
+    "pivot": "center",
+    "source": "04_Castle_Backgrounds.png",
+    "category": "Backgrounds",
+    "cell": 3
+  },
+  {
+    "path": "Assets/Import/Level03/Art/Backgrounds/Boss_Arena.png",
+    "width": 2048,
+    "height": 1024,
+    "ppu": 64,
+    "pivot": "center",
+    "source": "04_Castle_Backgrounds.png",
+    "category": "Backgrounds",
+    "cell": 3
+  },
+  {
+    "path": "Assets/Import/Level03/Art/Boss/Idle_01.png",
+    "width": 512,
+    "height": 512,
+    "ppu": 64,
+    "pivot": "feet",
+    "source": "05_Guardian_Boss.png",
+    "category": "Boss",
+    "cell": 0,
+    "fps": 6,
+    "loop": true
+  },
+  {
+    "path": "Assets/Import/Level03/Art/Boss/Idle_02.png",
+    "width": 512,
+    "height": 512,
+    "ppu": 64,
+    "pivot": "feet",
+    "source": "05_Guardian_Boss.png",
+    "category": "Boss",
+    "cell": 1,
+    "fps": 6,
+    "loop": true
+  },
+  {
+    "path": "Assets/Import/Level03/Art/Boss/Idle_03.png",
+    "width": 512,
+    "height": 512,
+    "ppu": 64,
+    "pivot": "feet",
+    "source": "05_Guardian_Boss.png",
+    "category": "Boss",
+    "cell": 2,
+    "fps": 6,
+    "loop": true
+  },
+  {
+    "path": "Assets/Import/Level03/Art/Boss/Idle_04.png",
+    "width": 512,
+    "height": 512,
+    "ppu": 64,
+    "pivot": "feet",
+    "source": "05_Guardian_Boss.png",
+    "category": "Boss",
+    "cell": 3,
+    "fps": 6,
+    "loop": true
+  },
+  {
+    "path": "Assets/Import/Level03/Art/Boss/Idle_05.png",
+    "width": 512,
+    "height": 512,
+    "ppu": 64,
+    "pivot": "feet",
+    "source": "05_Guardian_Boss.png",
+    "category": "Boss",
+    "cell": 4,
+    "fps": 6,
+    "loop": true
+  },
+  {
+    "path": "Assets/Import/Level03/Art/Boss/Idle_06.png",
+    "width": 512,
+    "height": 512,
+    "ppu": 64,
+    "pivot": "feet",
+    "source": "05_Guardian_Boss.png",
+    "category": "Boss",
+    "cell": 5,
+    "fps": 6,
+    "loop": true
+  },
+  {
+    "path": "Assets/Import/Level03/Art/Boss/Walk_01.png",
+    "width": 512,
+    "height": 512,
+    "ppu": 64,
+    "pivot": "feet",
+    "source": "05_Guardian_Boss.png",
+    "category": "Boss",
+    "cell": 6,
+    "fps": 8,
+    "loop": true
+  },
+  {
+    "path": "Assets/Import/Level03/Art/Boss/Walk_02.png",
+    "width": 512,
+    "height": 512,
+    "ppu": 64,
+    "pivot": "feet",
+    "source": "05_Guardian_Boss.png",
+    "category": "Boss",
+    "cell": 7,
+    "fps": 8,
+    "loop": true
+  },
+  {
+    "path": "Assets/Import/Level03/Art/Boss/Walk_03.png",
+    "width": 512,
+    "height": 512,
+    "ppu": 64,
+    "pivot": "feet",
+    "source": "05_Guardian_Boss.png",
+    "category": "Boss",
+    "cell": 8,
+    "fps": 8,
+    "loop": true
+  },
+  {
+    "path": "Assets/Import/Level03/Art/Boss/Walk_04.png",
+    "width": 512,
+    "height": 512,
+    "ppu": 64,
+    "pivot": "feet",
+    "source": "05_Guardian_Boss.png",
+    "category": "Boss",
+    "cell": 9,
+    "fps": 8,
+    "loop": true
+  },
+  {
+    "path": "Assets/Import/Level03/Art/Boss/Walk_05.png",
+    "width": 512,
+    "height": 512,
+    "ppu": 64,
+    "pivot": "feet",
+    "source": "05_Guardian_Boss.png",
+    "category": "Boss",
+    "cell": 10,
+    "fps": 8,
+    "loop": true
+  },
+  {
+    "path": "Assets/Import/Level03/Art/Boss/Walk_06.png",
+    "width": 512,
+    "height": 512,
+    "ppu": 64,
+    "pivot": "feet",
+    "source": "05_Guardian_Boss.png",
+    "category": "Boss",
+    "cell": 11,
+    "fps": 8,
+    "loop": true
+  },
+  {
+    "path": "Assets/Import/Level03/Art/Boss/Attack_01.png",
+    "width": 512,
+    "height": 512,
+    "ppu": 64,
+    "pivot": "feet",
+    "source": "05_Guardian_Boss.png",
+    "category": "Boss",
+    "cell": 12,
+    "fps": 8,
+    "loop": false
+  },
+  {
+    "path": "Assets/Import/Level03/Art/Boss/Attack_02.png",
+    "width": 512,
+    "height": 512,
+    "ppu": 64,
+    "pivot": "feet",
+    "source": "05_Guardian_Boss.png",
+    "category": "Boss",
+    "cell": 13,
+    "fps": 8,
+    "loop": false
+  },
+  {
+    "path": "Assets/Import/Level03/Art/Boss/Attack_03.png",
+    "width": 512,
+    "height": 512,
+    "ppu": 64,
+    "pivot": "feet",
+    "source": "05_Guardian_Boss.png",
+    "category": "Boss",
+    "cell": 14,
+    "fps": 8,
+    "loop": false
+  },
+  {
+    "path": "Assets/Import/Level03/Art/Boss/Attack_04.png",
+    "width": 512,
+    "height": 512,
+    "ppu": 64,
+    "pivot": "feet",
+    "source": "05_Guardian_Boss.png",
+    "category": "Boss",
+    "cell": 15,
+    "fps": 8,
+    "loop": false
+  },
+  {
+    "path": "Assets/Import/Level03/Art/Boss/Attack_05.png",
+    "width": 512,
+    "height": 512,
+    "ppu": 64,
+    "pivot": "feet",
+    "source": "05_Guardian_Boss.png",
+    "category": "Boss",
+    "cell": 16,
+    "fps": 8,
+    "loop": false
+  },
+  {
+    "path": "Assets/Import/Level03/Art/Boss/Attack_06.png",
+    "width": 512,
+    "height": 512,
+    "ppu": 64,
+    "pivot": "feet",
+    "source": "05_Guardian_Boss.png",
+    "category": "Boss",
+    "cell": 17,
+    "fps": 8,
+    "loop": false
+  },
+  {
+    "path": "Assets/Import/Level03/Art/Boss/Defeat_01.png",
+    "width": 512,
+    "height": 512,
+    "ppu": 64,
+    "pivot": "feet",
+    "source": "05_Guardian_Boss.png",
+    "category": "Boss",
+    "cell": 18,
+    "fps": 6,
+    "loop": false
+  },
+  {
+    "path": "Assets/Import/Level03/Art/Boss/Defeat_02.png",
+    "width": 512,
+    "height": 512,
+    "ppu": 64,
+    "pivot": "feet",
+    "source": "05_Guardian_Boss.png",
+    "category": "Boss",
+    "cell": 19,
+    "fps": 6,
+    "loop": false
+  },
+  {
+    "path": "Assets/Import/Level03/Art/Boss/Defeat_03.png",
+    "width": 512,
+    "height": 512,
+    "ppu": 64,
+    "pivot": "feet",
+    "source": "05_Guardian_Boss.png",
+    "category": "Boss",
+    "cell": 20,
+    "fps": 6,
+    "loop": false
+  },
+  {
+    "path": "Assets/Import/Level03/Art/Boss/Defeat_04.png",
+    "width": 512,
+    "height": 512,
+    "ppu": 64,
+    "pivot": "feet",
+    "source": "05_Guardian_Boss.png",
+    "category": "Boss",
+    "cell": 21,
+    "fps": 6,
+    "loop": false
+  },
+  {
+    "path": "Assets/Import/Level03/Art/Boss/Defeat_05.png",
+    "width": 512,
+    "height": 512,
+    "ppu": 64,
+    "pivot": "feet",
+    "source": "05_Guardian_Boss.png",
+    "category": "Boss",
+    "cell": 22,
+    "fps": 6,
+    "loop": false
+  },
+  {
+    "path": "Assets/Import/Level03/Art/Boss/Defeat_06.png",
+    "width": 512,
+    "height": 512,
+    "ppu": 64,
+    "pivot": "feet",
+    "source": "05_Guardian_Boss.png",
+    "category": "Boss",
+    "cell": 23,
+    "fps": 6,
+    "loop": false
+  },
+  {
+    "path": "Assets/Import/Level03/Art/VFX/Sword_Arc.png",
+    "width": 256,
+    "height": 256,
+    "ppu": 64,
+    "pivot": "center",
+    "source": "output/level03/Castle_VFX_UI_Source.png",
+    "cell": 0,
+    "category": "VFX_UI"
+  },
+  {
+    "path": "Assets/Import/Level03/Art/VFX/Shockwave.png",
+    "width": 256,
+    "height": 128,
+    "ppu": 64,
+    "pivot": "center",
+    "source": "output/level03/Castle_VFX_UI_Source.png",
+    "cell": 1,
+    "category": "VFX_UI"
+  },
+  {
+    "path": "Assets/Import/Level03/Art/VFX/Curse_Projectile.png",
+    "width": 64,
+    "height": 64,
+    "ppu": 64,
+    "pivot": "center",
+    "source": "output/level03/Castle_VFX_UI_Source.png",
+    "cell": 2,
+    "category": "VFX_UI"
+  },
+  {
+    "path": "Assets/Import/Level03/Art/VFX/Impact.png",
+    "width": 256,
+    "height": 256,
+    "ppu": 64,
+    "pivot": "center",
+    "source": "output/level03/Castle_VFX_UI_Source.png",
+    "cell": 3,
+    "category": "VFX_UI"
+  },
+  {
+    "path": "Assets/Import/Level03/Art/VFX/Attack_Warning.png",
+    "width": 256,
+    "height": 64,
+    "ppu": 64,
+    "pivot": "center",
+    "source": "output/level03/Castle_VFX_UI_Source.png",
+    "cell": 4,
+    "category": "VFX_UI"
+  },
+  {
+    "path": "Assets/Import/Level03/Art/VFX/Purification.png",
+    "width": 512,
+    "height": 512,
+    "ppu": 64,
+    "pivot": "center",
+    "source": "output/level03/Castle_VFX_UI_Source.png",
+    "cell": 5,
+    "category": "VFX_UI"
+  },
+  {
+    "path": "Assets/Import/Level03/Art/VFX/Armor_Debris.png",
+    "width": 128,
+    "height": 64,
+    "ppu": 64,
+    "pivot": "center",
+    "source": "output/level03/Castle_VFX_UI_Source.png",
+    "cell": 6,
+    "category": "VFX_UI"
+  },
+  {
+    "path": "Assets/Import/Level03/Art/VFX/Curse_Flame.png",
+    "width": 128,
+    "height": 128,
+    "ppu": 64,
+    "pivot": "center",
+    "source": "output/level03/Castle_VFX_UI_Source.png",
+    "cell": 7,
+    "category": "VFX_UI"
+  },
+  {
+    "path": "Assets/Import/Level03/Art/UI/Boss_Health_Frame.png",
+    "width": 960,
+    "height": 96,
+    "ppu": 64,
+    "pivot": "center",
+    "source": "output/level03/Castle_VFX_UI_Source.png",
+    "cell": 8,
+    "category": "VFX_UI"
+  },
+  {
+    "path": "Assets/Import/Level03/Art/UI/Boss_Health_Fill.png",
+    "width": 960,
+    "height": 96,
+    "ppu": 64,
+    "pivot": "center",
+    "source": "output/level03/Castle_VFX_UI_Source.png",
+    "cell": 9,
+    "category": "VFX_UI"
+  },
+  {
+    "path": "Assets/Import/Level03/Art/UI/Dialogue_Frame.png",
+    "width": 1600,
+    "height": 280,
+    "ppu": 64,
+    "pivot": "center",
+    "source": "output/level03/Castle_VFX_UI_Source.png",
+    "cell": 10,
+    "category": "VFX_UI"
+  },
+  {
+    "path": "Assets/Import/Level03/Art/UI/Objective_Frame.png",
+    "width": 640,
+    "height": 128,
+    "ppu": 64,
+    "pivot": "center",
+    "source": "output/level03/Castle_VFX_UI_Source.png",
+    "cell": 11,
+    "category": "VFX_UI"
+  },
+  {
+    "path": "Assets/Import/Level03/Art/UI/Button_Normal.png",
+    "width": 320,
+    "height": 96,
+    "ppu": 64,
+    "pivot": "center",
+    "source": "output/level03/Castle_VFX_UI_Source.png",
+    "cell": 12,
+    "category": "VFX_UI"
+  },
+  {
+    "path": "Assets/Import/Level03/Art/UI/Button_Hover.png",
+    "width": 320,
+    "height": 96,
+    "ppu": 64,
+    "pivot": "center",
+    "source": "output/level03/Castle_VFX_UI_Source.png",
+    "cell": 13,
+    "category": "VFX_UI"
+  },
+  {
+    "path": "Assets/Import/Level03/Art/UI/Button_Pressed.png",
+    "width": 320,
+    "height": 96,
+    "ppu": 64,
+    "pivot": "center",
+    "source": "output/level03/Castle_VFX_UI_Source.png",
+    "cell": 14,
+    "category": "VFX_UI"
+  },
+  {
+    "path": "Assets/Import/Level03/Art/UI/Button_Disabled.png",
+    "width": 320,
+    "height": 96,
+    "ppu": 64,
+    "pivot": "center",
+    "source": "output/level03/Castle_VFX_UI_Source.png",
+    "cell": 15,
+    "category": "VFX_UI"
+  }
+]

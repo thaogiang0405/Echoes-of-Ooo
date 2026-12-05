@@ -1,0 +1,403 @@
+fileFormatVersion: 2
+guid: 6550646cf3695474b82e80950a454c25
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5583934469284920192
+    second: EclipseQueen_Death_Demo_5frames_0
+  - first:
+      213: 6109622505677358486
+    second: EclipseQueen_Death_Demo_5frames_1
+  - first:
+      213: -5825305320273658838
+    second: EclipseQueen_Death_Demo_5frames_2
+  - first:
+      213: 2615096539535072231
+    second: EclipseQueen_Death_Demo_5frames_3
+  - first:
+      213: -5942311194953441530
+    second: EclipseQueen_Death_Demo_5frames_4
+  - first:
+      213: 8490923806958430958
+    second: EclipseQueen_Death_Demo_5frames_5
+  - first:
+      213: 124209019950993356
+    second: EclipseQueen_Death_Demo_5frames_6
+  - first:
+      213: 2592322407625178506
+    second: EclipseQueen_Death_Demo_5frames_7
+  - first:
+      213: -1267110825907990996
+    second: EclipseQueen_Death_Demo_5frames_8
+  - first:
+      213: 3091528286583572869
+    second: EclipseQueen_Death_Demo_5frames_9
+  - first:
+      213: 180469402213100480
+    second: EclipseQueen_Death_Demo_5frames_10
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 9
+  spritePivot: {x: 0.5, y: 0.125}
+  spritePixelsToUnits: 72
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: EclipseQueen_Death_Demo_5frames_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 576
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08486356f21e182b0800000000000000
+      internalID: -5583934469284920192
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EclipseQueen_Death_Demo_5frames_1
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 0
+        width: 576
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.171875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69581aa7c4db9c450800000000000000
+      internalID: 6109622505677358486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EclipseQueen_Death_Demo_5frames_2
+      rect:
+        serializedVersion: 2
+        x: 992
+        y: 289
+        width: 19
+        height: 26
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2c35ecccab582fa0800000000000000
+      internalID: -5825305320273658838
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EclipseQueen_Death_Demo_5frames_3
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 0
+        width: 576
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.19335938}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7eb57548270ba4420800000000000000
+      internalID: 2615096539535072231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EclipseQueen_Death_Demo_5frames_4
+      rect:
+        serializedVersion: 2
+        x: 1728
+        y: 0
+        width: 576
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.19335938}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60f19ffa37ba88da0800000000000000
+      internalID: -5942311194953441530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EclipseQueen_Death_Demo_5frames_5
+      rect:
+        serializedVersion: 2
+        x: 2304
+        y: 0
+        width: 576
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.19335938}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eea2aa03732d5d570800000000000000
+      internalID: 8490923806958430958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EclipseQueen_Death_Demo_5frames_6
+      rect:
+        serializedVersion: 2
+        x: 984
+        y: 231
+        width: 72
+        height: 51
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ccf0410127749b100800000000000000
+      internalID: 124209019950993356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EclipseQueen_Death_Demo_5frames_7
+      rect:
+        serializedVersion: 2
+        x: 979
+        y: 191
+        width: 54
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8db8c9be77c9f320800000000000000
+      internalID: 2592322407625178506
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EclipseQueen_Death_Demo_5frames_8
+      rect:
+        serializedVersion: 2
+        x: 1036
+        y: 212
+        width: 18
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2ec3b2da615a6ee0800000000000000
+      internalID: -1267110825907990996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EclipseQueen_Death_Demo_5frames_9
+      rect:
+        serializedVersion: 2
+        x: 965
+        y: 138
+        width: 41
+        height: 42
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 589c2e6d89057ea20800000000000000
+      internalID: 3091528286583572869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EclipseQueen_Death_Demo_5frames_10
+      rect:
+        serializedVersion: 2
+        x: 1100
+        y: 61
+        width: 12
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0cb2db317f7218200800000000000000
+      internalID: 180469402213100480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      EclipseQueen_Death_Demo_5frames_0: -5583934469284920192
+      EclipseQueen_Death_Demo_5frames_1: 6109622505677358486
+      EclipseQueen_Death_Demo_5frames_10: 180469402213100480
+      EclipseQueen_Death_Demo_5frames_2: -5825305320273658838
+      EclipseQueen_Death_Demo_5frames_3: 2615096539535072231
+      EclipseQueen_Death_Demo_5frames_4: -5942311194953441530
+      EclipseQueen_Death_Demo_5frames_5: 8490923806958430958
+      EclipseQueen_Death_Demo_5frames_6: 124209019950993356
+      EclipseQueen_Death_Demo_5frames_7: 2592322407625178506
+      EclipseQueen_Death_Demo_5frames_8: -1267110825907990996
+      EclipseQueen_Death_Demo_5frames_9: 3091528286583572869
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
