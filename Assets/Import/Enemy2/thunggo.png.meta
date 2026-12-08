@@ -1,0 +1,637 @@
+fileFormatVersion: 2
+guid: 613f55cf5e04de047bd0c13eb16435e5
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2305682428209262012
+    second: thunggo_0
+  - first:
+      213: -9177283061541750435
+    second: thunggo_1
+  - first:
+      213: 3153037923969970501
+    second: thunggo_2
+  - first:
+      213: 6905873900667838455
+    second: thunggo_3
+  - first:
+      213: 478688719020189248
+    second: thunggo_4
+  - first:
+      213: 1673604024182452198
+    second: thunggo_5
+  - first:
+      213: 7071456878347587773
+    second: thunggo_6
+  - first:
+      213: -697811982449450579
+    second: thunggo_7
+  - first:
+      213: -3900927510320958622
+    second: thunggo_8
+  - first:
+      213: -9160761120148860033
+    second: thunggo_9
+  - first:
+      213: -1696531961249062506
+    second: thunggo_10
+  - first:
+      213: -729691075961700394
+    second: thunggo_11
+  - first:
+      213: -6286078880989266388
+    second: thunggo_12
+  - first:
+      213: -1468184230574954811
+    second: thunggo_13
+  - first:
+      213: 5405332547737241284
+    second: thunggo_14
+  - first:
+      213: -6366932407302454553
+    second: thunggo_15
+  - first:
+      213: -9143560938854775052
+    second: thunggo_16
+  - first:
+      213: -8248345332852232050
+    second: thunggo_17
+  - first:
+      213: -4412919472394350457
+    second: thunggo_18
+  - first:
+      213: -2813059249944247193
+    second: thunggo_19
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: thunggo_0
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 27
+        width: 1087
+        height: 1157
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4421abd2c029000e0800000000000000
+      internalID: -2305682428209262012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: thunggo_1
+      rect:
+        serializedVersion: 2
+        x: 536
+        y: 1181
+        width: 181
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d593899cdadb3a080800000000000000
+      internalID: -9177283061541750435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: thunggo_2
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 698
+        width: 53
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 541b09d4947d1cb20800000000000000
+      internalID: 3153037923969970501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: thunggo_3
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 698
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ff92f849b796df50800000000000000
+      internalID: 6905873900667838455
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: thunggo_4
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 210
+        width: 92
+        height: 240
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0466f2f8ad4a4a600800000000000000
+      internalID: 478688719020189248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: thunggo_5
+      rect:
+        serializedVersion: 2
+        x: 1141
+        y: 226
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ef2f0c2ef5d93710800000000000000
+      internalID: 1673604024182452198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: thunggo_6
+      rect:
+        serializedVersion: 2
+        x: 233
+        y: 124
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db0966e809cd22260800000000000000
+      internalID: 7071456878347587773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: thunggo_7
+      rect:
+        serializedVersion: 2
+        x: 354
+        y: 136
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da1e61af2bfd056f0800000000000000
+      internalID: -697811982449450579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: thunggo_8
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 109
+        width: 27
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26335cce81f1dd9c0800000000000000
+      internalID: -3900927510320958622
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: thunggo_9
+      rect:
+        serializedVersion: 2
+        x: 691
+        y: 116
+        width: 7
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7351590c407ed080800000000000000
+      internalID: -9160761120148860033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: thunggo_10
+      rect:
+        serializedVersion: 2
+        x: 965
+        y: 128
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69127ab7b25b478e0800000000000000
+      internalID: -1696531961249062506
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: thunggo_11
+      rect:
+        serializedVersion: 2
+        x: 412
+        y: 113
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6dfb78d15dd9fd5f0800000000000000
+      internalID: -729691075961700394
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: thunggo_12
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 109
+        width: 14
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2ebc84109c53c8a0800000000000000
+      internalID: -6286078880989266388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: thunggo_13
+      rect:
+        serializedVersion: 2
+        x: 525
+        y: 114
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c6efb79836ff9be0800000000000000
+      internalID: -1468184230574954811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: thunggo_14
+      rect:
+        serializedVersion: 2
+        x: 697
+        y: 113
+        width: 7
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c64cb04059930b40800000000000000
+      internalID: 5405332547737241284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: thunggo_15
+      rect:
+        serializedVersion: 2
+        x: 733
+        y: 107
+        width: 34
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e280d185bc14a7a0800000000000000
+      internalID: -6366932407302454553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: thunggo_16
+      rect:
+        serializedVersion: 2
+        x: 916
+        y: 111
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f68c6155cb8b1180800000000000000
+      internalID: -9143560938854775052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: thunggo_17
+      rect:
+        serializedVersion: 2
+        x: 924
+        y: 111
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8077921f9df78d80800000000000000
+      internalID: -8248345332852232050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: thunggo_18
+      rect:
+        serializedVersion: 2
+        x: 305
+        y: 87
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 780d789de1922c2c0800000000000000
+      internalID: -4412919472394350457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: thunggo_19
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 78
+        width: 26
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76442f2348106f8d0800000000000000
+      internalID: -2813059249944247193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      thunggo_0: -2305682428209262012
+      thunggo_1: -9177283061541750435
+      thunggo_10: -1696531961249062506
+      thunggo_11: -729691075961700394
+      thunggo_12: -6286078880989266388
+      thunggo_13: -1468184230574954811
+      thunggo_14: 5405332547737241284
+      thunggo_15: -6366932407302454553
+      thunggo_16: -9143560938854775052
+      thunggo_17: -8248345332852232050
+      thunggo_18: -4412919472394350457
+      thunggo_19: -2813059249944247193
+      thunggo_2: 3153037923969970501
+      thunggo_3: 6905873900667838455
+      thunggo_4: 478688719020189248
+      thunggo_5: 1673604024182452198
+      thunggo_6: 7071456878347587773
+      thunggo_7: -697811982449450579
+      thunggo_8: -3900927510320958622
+      thunggo_9: -9160761120148860033
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

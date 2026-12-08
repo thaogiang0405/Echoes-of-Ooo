@@ -1,0 +1,349 @@
+fileFormatVersion: 2
+guid: d63a1eff3ff3f0a40be80614c3a028b0
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -574795289863928561
+    second: "Spritesheet C\u1ED5ng Gothic T\u1ECFa S\xE1ng_0"
+  - first:
+      213: 835517827451188143
+    second: "Spritesheet C\u1ED5ng Gothic T\u1ECFa S\xE1ng_1"
+  - first:
+      213: 3340466441122382684
+    second: "Spritesheet C\u1ED5ng Gothic T\u1ECFa S\xE1ng_2"
+  - first:
+      213: 5280575193581304066
+    second: "Spritesheet C\u1ED5ng Gothic T\u1ECFa S\xE1ng_3"
+  - first:
+      213: -6241538523679891411
+    second: "Spritesheet C\u1ED5ng Gothic T\u1ECFa S\xE1ng_4"
+  - first:
+      213: 1752053532768027070
+    second: "Spritesheet C\u1ED5ng Gothic T\u1ECFa S\xE1ng_5"
+  - first:
+      213: -6289787896068742027
+    second: "Spritesheet C\u1ED5ng Gothic T\u1ECFa S\xE1ng_6"
+  - first:
+      213: 4336741401964819184
+    second: "Spritesheet C\u1ED5ng Gothic T\u1ECFa S\xE1ng_7"
+  - first:
+      213: 2383185661965122881
+    second: "Spritesheet C\u1ED5ng Gothic T\u1ECFa S\xE1ng_8"
+  - first:
+      213: -7433844311204125171
+    second: "Spritesheet C\u1ED5ng Gothic T\u1ECFa S\xE1ng_9"
+  - first:
+      213: 7673849533641416413
+    second: "Spritesheet C\u1ED5ng Gothic T\u1ECFa S\xE1ng_10"
+  - first:
+      213: -7399037621207450911
+    second: "Spritesheet C\u1ED5ng Gothic T\u1ECFa S\xE1ng_11"
+  - first:
+      213: 5675670182645805732
+    second: "Spritesheet C\u1ED5ng Gothic T\u1ECFa S\xE1ng_12"
+  - first:
+      213: -5813662290007316834
+    second: "Spritesheet C\u1ED5ng Gothic T\u1ECFa S\xE1ng_13"
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: "Spritesheet C\u1ED5ng Gothic T\u1ECFa S\xE1ng_0"
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 461
+        width: 414
+        height: 411
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f05c711babae508f0800000000000000
+      internalID: -574795289863928561
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Spritesheet C\u1ED5ng Gothic T\u1ECFa S\xE1ng_1"
+      rect:
+        serializedVersion: 2
+        x: 443
+        y: 455
+        width: 419
+        height: 417
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa3fbbc890b589b00800000000000000
+      internalID: 835517827451188143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Spritesheet C\u1ED5ng Gothic T\u1ECFa S\xE1ng_2"
+      rect:
+        serializedVersion: 2
+        x: 879
+        y: 428
+        width: 455
+        height: 443
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5386379788bb5e20800000000000000
+      internalID: 3340466441122382684
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Spritesheet C\u1ED5ng Gothic T\u1ECFa S\xE1ng_3"
+      rect:
+        serializedVersion: 2
+        x: 1353
+        y: 462
+        width: 408
+        height: 410
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 209372f292f584940800000000000000
+      internalID: 5280575193581304066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Spritesheet C\u1ED5ng Gothic T\u1ECFa S\xE1ng_4"
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 15
+        width: 399
+        height: 421
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d20e42428c99169a0800000000000000
+      internalID: -6241538523679891411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Spritesheet C\u1ED5ng Gothic T\u1ECFa S\xE1ng_5"
+      rect:
+        serializedVersion: 2
+        x: 445
+        y: 19
+        width: 435
+        height: 417
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb14b10c76b805810800000000000000
+      internalID: 1752053532768027070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Spritesheet C\u1ED5ng Gothic T\u1ECFa S\xE1ng_7"
+      rect:
+        serializedVersion: 2
+        x: 891
+        y: 17
+        width: 443
+        height: 412
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f2b7daf3533f2c30800000000000000
+      internalID: 4336741401964819184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Spritesheet C\u1ED5ng Gothic T\u1ECFa S\xE1ng_12"
+      rect:
+        serializedVersion: 2
+        x: 1345
+        y: 15
+        width: 401
+        height: 427
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a231eac5f704ce40800000000000000
+      internalID: 5675670182645805732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: ffe75bdb40768b5489d045321f3cf6c8
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      "Spritesheet C\u1ED5ng Gothic T\u1ECFa S\xE1ng_0": -574795289863928561
+      "Spritesheet C\u1ED5ng Gothic T\u1ECFa S\xE1ng_1": 835517827451188143
+      "Spritesheet C\u1ED5ng Gothic T\u1ECFa S\xE1ng_10": 7673849533641416413
+      "Spritesheet C\u1ED5ng Gothic T\u1ECFa S\xE1ng_11": -7399037621207450911
+      "Spritesheet C\u1ED5ng Gothic T\u1ECFa S\xE1ng_12": 5675670182645805732
+      "Spritesheet C\u1ED5ng Gothic T\u1ECFa S\xE1ng_13": -5813662290007316834
+      "Spritesheet C\u1ED5ng Gothic T\u1ECFa S\xE1ng_2": 3340466441122382684
+      "Spritesheet C\u1ED5ng Gothic T\u1ECFa S\xE1ng_3": 5280575193581304066
+      "Spritesheet C\u1ED5ng Gothic T\u1ECFa S\xE1ng_4": -6241538523679891411
+      "Spritesheet C\u1ED5ng Gothic T\u1ECFa S\xE1ng_5": 1752053532768027070
+      "Spritesheet C\u1ED5ng Gothic T\u1ECFa S\xE1ng_6": -6289787896068742027
+      "Spritesheet C\u1ED5ng Gothic T\u1ECFa S\xE1ng_7": 4336741401964819184
+      "Spritesheet C\u1ED5ng Gothic T\u1ECFa S\xE1ng_8": 2383185661965122881
+      "Spritesheet C\u1ED5ng Gothic T\u1ECFa S\xE1ng_9": -7433844311204125171
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,715 @@
+fileFormatVersion: 2
+guid: 696bf12c80ffa1f408af0a2647b901c7
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 873184898482896642
+    second: trai_0
+  - first:
+      213: 414854263038810010
+    second: trai_1
+  - first:
+      213: -8755814112694034853
+    second: trai_2
+  - first:
+      213: -2503771111760603753
+    second: trai_3
+  - first:
+      213: -7830562001733589930
+    second: trai_4
+  - first:
+      213: 7820462822937551234
+    second: trai_5
+  - first:
+      213: 2204257102533868982
+    second: trai_6
+  - first:
+      213: 6361541433251972696
+    second: trai_7
+  - first:
+      213: 5879082982639525578
+    second: trai_8
+  - first:
+      213: -4338718578494190282
+    second: trai_9
+  - first:
+      213: 8355570538377285142
+    second: trai_10
+  - first:
+      213: -7564078020560120811
+    second: trai_11
+  - first:
+      213: 5200233354785285181
+    second: trai_12
+  - first:
+      213: 4210434968891630638
+    second: trai_13
+  - first:
+      213: 4838080757731398742
+    second: trai_14
+  - first:
+      213: -3382167546339668078
+    second: trai_15
+  - first:
+      213: -5114339914555471593
+    second: trai_16
+  - first:
+      213: 6048494787984505818
+    second: trai_17
+  - first:
+      213: 4203456823507253998
+    second: trai_18
+  - first:
+      213: -8608238061066327191
+    second: trai_19
+  - first:
+      213: 5819031008578196612
+    second: trai_20
+  - first:
+      213: 6813675809177368
+    second: trai_21
+  - first:
+      213: -1540701107737580133
+    second: trai_22
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: trai_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 809
+        width: 134
+        height: 407
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20ffe41f90d2e1c00800000000000000
+      internalID: 873184898482896642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trai_1
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 0
+        width: 1185
+        height: 1246
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a971cf511cbd1c500800000000000000
+      internalID: 414854263038810010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trai_2
+      rect:
+        serializedVersion: 2
+        x: 1069
+        y: 1148
+        width: 136
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5e158d64791d7680800000000000000
+      internalID: -8755814112694034853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trai_3
+      rect:
+        serializedVersion: 2
+        x: 1141
+        y: 1141
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 795df9c7071d04dd0800000000000000
+      internalID: -2503771111760603753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trai_4
+      rect:
+        serializedVersion: 2
+        x: 1123
+        y: 1015
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6546ff6f851445390800000000000000
+      internalID: -7830562001733589930
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trai_5
+      rect:
+        serializedVersion: 2
+        x: 1125
+        y: 1022
+        width: 12
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 281675cb08dd78c60800000000000000
+      internalID: 7820462822937551234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trai_6
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 779
+        width: 46
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bdb926f728179e10800000000000000
+      internalID: 2204257102533868982
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trai_7
+      rect:
+        serializedVersion: 2
+        x: 116
+        y: 777
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 856c9e88a3cb84850800000000000000
+      internalID: 6361541433251972696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trai_8
+      rect:
+        serializedVersion: 2
+        x: 1101
+        y: 779
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aced541f2d2b69150800000000000000
+      internalID: 5879082982639525578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trai_9
+      rect:
+        serializedVersion: 2
+        x: 1045
+        y: 755
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63d477cb076c9c3c0800000000000000
+      internalID: -4338718578494190282
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trai_10
+      rect:
+        serializedVersion: 2
+        x: 940
+        y: 554
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61e82bb8223f4f370800000000000000
+      internalID: 8355570538377285142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trai_11
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 304
+        width: 106
+        height: 246
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5149c23dd1ff60790800000000000000
+      internalID: -7564078020560120811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trai_12
+      rect:
+        serializedVersion: 2
+        x: 219
+        y: 519
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d346d152fa0fa2840800000000000000
+      internalID: 5200233354785285181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trai_13
+      rect:
+        serializedVersion: 2
+        x: 940
+        y: 305
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e242baedb487e6a30800000000000000
+      internalID: 4210434968891630638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trai_14
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 53
+        width: 19
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6549b3fd0d0542340800000000000000
+      internalID: 4838080757731398742
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trai_15
+      rect:
+        serializedVersion: 2
+        x: 531
+        y: 66
+        width: 28
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29fc19d39802011d0800000000000000
+      internalID: -3382167546339668078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trai_16
+      rect:
+        serializedVersion: 2
+        x: 561
+        y: 66
+        width: 91
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 719c154d1f63609b0800000000000000
+      internalID: -5114339914555471593
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trai_17
+      rect:
+        serializedVersion: 2
+        x: 657
+        y: 66
+        width: 108
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: adb3e9f96f190f350800000000000000
+      internalID: 6048494787984505818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trai_18
+      rect:
+        serializedVersion: 2
+        x: 858
+        y: 41
+        width: 41
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eea77d9c5bda55a30800000000000000
+      internalID: 4203456823507253998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trai_19
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 39
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96be4248715698880800000000000000
+      internalID: -8608238061066327191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trai_20
+      rect:
+        serializedVersion: 2
+        x: 858
+        y: 17
+        width: 13
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 484594b2fd951c050800000000000000
+      internalID: 5819031008578196612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trai_21
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 21
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81f78368005381000800000000000000
+      internalID: 6813675809177368
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trai_22
+      rect:
+        serializedVersion: 2
+        x: 836
+        y: 7
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9d204861845e9ae0800000000000000
+      internalID: -1540701107737580133
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      trai_0: 873184898482896642
+      trai_1: 414854263038810010
+      trai_10: 8355570538377285142
+      trai_11: -7564078020560120811
+      trai_12: 5200233354785285181
+      trai_13: 4210434968891630638
+      trai_14: 4838080757731398742
+      trai_15: -3382167546339668078
+      trai_16: -5114339914555471593
+      trai_17: 6048494787984505818
+      trai_18: 4203456823507253998
+      trai_19: -8608238061066327191
+      trai_2: -8755814112694034853
+      trai_20: 5819031008578196612
+      trai_21: 6813675809177368
+      trai_22: -1540701107737580133
+      trai_3: -2503771111760603753
+      trai_4: -7830562001733589930
+      trai_5: 7820462822937551234
+      trai_6: 2204257102533868982
+      trai_7: 6361541433251972696
+      trai_8: 5879082982639525578
+      trai_9: -4338718578494190282
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

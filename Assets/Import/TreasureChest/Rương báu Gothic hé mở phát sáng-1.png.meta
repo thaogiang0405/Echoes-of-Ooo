@@ -1,0 +1,1183 @@
+fileFormatVersion: 2
+guid: 09511fb66ace50941970a51c851e0c14
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1387731225453697000
+    second: "R\u01B0\u01A1ng b\xE1u Gothic h\xE9 m\u1EDF ph\xE1t s\xE1ng-1_0"
+  - first:
+      213: -95850933459043881
+    second: "R\u01B0\u01A1ng b\xE1u Gothic h\xE9 m\u1EDF ph\xE1t s\xE1ng-1_1"
+  - first:
+      213: -3979790551688762292
+    second: "R\u01B0\u01A1ng b\xE1u Gothic h\xE9 m\u1EDF ph\xE1t s\xE1ng-1_2"
+  - first:
+      213: 455429069260992424
+    second: "R\u01B0\u01A1ng b\xE1u Gothic h\xE9 m\u1EDF ph\xE1t s\xE1ng-1_3"
+  - first:
+      213: -3849138758079511366
+    second: "R\u01B0\u01A1ng b\xE1u Gothic h\xE9 m\u1EDF ph\xE1t s\xE1ng-1_4"
+  - first:
+      213: 4894361082889718396
+    second: "R\u01B0\u01A1ng b\xE1u Gothic h\xE9 m\u1EDF ph\xE1t s\xE1ng-1_5"
+  - first:
+      213: -3307466636810391796
+    second: "R\u01B0\u01A1ng b\xE1u Gothic h\xE9 m\u1EDF ph\xE1t s\xE1ng-1_6"
+  - first:
+      213: 5872505010180539452
+    second: "R\u01B0\u01A1ng b\xE1u Gothic h\xE9 m\u1EDF ph\xE1t s\xE1ng-1_7"
+  - first:
+      213: -8481004418774325718
+    second: "R\u01B0\u01A1ng b\xE1u Gothic h\xE9 m\u1EDF ph\xE1t s\xE1ng-1_8"
+  - first:
+      213: -9021155426260375435
+    second: "R\u01B0\u01A1ng b\xE1u Gothic h\xE9 m\u1EDF ph\xE1t s\xE1ng-1_9"
+  - first:
+      213: 7169820405047265430
+    second: "R\u01B0\u01A1ng b\xE1u Gothic h\xE9 m\u1EDF ph\xE1t s\xE1ng-1_10"
+  - first:
+      213: -6107314239471994755
+    second: "R\u01B0\u01A1ng b\xE1u Gothic h\xE9 m\u1EDF ph\xE1t s\xE1ng-1_11"
+  - first:
+      213: -7992169680843865223
+    second: "R\u01B0\u01A1ng b\xE1u Gothic h\xE9 m\u1EDF ph\xE1t s\xE1ng-1_12"
+  - first:
+      213: -6914676906177041567
+    second: "R\u01B0\u01A1ng b\xE1u Gothic h\xE9 m\u1EDF ph\xE1t s\xE1ng-1_13"
+  - first:
+      213: 6563406546676523601
+    second: "R\u01B0\u01A1ng b\xE1u Gothic h\xE9 m\u1EDF ph\xE1t s\xE1ng-1_14"
+  - first:
+      213: -8886698880562123950
+    second: "R\u01B0\u01A1ng b\xE1u Gothic h\xE9 m\u1EDF ph\xE1t s\xE1ng-1_15"
+  - first:
+      213: 6089872853859848776
+    second: "R\u01B0\u01A1ng b\xE1u Gothic h\xE9 m\u1EDF ph\xE1t s\xE1ng-1_16"
+  - first:
+      213: 7983699037537854554
+    second: "R\u01B0\u01A1ng b\xE1u Gothic h\xE9 m\u1EDF ph\xE1t s\xE1ng-1_17"
+  - first:
+      213: 2200059756241396504
+    second: "R\u01B0\u01A1ng b\xE1u Gothic h\xE9 m\u1EDF ph\xE1t s\xE1ng-1_18"
+  - first:
+      213: 3530150870508050515
+    second: "R\u01B0\u01A1ng b\xE1u Gothic h\xE9 m\u1EDF ph\xE1t s\xE1ng-1_19"
+  - first:
+      213: -1192564506408822015
+    second: "R\u01B0\u01A1ng b\xE1u Gothic h\xE9 m\u1EDF ph\xE1t s\xE1ng-1_20"
+  - first:
+      213: -220398693863396783
+    second: "R\u01B0\u01A1ng b\xE1u Gothic h\xE9 m\u1EDF ph\xE1t s\xE1ng-1_21"
+  - first:
+      213: 732248209500575409
+    second: "R\u01B0\u01A1ng b\xE1u Gothic h\xE9 m\u1EDF ph\xE1t s\xE1ng-1_22"
+  - first:
+      213: -8165054554589051566
+    second: "R\u01B0\u01A1ng b\xE1u Gothic h\xE9 m\u1EDF ph\xE1t s\xE1ng-1_23"
+  - first:
+      213: -7821560670973989771
+    second: "R\u01B0\u01A1ng b\xE1u Gothic h\xE9 m\u1EDF ph\xE1t s\xE1ng-1_24"
+  - first:
+      213: 342480608653154818
+    second: "R\u01B0\u01A1ng b\xE1u Gothic h\xE9 m\u1EDF ph\xE1t s\xE1ng-1_25"
+  - first:
+      213: 4229606740067254078
+    second: "R\u01B0\u01A1ng b\xE1u Gothic h\xE9 m\u1EDF ph\xE1t s\xE1ng-1_26"
+  - first:
+      213: 39687905630825163
+    second: "R\u01B0\u01A1ng b\xE1u Gothic h\xE9 m\u1EDF ph\xE1t s\xE1ng-1_27"
+  - first:
+      213: -4350085744779461926
+    second: "R\u01B0\u01A1ng b\xE1u Gothic h\xE9 m\u1EDF ph\xE1t s\xE1ng-1_28"
+  - first:
+      213: -7465553172919562322
+    second: "R\u01B0\u01A1ng b\xE1u Gothic h\xE9 m\u1EDF ph\xE1t s\xE1ng-1_29"
+  - first:
+      213: -4495929975838239443
+    second: "R\u01B0\u01A1ng b\xE1u Gothic h\xE9 m\u1EDF ph\xE1t s\xE1ng-1_30"
+  - first:
+      213: -4331874155884307419
+    second: "R\u01B0\u01A1ng b\xE1u Gothic h\xE9 m\u1EDF ph\xE1t s\xE1ng-1_31"
+  - first:
+      213: 951514023213111076
+    second: "R\u01B0\u01A1ng b\xE1u Gothic h\xE9 m\u1EDF ph\xE1t s\xE1ng-1_32"
+  - first:
+      213: 5765254520114615382
+    second: "R\u01B0\u01A1ng b\xE1u Gothic h\xE9 m\u1EDF ph\xE1t s\xE1ng-1_33"
+  - first:
+      213: -9178174595981459582
+    second: "R\u01B0\u01A1ng b\xE1u Gothic h\xE9 m\u1EDF ph\xE1t s\xE1ng-1_34"
+  - first:
+      213: -1213650837633498588
+    second: "R\u01B0\u01A1ng b\xE1u Gothic h\xE9 m\u1EDF ph\xE1t s\xE1ng-1_35"
+  - first:
+      213: 4114565033754897694
+    second: "R\u01B0\u01A1ng b\xE1u Gothic h\xE9 m\u1EDF ph\xE1t s\xE1ng-1_36"
+  - first:
+      213: 8170460036689504562
+    second: "R\u01B0\u01A1ng b\xE1u Gothic h\xE9 m\u1EDF ph\xE1t s\xE1ng-1_37"
+  - first:
+      213: -1212584831084263501
+    second: "R\u01B0\u01A1ng b\xE1u Gothic h\xE9 m\u1EDF ph\xE1t s\xE1ng-1_38"
+  - first:
+      213: 8710396903915439109
+    second: "R\u01B0\u01A1ng b\xE1u Gothic h\xE9 m\u1EDF ph\xE1t s\xE1ng-1_39"
+  - first:
+      213: -2309099190738580013
+    second: "R\u01B0\u01A1ng b\xE1u Gothic h\xE9 m\u1EDF ph\xE1t s\xE1ng-1_40"
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: "R\u01B0\u01A1ng b\xE1u Gothic h\xE9 m\u1EDF ph\xE1t s\xE1ng-1_0"
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 0
+        width: 1460
+        height: 990
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8186d1f8dc9cdbce0800000000000000
+      internalID: -1387731225453697000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "R\u01B0\u01A1ng b\xE1u Gothic h\xE9 m\u1EDF ph\xE1t s\xE1ng-1_1"
+      rect:
+        serializedVersion: 2
+        x: 363
+        y: 968
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d9b8c775187baef0800000000000000
+      internalID: -95850933459043881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "R\u01B0\u01A1ng b\xE1u Gothic h\xE9 m\u1EDF ph\xE1t s\xE1ng-1_2"
+      rect:
+        serializedVersion: 2
+        x: 606
+        y: 959
+        width: 217
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4ca22e3491f4c8c0800000000000000
+      internalID: -3979790551688762292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "R\u01B0\u01A1ng b\xE1u Gothic h\xE9 m\u1EDF ph\xE1t s\xE1ng-1_3"
+      rect:
+        serializedVersion: 2
+        x: 1375
+        y: 631
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8af20b55352025600800000000000000
+      internalID: 455429069260992424
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "R\u01B0\u01A1ng b\xE1u Gothic h\xE9 m\u1EDF ph\xE1t s\xE1ng-1_4"
+      rect:
+        serializedVersion: 2
+        x: 1381
+        y: 631
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab48b7171bc159ac0800000000000000
+      internalID: -3849138758079511366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "R\u01B0\u01A1ng b\xE1u Gothic h\xE9 m\u1EDF ph\xE1t s\xE1ng-1_5"
+      rect:
+        serializedVersion: 2
+        x: 1361
+        y: 525
+        width: 11
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7a432439734ce340800000000000000
+      internalID: 4894361082889718396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "R\u01B0\u01A1ng b\xE1u Gothic h\xE9 m\u1EDF ph\xE1t s\xE1ng-1_6"
+      rect:
+        serializedVersion: 2
+        x: 1284
+        y: 424
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0fe5761e948912d0800000000000000
+      internalID: -3307466636810391796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "R\u01B0\u01A1ng b\xE1u Gothic h\xE9 m\u1EDF ph\xE1t s\xE1ng-1_7"
+      rect:
+        serializedVersion: 2
+        x: 1309
+        y: 414
+        width: 15
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c34438161345f7150800000000000000
+      internalID: 5872505010180539452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "R\u01B0\u01A1ng b\xE1u Gothic h\xE9 m\u1EDF ph\xE1t s\xE1ng-1_8"
+      rect:
+        serializedVersion: 2
+        x: 1291
+        y: 401
+        width: 19
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2620785a6b6d4a80800000000000000
+      internalID: -8481004418774325718
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "R\u01B0\u01A1ng b\xE1u Gothic h\xE9 m\u1EDF ph\xE1t s\xE1ng-1_9"
+      rect:
+        serializedVersion: 2
+        x: 1307
+        y: 295
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 578a92a9fea6ec280800000000000000
+      internalID: -9021155426260375435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "R\u01B0\u01A1ng b\xE1u Gothic h\xE9 m\u1EDF ph\xE1t s\xE1ng-1_10"
+      rect:
+        serializedVersion: 2
+        x: 1301
+        y: 203
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 698803acba1508360800000000000000
+      internalID: 7169820405047265430
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "R\u01B0\u01A1ng b\xE1u Gothic h\xE9 m\u1EDF ph\xE1t s\xE1ng-1_11"
+      rect:
+        serializedVersion: 2
+        x: 493
+        y: 86
+        width: 7
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d783690ae067e3ba0800000000000000
+      internalID: -6107314239471994755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "R\u01B0\u01A1ng b\xE1u Gothic h\xE9 m\u1EDF ph\xE1t s\xE1ng-1_12"
+      rect:
+        serializedVersion: 2
+        x: 499
+        y: 85
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97387a4050c161190800000000000000
+      internalID: -7992169680843865223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "R\u01B0\u01A1ng b\xE1u Gothic h\xE9 m\u1EDF ph\xE1t s\xE1ng-1_13"
+      rect:
+        serializedVersion: 2
+        x: 1101
+        y: 79
+        width: 29
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16b68b64df12a00a0800000000000000
+      internalID: -6914676906177041567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "R\u01B0\u01A1ng b\xE1u Gothic h\xE9 m\u1EDF ph\xE1t s\xE1ng-1_14"
+      rect:
+        serializedVersion: 2
+        x: 1198
+        y: 106
+        width: 15
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 152a023da77e51b50800000000000000
+      internalID: 6563406546676523601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "R\u01B0\u01A1ng b\xE1u Gothic h\xE9 m\u1EDF ph\xE1t s\xE1ng-1_15"
+      rect:
+        serializedVersion: 2
+        x: 444
+        y: 79
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25bab3ea37a1ca480800000000000000
+      internalID: -8886698880562123950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "R\u01B0\u01A1ng b\xE1u Gothic h\xE9 m\u1EDF ph\xE1t s\xE1ng-1_16"
+      rect:
+        serializedVersion: 2
+        x: 466
+        y: 79
+        width: 12
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8425c955813938450800000000000000
+      internalID: 6089872853859848776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "R\u01B0\u01A1ng b\xE1u Gothic h\xE9 m\u1EDF ph\xE1t s\xE1ng-1_17"
+      rect:
+        serializedVersion: 2
+        x: 545
+        y: 85
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a546216a9fbcbce60800000000000000
+      internalID: 7983699037537854554
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "R\u01B0\u01A1ng b\xE1u Gothic h\xE9 m\u1EDF ph\xE1t s\xE1ng-1_18"
+      rect:
+        serializedVersion: 2
+        x: 646
+        y: 87
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 813a66f11be288e10800000000000000
+      internalID: 2200059756241396504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "R\u01B0\u01A1ng b\xE1u Gothic h\xE9 m\u1EDF ph\xE1t s\xE1ng-1_19"
+      rect:
+        serializedVersion: 2
+        x: 1080
+        y: 87
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3581b20638d9df030800000000000000
+      internalID: 3530150870508050515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "R\u01B0\u01A1ng b\xE1u Gothic h\xE9 m\u1EDF ph\xE1t s\xE1ng-1_20"
+      rect:
+        serializedVersion: 2
+        x: 547
+        y: 53
+        width: 34
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10b53cf56e8237fe0800000000000000
+      internalID: -1192564506408822015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "R\u01B0\u01A1ng b\xE1u Gothic h\xE9 m\u1EDF ph\xE1t s\xE1ng-1_21"
+      rect:
+        serializedVersion: 2
+        x: 1078
+        y: 69
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15aef4f3e8cf0fcf0800000000000000
+      internalID: -220398693863396783
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "R\u01B0\u01A1ng b\xE1u Gothic h\xE9 m\u1EDF ph\xE1t s\xE1ng-1_22"
+      rect:
+        serializedVersion: 2
+        x: 450
+        y: 31
+        width: 34
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b692beedd7792a00800000000000000
+      internalID: 732248209500575409
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "R\u01B0\u01A1ng b\xE1u Gothic h\xE9 m\u1EDF ph\xE1t s\xE1ng-1_23"
+      rect:
+        serializedVersion: 2
+        x: 466
+        y: 47
+        width: 16
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 255c8069426efae80800000000000000
+      internalID: -8165054554589051566
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "R\u01B0\u01A1ng b\xE1u Gothic h\xE9 m\u1EDF ph\xE1t s\xE1ng-1_24"
+      rect:
+        serializedVersion: 2
+        x: 535
+        y: 54
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57ced69920c347390800000000000000
+      internalID: -7821560670973989771
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "R\u01B0\u01A1ng b\xE1u Gothic h\xE9 m\u1EDF ph\xE1t s\xE1ng-1_25"
+      rect:
+        serializedVersion: 2
+        x: 541
+        y: 33
+        width: 7
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20a1b3d8c4cb0c400800000000000000
+      internalID: 342480608653154818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "R\u01B0\u01A1ng b\xE1u Gothic h\xE9 m\u1EDF ph\xE1t s\xE1ng-1_26"
+      rect:
+        serializedVersion: 2
+        x: 613
+        y: 44
+        width: 18
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3f7e41bbe492ba30800000000000000
+      internalID: 4229606740067254078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "R\u01B0\u01A1ng b\xE1u Gothic h\xE9 m\u1EDF ph\xE1t s\xE1ng-1_27"
+      rect:
+        serializedVersion: 2
+        x: 703
+        y: 47
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bca210d90fffc8000800000000000000
+      internalID: 39687905630825163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "R\u01B0\u01A1ng b\xE1u Gothic h\xE9 m\u1EDF ph\xE1t s\xE1ng-1_28"
+      rect:
+        serializedVersion: 2
+        x: 1048
+        y: 47
+        width: 20
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: adafde7101461a3c0800000000000000
+      internalID: -4350085744779461926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "R\u01B0\u01A1ng b\xE1u Gothic h\xE9 m\u1EDF ph\xE1t s\xE1ng-1_29"
+      rect:
+        serializedVersion: 2
+        x: 531
+        y: 25
+        width: 11
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eafc65481f6056890800000000000000
+      internalID: -7465553172919562322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "R\u01B0\u01A1ng b\xE1u Gothic h\xE9 m\u1EDF ph\xE1t s\xE1ng-1_30"
+      rect:
+        serializedVersion: 2
+        x: 549
+        y: 33
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d259127e18f3b91c0800000000000000
+      internalID: -4495929975838239443
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "R\u01B0\u01A1ng b\xE1u Gothic h\xE9 m\u1EDF ph\xE1t s\xE1ng-1_31"
+      rect:
+        serializedVersion: 2
+        x: 590
+        y: 33
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52c12de086712e3c0800000000000000
+      internalID: -4331874155884307419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "R\u01B0\u01A1ng b\xE1u Gothic h\xE9 m\u1EDF ph\xE1t s\xE1ng-1_32"
+      rect:
+        serializedVersion: 2
+        x: 808
+        y: 17
+        width: 15
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4279b6876f4743d00800000000000000
+      internalID: 951514023213111076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "R\u01B0\u01A1ng b\xE1u Gothic h\xE9 m\u1EDF ph\xE1t s\xE1ng-1_33"
+      rect:
+        serializedVersion: 2
+        x: 559
+        y: 17
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 654952fb07c420050800000000000000
+      internalID: 5765254520114615382
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "R\u01B0\u01A1ng b\xE1u Gothic h\xE9 m\u1EDF ph\xE1t s\xE1ng-1_34"
+      rect:
+        serializedVersion: 2
+        x: 638
+        y: 15
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28fb20045d290a080800000000000000
+      internalID: -9178174595981459582
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "R\u01B0\u01A1ng b\xE1u Gothic h\xE9 m\u1EDF ph\xE1t s\xE1ng-1_35"
+      rect:
+        serializedVersion: 2
+        x: 660
+        y: 18
+        width: 18
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 422008d4efe382fe0800000000000000
+      internalID: -1213650837633498588
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "R\u01B0\u01A1ng b\xE1u Gothic h\xE9 m\u1EDF ph\xE1t s\xE1ng-1_36"
+      rect:
+        serializedVersion: 2
+        x: 773
+        y: 17
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1d243a291fd91930800000000000000
+      internalID: 4114565033754897694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "R\u01B0\u01A1ng b\xE1u Gothic h\xE9 m\u1EDF ph\xE1t s\xE1ng-1_37"
+      rect:
+        serializedVersion: 2
+        x: 782
+        y: 15
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 239276a4d1e436170800000000000000
+      internalID: 8170460036689504562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "R\u01B0\u01A1ng b\xE1u Gothic h\xE9 m\u1EDF ph\xE1t s\xE1ng-1_38"
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 15
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b7023b45880c2fe0800000000000000
+      internalID: -1212584831084263501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "R\u01B0\u01A1ng b\xE1u Gothic h\xE9 m\u1EDF ph\xE1t s\xE1ng-1_39"
+      rect:
+        serializedVersion: 2
+        x: 834
+        y: 0
+        width: 58
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 504ca8e95db81e870800000000000000
+      internalID: 8710396903915439109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "R\u01B0\u01A1ng b\xE1u Gothic h\xE9 m\u1EDF ph\xE1t s\xE1ng-1_40"
+      rect:
+        serializedVersion: 2
+        x: 984
+        y: 13
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3dd82e8258e64ffd0800000000000000
+      internalID: -2309099190738580013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      "R\u01B0\u01A1ng b\xE1u Gothic h\xE9 m\u1EDF ph\xE1t s\xE1ng-1_0": -1387731225453697000
+      "R\u01B0\u01A1ng b\xE1u Gothic h\xE9 m\u1EDF ph\xE1t s\xE1ng-1_1": -95850933459043881
+      "R\u01B0\u01A1ng b\xE1u Gothic h\xE9 m\u1EDF ph\xE1t s\xE1ng-1_10": 7169820405047265430
+      "R\u01B0\u01A1ng b\xE1u Gothic h\xE9 m\u1EDF ph\xE1t s\xE1ng-1_11": -6107314239471994755
+      "R\u01B0\u01A1ng b\xE1u Gothic h\xE9 m\u1EDF ph\xE1t s\xE1ng-1_12": -7992169680843865223
+      "R\u01B0\u01A1ng b\xE1u Gothic h\xE9 m\u1EDF ph\xE1t s\xE1ng-1_13": -6914676906177041567
+      "R\u01B0\u01A1ng b\xE1u Gothic h\xE9 m\u1EDF ph\xE1t s\xE1ng-1_14": 6563406546676523601
+      "R\u01B0\u01A1ng b\xE1u Gothic h\xE9 m\u1EDF ph\xE1t s\xE1ng-1_15": -8886698880562123950
+      "R\u01B0\u01A1ng b\xE1u Gothic h\xE9 m\u1EDF ph\xE1t s\xE1ng-1_16": 6089872853859848776
+      "R\u01B0\u01A1ng b\xE1u Gothic h\xE9 m\u1EDF ph\xE1t s\xE1ng-1_17": 7983699037537854554
+      "R\u01B0\u01A1ng b\xE1u Gothic h\xE9 m\u1EDF ph\xE1t s\xE1ng-1_18": 2200059756241396504
+      "R\u01B0\u01A1ng b\xE1u Gothic h\xE9 m\u1EDF ph\xE1t s\xE1ng-1_19": 3530150870508050515
+      "R\u01B0\u01A1ng b\xE1u Gothic h\xE9 m\u1EDF ph\xE1t s\xE1ng-1_2": -3979790551688762292
+      "R\u01B0\u01A1ng b\xE1u Gothic h\xE9 m\u1EDF ph\xE1t s\xE1ng-1_20": -1192564506408822015
+      "R\u01B0\u01A1ng b\xE1u Gothic h\xE9 m\u1EDF ph\xE1t s\xE1ng-1_21": -220398693863396783
+      "R\u01B0\u01A1ng b\xE1u Gothic h\xE9 m\u1EDF ph\xE1t s\xE1ng-1_22": 732248209500575409
+      "R\u01B0\u01A1ng b\xE1u Gothic h\xE9 m\u1EDF ph\xE1t s\xE1ng-1_23": -8165054554589051566
+      "R\u01B0\u01A1ng b\xE1u Gothic h\xE9 m\u1EDF ph\xE1t s\xE1ng-1_24": -7821560670973989771
+      "R\u01B0\u01A1ng b\xE1u Gothic h\xE9 m\u1EDF ph\xE1t s\xE1ng-1_25": 342480608653154818
+      "R\u01B0\u01A1ng b\xE1u Gothic h\xE9 m\u1EDF ph\xE1t s\xE1ng-1_26": 4229606740067254078
+      "R\u01B0\u01A1ng b\xE1u Gothic h\xE9 m\u1EDF ph\xE1t s\xE1ng-1_27": 39687905630825163
+      "R\u01B0\u01A1ng b\xE1u Gothic h\xE9 m\u1EDF ph\xE1t s\xE1ng-1_28": -4350085744779461926
+      "R\u01B0\u01A1ng b\xE1u Gothic h\xE9 m\u1EDF ph\xE1t s\xE1ng-1_29": -7465553172919562322
+      "R\u01B0\u01A1ng b\xE1u Gothic h\xE9 m\u1EDF ph\xE1t s\xE1ng-1_3": 455429069260992424
+      "R\u01B0\u01A1ng b\xE1u Gothic h\xE9 m\u1EDF ph\xE1t s\xE1ng-1_30": -4495929975838239443
+      "R\u01B0\u01A1ng b\xE1u Gothic h\xE9 m\u1EDF ph\xE1t s\xE1ng-1_31": -4331874155884307419
+      "R\u01B0\u01A1ng b\xE1u Gothic h\xE9 m\u1EDF ph\xE1t s\xE1ng-1_32": 951514023213111076
+      "R\u01B0\u01A1ng b\xE1u Gothic h\xE9 m\u1EDF ph\xE1t s\xE1ng-1_33": 5765254520114615382
+      "R\u01B0\u01A1ng b\xE1u Gothic h\xE9 m\u1EDF ph\xE1t s\xE1ng-1_34": -9178174595981459582
+      "R\u01B0\u01A1ng b\xE1u Gothic h\xE9 m\u1EDF ph\xE1t s\xE1ng-1_35": -1213650837633498588
+      "R\u01B0\u01A1ng b\xE1u Gothic h\xE9 m\u1EDF ph\xE1t s\xE1ng-1_36": 4114565033754897694
+      "R\u01B0\u01A1ng b\xE1u Gothic h\xE9 m\u1EDF ph\xE1t s\xE1ng-1_37": 8170460036689504562
+      "R\u01B0\u01A1ng b\xE1u Gothic h\xE9 m\u1EDF ph\xE1t s\xE1ng-1_38": -1212584831084263501
+      "R\u01B0\u01A1ng b\xE1u Gothic h\xE9 m\u1EDF ph\xE1t s\xE1ng-1_39": 8710396903915439109
+      "R\u01B0\u01A1ng b\xE1u Gothic h\xE9 m\u1EDF ph\xE1t s\xE1ng-1_4": -3849138758079511366
+      "R\u01B0\u01A1ng b\xE1u Gothic h\xE9 m\u1EDF ph\xE1t s\xE1ng-1_40": -2309099190738580013
+      "R\u01B0\u01A1ng b\xE1u Gothic h\xE9 m\u1EDF ph\xE1t s\xE1ng-1_5": 4894361082889718396
+      "R\u01B0\u01A1ng b\xE1u Gothic h\xE9 m\u1EDF ph\xE1t s\xE1ng-1_6": -3307466636810391796
+      "R\u01B0\u01A1ng b\xE1u Gothic h\xE9 m\u1EDF ph\xE1t s\xE1ng-1_7": 5872505010180539452
+      "R\u01B0\u01A1ng b\xE1u Gothic h\xE9 m\u1EDF ph\xE1t s\xE1ng-1_8": -8481004418774325718
+      "R\u01B0\u01A1ng b\xE1u Gothic h\xE9 m\u1EDF ph\xE1t s\xE1ng-1_9": -9021155426260375435
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

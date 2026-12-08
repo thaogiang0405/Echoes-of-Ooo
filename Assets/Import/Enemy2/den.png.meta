@@ -1,0 +1,2145 @@
+fileFormatVersion: 2
+guid: 7e66998562a053d41a258211ae543550
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3061638597932137267
+    second: den_0
+  - first:
+      213: 4946463449519651935
+    second: den_1
+  - first:
+      213: -5388891672035456598
+    second: den_2
+  - first:
+      213: -8469729442950980932
+    second: den_3
+  - first:
+      213: 4395814548224279961
+    second: den_4
+  - first:
+      213: 5773223079951946617
+    second: den_5
+  - first:
+      213: -6087637585865973620
+    second: den_6
+  - first:
+      213: 5428330230517458799
+    second: den_7
+  - first:
+      213: -7339552935955592103
+    second: den_8
+  - first:
+      213: -2403616710891772967
+    second: den_9
+  - first:
+      213: -3739416182791370287
+    second: den_10
+  - first:
+      213: -1701961479220507752
+    second: den_11
+  - first:
+      213: -3570931833025422804
+    second: den_12
+  - first:
+      213: -3816497944519391539
+    second: den_13
+  - first:
+      213: 7245061404078414681
+    second: den_14
+  - first:
+      213: 4568416058075131441
+    second: den_15
+  - first:
+      213: -2533228575706788567
+    second: den_16
+  - first:
+      213: 554705737477031475
+    second: den_17
+  - first:
+      213: 5926960079652817063
+    second: den_18
+  - first:
+      213: -1493834227641705865
+    second: den_19
+  - first:
+      213: -4919942482500099514
+    second: den_20
+  - first:
+      213: 8806913879516453427
+    second: den_21
+  - first:
+      213: -5723792196550521659
+    second: den_22
+  - first:
+      213: 488819880064102185
+    second: den_23
+  - first:
+      213: 61852228183237547
+    second: den_24
+  - first:
+      213: -7611518075630625311
+    second: den_25
+  - first:
+      213: 863462320938188990
+    second: den_26
+  - first:
+      213: 6190697769469495608
+    second: den_27
+  - first:
+      213: -644650862063431773
+    second: den_28
+  - first:
+      213: 8304275879263395504
+    second: den_29
+  - first:
+      213: 8018824791170941451
+    second: den_30
+  - first:
+      213: -5319889006631815916
+    second: den_31
+  - first:
+      213: -3776146992429503515
+    second: den_32
+  - first:
+      213: -3376286673574675663
+    second: den_33
+  - first:
+      213: -4362944073862252010
+    second: den_34
+  - first:
+      213: -1371578016872082309
+    second: den_35
+  - first:
+      213: 4216700740978920550
+    second: den_36
+  - first:
+      213: 4039082463031216390
+    second: den_37
+  - first:
+      213: 6926940468722158238
+    second: den_38
+  - first:
+      213: -642400511455977119
+    second: den_39
+  - first:
+      213: 3798934115386959492
+    second: den_40
+  - first:
+      213: -1851804067215038572
+    second: den_41
+  - first:
+      213: 1958372204318089329
+    second: den_42
+  - first:
+      213: -8201299292970088970
+    second: den_43
+  - first:
+      213: -8570882898926588773
+    second: den_44
+  - first:
+      213: -4366495264043314626
+    second: den_45
+  - first:
+      213: -7677743839805808051
+    second: den_46
+  - first:
+      213: 1465183742469445460
+    second: den_47
+  - first:
+      213: -6762391046101226245
+    second: den_48
+  - first:
+      213: -8216889898145742916
+    second: den_49
+  - first:
+      213: 5357841705462142885
+    second: den_50
+  - first:
+      213: -4941817458547348043
+    second: den_51
+  - first:
+      213: 3502046663465578002
+    second: den_52
+  - first:
+      213: 5343865156900600694
+    second: den_53
+  - first:
+      213: -794369592419706231
+    second: den_54
+  - first:
+      213: -3551724534974702366
+    second: den_55
+  - first:
+      213: -2677994771545732596
+    second: den_56
+  - first:
+      213: -862448357690953503
+    second: den_57
+  - first:
+      213: 2947812193862149996
+    second: den_58
+  - first:
+      213: 5029911991258327208
+    second: den_59
+  - first:
+      213: 7909897522373792344
+    second: den_60
+  - first:
+      213: -7105262747227311015
+    second: den_61
+  - first:
+      213: -7118971360225257385
+    second: den_62
+  - first:
+      213: -3376125615118210934
+    second: den_63
+  - first:
+      213: -4206102475421039335
+    second: den_64
+  - first:
+      213: 1753833099366217606
+    second: den_65
+  - first:
+      213: -4043173645935925501
+    second: den_66
+  - first:
+      213: 7465222899563529610
+    second: den_67
+  - first:
+      213: 3284664292720404985
+    second: den_68
+  - first:
+      213: 4054523132124373091
+    second: den_69
+  - first:
+      213: -7443089389836458565
+    second: den_70
+  - first:
+      213: -5659748032427910064
+    second: den_71
+  - first:
+      213: 4308189937029875050
+    second: den_72
+  - first:
+      213: -3679446593502414072
+    second: den_73
+  - first:
+      213: 3147327907529605833
+    second: den_74
+  - first:
+      213: 3615615384491610979
+    second: den_75
+  - first:
+      213: 8975551316915015914
+    second: den_76
+  - first:
+      213: -846333107153309360
+    second: den_77
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: den_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 23
+        width: 1237
+        height: 1203
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33bbe5465102d7a20800000000000000
+      internalID: 3061638597932137267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: den_1
+      rect:
+        serializedVersion: 2
+        x: 530
+        y: 1140
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5c7213cc4e55a440800000000000000
+      internalID: 4946463449519651935
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: den_2
+      rect:
+        serializedVersion: 2
+        x: 602
+        y: 1092
+        width: 8
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa9044b639fc635b0800000000000000
+      internalID: -5388891672035456598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: den_3
+      rect:
+        serializedVersion: 2
+        x: 593
+        y: 1011
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cba5d3932f9757a80800000000000000
+      internalID: -8469729442950980932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: den_4
+      rect:
+        serializedVersion: 2
+        x: 619
+        y: 985
+        width: 23
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9950765aa02110d30800000000000000
+      internalID: 4395814548224279961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: den_5
+      rect:
+        serializedVersion: 2
+        x: 946
+        y: 1020
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9735f99adcb9e1050800000000000000
+      internalID: 5773223079951946617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: den_6
+      rect:
+        serializedVersion: 2
+        x: 513
+        y: 1004
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c80642d8edd548ba0800000000000000
+      internalID: -6087637585865973620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: den_7
+      rect:
+        serializedVersion: 2
+        x: 665
+        y: 980
+        width: 21
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f67e189859d455b40800000000000000
+      internalID: 5428330230517458799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: den_8
+      rect:
+        serializedVersion: 2
+        x: 488
+        y: 988
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95c013acd7ba42a90800000000000000
+      internalID: -7339552935955592103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: den_9
+      rect:
+        serializedVersion: 2
+        x: 504
+        y: 978
+        width: 42
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d36a1b1653a4aed0800000000000000
+      internalID: -2403616710891772967
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: den_10
+      rect:
+        serializedVersion: 2
+        x: 619
+        y: 974
+        width: 7
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d98f554bccea1cc0800000000000000
+      internalID: -3739416182791370287
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: den_11
+      rect:
+        serializedVersion: 2
+        x: 641
+        y: 982
+        width: 23
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89bc9a15d0b6168e0800000000000000
+      internalID: -1701961479220507752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: den_12
+      rect:
+        serializedVersion: 2
+        x: 443
+        y: 923
+        width: 58
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2a926fda60817ec0800000000000000
+      internalID: -3570931833025422804
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: den_13
+      rect:
+        serializedVersion: 2
+        x: 621
+        y: 859
+        width: 130
+        height: 127
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc6c9e21753190bc0800000000000000
+      internalID: -3816497944519391539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: den_14
+      rect:
+        serializedVersion: 2
+        x: 1029
+        y: 660
+        width: 55
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95b9cf506f0ab8460800000000000000
+      internalID: 7245061404078414681
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: den_15
+      rect:
+        serializedVersion: 2
+        x: 1025
+        y: 626
+        width: 19
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13e22c74336466f30800000000000000
+      internalID: 4568416058075131441
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: den_16
+      rect:
+        serializedVersion: 2
+        x: 1075
+        y: 628
+        width: 17
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92dc022380a28dcd0800000000000000
+      internalID: -2533228575706788567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: den_17
+      rect:
+        serializedVersion: 2
+        x: 1027
+        y: 599
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3368035ede5b2b700800000000000000
+      internalID: 554705737477031475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: den_18
+      rect:
+        serializedVersion: 2
+        x: 107
+        y: 536
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a880a14acac04250800000000000000
+      internalID: 5926960079652817063
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: den_19
+      rect:
+        serializedVersion: 2
+        x: 1155
+        y: 513
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77a98144fa5d44be0800000000000000
+      internalID: -1493834227641705865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: den_20
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 455
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6426a3f016ad8bbb0800000000000000
+      internalID: -4919942482500099514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: den_21
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 456
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33a190c2381783a70800000000000000
+      internalID: 8806913879516453427
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: den_22
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 425
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5cc047cb2510190b0800000000000000
+      internalID: -5723792196550521659
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: den_23
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 418
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92fae5e4713a8c600800000000000000
+      internalID: 488819880064102185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: den_24
+      rect:
+        serializedVersion: 2
+        x: 1158
+        y: 403
+        width: 15
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba3ad69164ebbd000800000000000000
+      internalID: 61852228183237547
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: den_25
+      rect:
+        serializedVersion: 2
+        x: 1141
+        y: 345
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ed529443a47e5690800000000000000
+      internalID: -7611518075630625311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: den_26
+      rect:
+        serializedVersion: 2
+        x: 281
+        y: 208
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb08474f762abfb00800000000000000
+      internalID: 863462320938188990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: den_27
+      rect:
+        serializedVersion: 2
+        x: 370
+        y: 208
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 839480552d6c9e550800000000000000
+      internalID: 6190697769469495608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: den_28
+      rect:
+        serializedVersion: 2
+        x: 754
+        y: 197
+        width: 15
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3af4f8ad47dbd07f0800000000000000
+      internalID: -644650862063431773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: den_29
+      rect:
+        serializedVersion: 2
+        x: 780
+        y: 214
+        width: 7
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0bed65c0ae6be3370800000000000000
+      internalID: 8304275879263395504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: den_30
+      rect:
+        serializedVersion: 2
+        x: 852
+        y: 209
+        width: 23
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0207d979a6984f60800000000000000
+      internalID: 8018824791170941451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: den_31
+      rect:
+        serializedVersion: 2
+        x: 297
+        y: 162
+        width: 32
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 415743b6225fb26b0800000000000000
+      internalID: -5319889006631815916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: den_32
+      rect:
+        serializedVersion: 2
+        x: 442
+        y: 192
+        width: 35
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5eb6498315e689bc0800000000000000
+      internalID: -3776146992429503515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: den_33
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 183
+        width: 9
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13b32b1a8250521d0800000000000000
+      internalID: -3376286673574675663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: den_34
+      rect:
+        serializedVersion: 2
+        x: 488
+        y: 174
+        width: 28
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61a7b8e0b75b373c0800000000000000
+      internalID: -4362944073862252010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: den_35
+      rect:
+        serializedVersion: 2
+        x: 778
+        y: 191
+        width: 13
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b74da928f0d27fce0800000000000000
+      internalID: -1371578016872082309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: den_36
+      rect:
+        serializedVersion: 2
+        x: 943
+        y: 192
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66ccc2e9bfab48a30800000000000000
+      internalID: 4216700740978920550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: den_37
+      rect:
+        serializedVersion: 2
+        x: 281
+        y: 176
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6094c73a914bd0830800000000000000
+      internalID: 4039082463031216390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: den_38
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 160
+        width: 7
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9a4672e7af612060800000000000000
+      internalID: 6926940468722158238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: den_39
+      rect:
+        serializedVersion: 2
+        x: 354
+        y: 164
+        width: 15
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 161232f632cb517f0800000000000000
+      internalID: -642400511455977119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: den_40
+      rect:
+        serializedVersion: 2
+        x: 402
+        y: 177
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 486a0c8437688b430800000000000000
+      internalID: 3798934115386959492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: den_41
+      rect:
+        serializedVersion: 2
+        x: 729
+        y: 168
+        width: 10
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 497260c13021d46e0800000000000000
+      internalID: -1851804067215038572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: den_42
+      rect:
+        serializedVersion: 2
+        x: 737
+        y: 161
+        width: 12
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 170e068d4298d2b10800000000000000
+      internalID: 1958372204318089329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: den_43
+      rect:
+        serializedVersion: 2
+        x: 743
+        y: 178
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f50bd1deb12f2e80800000000000000
+      internalID: -8201299292970088970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: den_44
+      rect:
+        serializedVersion: 2
+        x: 744
+        y: 174
+        width: 19
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9ca206f96b1e0980800000000000000
+      internalID: -8570882898926588773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: den_45
+      rect:
+        serializedVersion: 2
+        x: 802
+        y: 144
+        width: 33
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e32d54921b71763c0800000000000000
+      internalID: -4366495264043314626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: den_46
+      rect:
+        serializedVersion: 2
+        x: 834
+        y: 150
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d426ee7f7ac237590800000000000000
+      internalID: -7677743839805808051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: den_47
+      rect:
+        serializedVersion: 2
+        x: 860
+        y: 168
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4579194d9d0655410800000000000000
+      internalID: 1465183742469445460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: den_48
+      rect:
+        serializedVersion: 2
+        x: 924
+        y: 178
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfcaad81c292722a0800000000000000
+      internalID: -6762391046101226245
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: den_49
+      rect:
+        serializedVersion: 2
+        x: 329
+        y: 150
+        width: 12
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cbff68e2c2eb7fd80800000000000000
+      internalID: -8216889898145742916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: den_50
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 156
+        width: 11
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a718d0e4a0ea5a40800000000000000
+      internalID: 5357841705462142885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: den_51
+      rect:
+        serializedVersion: 2
+        x: 498
+        y: 150
+        width: 18
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bd267e44332b6bb0800000000000000
+      internalID: -4941817458547348043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: den_52
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 160
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21e25b2c2e4c99030800000000000000
+      internalID: 3502046663465578002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: den_53
+      rect:
+        serializedVersion: 2
+        x: 520
+        y: 160
+        width: 6
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67bb5a41c09392a40800000000000000
+      internalID: 5343865156900600694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: den_54
+      rect:
+        serializedVersion: 2
+        x: 625
+        y: 148
+        width: 16
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98a937f7015d9f4f0800000000000000
+      internalID: -794369592419706231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: den_55
+      rect:
+        serializedVersion: 2
+        x: 721
+        y: 152
+        width: 18
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ec1bc07a5db5bec0800000000000000
+      internalID: -3551724534974702366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: den_56
+      rect:
+        serializedVersion: 2
+        x: 826
+        y: 146
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0ac9a3a1f9d5dad0800000000000000
+      internalID: -2677994771545732596
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: den_57
+      rect:
+        serializedVersion: 2
+        x: 850
+        y: 124
+        width: 21
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e036b2c9c7f704f0800000000000000
+      internalID: -862448357690953503
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: den_58
+      rect:
+        serializedVersion: 2
+        x: 858
+        y: 152
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c67e7b7729bb8e820800000000000000
+      internalID: 2947812193862149996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: den_59
+      rect:
+        serializedVersion: 2
+        x: 918
+        y: 150
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a82e627e46ddc540800000000000000
+      internalID: 5029911991258327208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: den_60
+      rect:
+        serializedVersion: 2
+        x: 329
+        y: 145
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85215de53e995cd60800000000000000
+      internalID: 7909897522373792344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: den_61
+      rect:
+        serializedVersion: 2
+        x: 502
+        y: 142
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95433bb3d29056d90800000000000000
+      internalID: -7105262747227311015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: den_62
+      rect:
+        serializedVersion: 2
+        x: 536
+        y: 128
+        width: 22
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 758189b0445543d90800000000000000
+      internalID: -7118971360225257385
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: den_63
+      rect:
+        serializedVersion: 2
+        x: 705
+        y: 134
+        width: 7
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8828c9f3a79521d0800000000000000
+      internalID: -3376125615118210934
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: den_64
+      rect:
+        serializedVersion: 2
+        x: 711
+        y: 140
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91543af551ce0a5c0800000000000000
+      internalID: -4206102475421039335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: den_65
+      rect:
+        serializedVersion: 2
+        x: 713
+        y: 150
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 687bb0369edd65810800000000000000
+      internalID: 1753833099366217606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: den_66
+      rect:
+        serializedVersion: 2
+        x: 770
+        y: 134
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 307a4cc9df2c3e7c0800000000000000
+      internalID: -4043173645935925501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: den_67
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 129
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a858899bcacc99760800000000000000
+      internalID: 7465222899563529610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: den_68
+      rect:
+        serializedVersion: 2
+        x: 523
+        y: 138
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f9620675c8759d20800000000000000
+      internalID: 3284664292720404985
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: den_69
+      rect:
+        serializedVersion: 2
+        x: 577
+        y: 108
+        width: 17
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 360a0ef8e4f844830800000000000000
+      internalID: 4054523132124373091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: den_70
+      rect:
+        serializedVersion: 2
+        x: 697
+        y: 136
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb5a15792a5d4b890800000000000000
+      internalID: -7443089389836458565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: den_71
+      rect:
+        serializedVersion: 2
+        x: 572
+        y: 128
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05c1be0b6298471b0800000000000000
+      internalID: -5659748032427910064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: den_72
+      rect:
+        serializedVersion: 2
+        x: 605
+        y: 102
+        width: 13
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6504950ce3c9cb30800000000000000
+      internalID: 4308189937029875050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: den_73
+      rect:
+        serializedVersion: 2
+        x: 659
+        y: 111
+        width: 15
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80b744851daffecc0800000000000000
+      internalID: -3679446593502414072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: den_74
+      rect:
+        serializedVersion: 2
+        x: 555
+        y: 111
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c2c9ff7e0e8dab20800000000000000
+      internalID: 3147327907529605833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: den_75
+      rect:
+        serializedVersion: 2
+        x: 587
+        y: 97
+        width: 7
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3635f0d290f3d2230800000000000000
+      internalID: 3615615384491610979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: den_76
+      rect:
+        serializedVersion: 2
+        x: 723
+        y: 119
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae052044e509f8c70800000000000000
+      internalID: 8975551316915015914
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: den_77
+      rect:
+        serializedVersion: 2
+        x: 609
+        y: 85
+        width: 15
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 051797ae5883144f0800000000000000
+      internalID: -846333107153309360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      den_0: 3061638597932137267
+      den_1: 4946463449519651935
+      den_10: -3739416182791370287
+      den_11: -1701961479220507752
+      den_12: -3570931833025422804
+      den_13: -3816497944519391539
+      den_14: 7245061404078414681
+      den_15: 4568416058075131441
+      den_16: -2533228575706788567
+      den_17: 554705737477031475
+      den_18: 5926960079652817063
+      den_19: -1493834227641705865
+      den_2: -5388891672035456598
+      den_20: -4919942482500099514
+      den_21: 8806913879516453427
+      den_22: -5723792196550521659
+      den_23: 488819880064102185
+      den_24: 61852228183237547
+      den_25: -7611518075630625311
+      den_26: 863462320938188990
+      den_27: 6190697769469495608
+      den_28: -644650862063431773
+      den_29: 8304275879263395504
+      den_3: -8469729442950980932
+      den_30: 8018824791170941451
+      den_31: -5319889006631815916
+      den_32: -3776146992429503515
+      den_33: -3376286673574675663
+      den_34: -4362944073862252010
+      den_35: -1371578016872082309
+      den_36: 4216700740978920550
+      den_37: 4039082463031216390
+      den_38: 6926940468722158238
+      den_39: -642400511455977119
+      den_4: 4395814548224279961
+      den_40: 3798934115386959492
+      den_41: -1851804067215038572
+      den_42: 1958372204318089329
+      den_43: -8201299292970088970
+      den_44: -8570882898926588773
+      den_45: -4366495264043314626
+      den_46: -7677743839805808051
+      den_47: 1465183742469445460
+      den_48: -6762391046101226245
+      den_49: -8216889898145742916
+      den_5: 5773223079951946617
+      den_50: 5357841705462142885
+      den_51: -4941817458547348043
+      den_52: 3502046663465578002
+      den_53: 5343865156900600694
+      den_54: -794369592419706231
+      den_55: -3551724534974702366
+      den_56: -2677994771545732596
+      den_57: -862448357690953503
+      den_58: 2947812193862149996
+      den_59: 5029911991258327208
+      den_6: -6087637585865973620
+      den_60: 7909897522373792344
+      den_61: -7105262747227311015
+      den_62: -7118971360225257385
+      den_63: -3376125615118210934
+      den_64: -4206102475421039335
+      den_65: 1753833099366217606
+      den_66: -4043173645935925501
+      den_67: 7465222899563529610
+      den_68: 3284664292720404985
+      den_69: 4054523132124373091
+      den_7: 5428330230517458799
+      den_70: -7443089389836458565
+      den_71: -5659748032427910064
+      den_72: 4308189937029875050
+      den_73: -3679446593502414072
+      den_74: 3147327907529605833
+      den_75: 3615615384491610979
+      den_76: 8975551316915015914
+      den_77: -846333107153309360
+      den_8: -7339552935955592103
+      den_9: -2403616710891772967
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

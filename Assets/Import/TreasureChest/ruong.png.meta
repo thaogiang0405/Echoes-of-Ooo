@@ -1,0 +1,1001 @@
+fileFormatVersion: 2
+guid: 30264eddabac5e14aba3b3248603ef94
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8981455096620663927
+    second: ruong_0
+  - first:
+      213: 2126848626642928389
+    second: ruong_1
+  - first:
+      213: -1087243996039419446
+    second: ruong_2
+  - first:
+      213: -3728467601760789033
+    second: ruong_3
+  - first:
+      213: 7019990359007621753
+    second: ruong_4
+  - first:
+      213: 6325888121667287221
+    second: ruong_5
+  - first:
+      213: 7968124480972194772
+    second: ruong_6
+  - first:
+      213: 513524653981047182
+    second: ruong_7
+  - first:
+      213: -1448904165231887406
+    second: ruong_8
+  - first:
+      213: 8904733237986088217
+    second: ruong_9
+  - first:
+      213: 6238668175447329609
+    second: ruong_10
+  - first:
+      213: 7090652253903438685
+    second: ruong_11
+  - first:
+      213: 6803313887040756218
+    second: ruong_12
+  - first:
+      213: -8045285795232476201
+    second: ruong_13
+  - first:
+      213: 2660560464988101362
+    second: ruong_14
+  - first:
+      213: 3375866583136556108
+    second: ruong_15
+  - first:
+      213: -7976294067721612616
+    second: ruong_16
+  - first:
+      213: 2421253445553138677
+    second: ruong_17
+  - first:
+      213: 1851700347104741565
+    second: ruong_18
+  - first:
+      213: 1718080252515753397
+    second: ruong_19
+  - first:
+      213: -3153614993129872062
+    second: ruong_20
+  - first:
+      213: -94067757043954642
+    second: ruong_21
+  - first:
+      213: 8543239613563989778
+    second: ruong_22
+  - first:
+      213: -1793347067920860846
+    second: ruong_23
+  - first:
+      213: -8028415305308697829
+    second: ruong_24
+  - first:
+      213: 2141595478150782328
+    second: ruong_25
+  - first:
+      213: -7166967602960658128
+    second: ruong_26
+  - first:
+      213: -1690365646729712584
+    second: ruong_27
+  - first:
+      213: 386615344226717528
+    second: ruong_28
+  - first:
+      213: 7029834644316143400
+    second: ruong_29
+  - first:
+      213: -7789584166229288439
+    second: ruong_30
+  - first:
+      213: 6700706185937883240
+    second: ruong_31
+  - first:
+      213: 4140799482946087347
+    second: ruong_32
+  - first:
+      213: -3530666491531986801
+    second: ruong_33
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: ruong_0
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 0
+        width: 1251
+        height: 1000
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98bbdc7ec267b5380800000000000000
+      internalID: -8981455096620663927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ruong_1
+      rect:
+        serializedVersion: 2
+        x: 439
+        y: 979
+        width: 58
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5034412be85148d10800000000000000
+      internalID: 2126848626642928389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ruong_2
+      rect:
+        serializedVersion: 2
+        x: 232
+        y: 775
+        width: 9
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac9e4e7985559e0f0800000000000000
+      internalID: -1087243996039419446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ruong_3
+      rect:
+        serializedVersion: 2
+        x: 1374
+        y: 703
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ddde707872d14cc0800000000000000
+      internalID: -3728467601760789033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ruong_4
+      rect:
+        serializedVersion: 2
+        x: 1382
+        y: 703
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 972f05bb9040c6160800000000000000
+      internalID: 7019990359007621753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ruong_5
+      rect:
+        serializedVersion: 2
+        x: 1362
+        y: 625
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b877dc0bb11ac750800000000000000
+      internalID: 6325888121667287221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ruong_6
+      rect:
+        serializedVersion: 2
+        x: 1344
+        y: 241
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d3017e9ff6749e60800000000000000
+      internalID: 7968124480972194772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ruong_7
+      rect:
+        serializedVersion: 2
+        x: 1144
+        y: 151
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8912f7b3f7602700800000000000000
+      internalID: 513524653981047182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ruong_8
+      rect:
+        serializedVersion: 2
+        x: 464
+        y: 118
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2dbf4cd965574ebe0800000000000000
+      internalID: -1448904165231887406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ruong_9
+      rect:
+        serializedVersion: 2
+        x: 688
+        y: 132
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91556cd53b7f39b70800000000000000
+      internalID: 8904733237986088217
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ruong_10
+      rect:
+        serializedVersion: 2
+        x: 694
+        y: 130
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94b8215d6a3349650800000000000000
+      internalID: 6238668175447329609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ruong_11
+      rect:
+        serializedVersion: 2
+        x: 1136
+        y: 125
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d53ccb338ae076260800000000000000
+      internalID: 7090652253903438685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ruong_12
+      rect:
+        serializedVersion: 2
+        x: 472
+        y: 79
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af9db8c4fe93a6e50800000000000000
+      internalID: 6803313887040756218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ruong_13
+      rect:
+        serializedVersion: 2
+        x: 494
+        y: 69
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d31caae137695090800000000000000
+      internalID: -8045285795232476201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ruong_14
+      rect:
+        serializedVersion: 2
+        x: 504
+        y: 79
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2fa501b85a53ce420800000000000000
+      internalID: 2660560464988101362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ruong_15
+      rect:
+        serializedVersion: 2
+        x: 654
+        y: 81
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4457f075cc79de20800000000000000
+      internalID: 3375866583136556108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ruong_16
+      rect:
+        serializedVersion: 2
+        x: 1102
+        y: 63
+        width: 9
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b2d56d3ec28e4190800000000000000
+      internalID: -7976294067721612616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ruong_17
+      rect:
+        serializedVersion: 2
+        x: 276
+        y: 49
+        width: 11
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5fba26d2e250a9120800000000000000
+      internalID: 2421253445553138677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ruong_18
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 49
+        width: 21
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db845aba7af82b910800000000000000
+      internalID: 1851700347104741565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ruong_19
+      rect:
+        serializedVersion: 2
+        x: 504
+        y: 63
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bd90da03e8d7d710800000000000000
+      internalID: 1718080252515753397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ruong_20
+      rect:
+        serializedVersion: 2
+        x: 518
+        y: 59
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 245e5205fdb1c34d0800000000000000
+      internalID: -3153614993129872062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ruong_21
+      rect:
+        serializedVersion: 2
+        x: 584
+        y: 63
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2cc3949fddc1bef0800000000000000
+      internalID: -94067757043954642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ruong_22
+      rect:
+        serializedVersion: 2
+        x: 636
+        y: 43
+        width: 42
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21fe68d1a2faf8670800000000000000
+      internalID: 8543239613563989778
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ruong_23
+      rect:
+        serializedVersion: 2
+        x: 774
+        y: 63
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 259b691e750cc17e0800000000000000
+      internalID: -1793347067920860846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ruong_24
+      rect:
+        serializedVersion: 2
+        x: 1094
+        y: 65
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1b04c1f0d6559090800000000000000
+      internalID: -8028415305308697829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ruong_25
+      rect:
+        serializedVersion: 2
+        x: 462
+        y: 45
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87d92cf9db978bd10800000000000000
+      internalID: 2141595478150782328
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ruong_26
+      rect:
+        serializedVersion: 2
+        x: 842
+        y: 31
+        width: 25
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0311cc4ffe0d98c90800000000000000
+      internalID: -7166967602960658128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ruong_27
+      rect:
+        serializedVersion: 2
+        x: 870
+        y: 34
+        width: 25
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83ce626766d9a88e0800000000000000
+      internalID: -1690365646729712584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ruong_28
+      rect:
+        serializedVersion: 2
+        x: 936
+        y: 53
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85f49517b988d5500800000000000000
+      internalID: 386615344226717528
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ruong_29
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 31
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82fb2340d5dfe8160800000000000000
+      internalID: 7029834644316143400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ruong_30
+      rect:
+        serializedVersion: 2
+        x: 516
+        y: 37
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90a55e7c876d5e390800000000000000
+      internalID: -7789584166229288439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ruong_31
+      rect:
+        serializedVersion: 2
+        x: 866
+        y: 43
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 860171536c0bdfc50800000000000000
+      internalID: 6700706185937883240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ruong_32
+      rect:
+        serializedVersion: 2
+        x: 912
+        y: 33
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b96f1bd033177930800000000000000
+      internalID: 4140799482946087347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ruong_33
+      rect:
+        serializedVersion: 2
+        x: 1014
+        y: 25
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f887cdf388d800fc0800000000000000
+      internalID: -3530666491531986801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      ruong_0: -8981455096620663927
+      ruong_1: 2126848626642928389
+      ruong_10: 6238668175447329609
+      ruong_11: 7090652253903438685
+      ruong_12: 6803313887040756218
+      ruong_13: -8045285795232476201
+      ruong_14: 2660560464988101362
+      ruong_15: 3375866583136556108
+      ruong_16: -7976294067721612616
+      ruong_17: 2421253445553138677
+      ruong_18: 1851700347104741565
+      ruong_19: 1718080252515753397
+      ruong_2: -1087243996039419446
+      ruong_20: -3153614993129872062
+      ruong_21: -94067757043954642
+      ruong_22: 8543239613563989778
+      ruong_23: -1793347067920860846
+      ruong_24: -8028415305308697829
+      ruong_25: 2141595478150782328
+      ruong_26: -7166967602960658128
+      ruong_27: -1690365646729712584
+      ruong_28: 386615344226717528
+      ruong_29: 7029834644316143400
+      ruong_3: -3728467601760789033
+      ruong_30: -7789584166229288439
+      ruong_31: 6700706185937883240
+      ruong_32: 4140799482946087347
+      ruong_33: -3530666491531986801
+      ruong_4: 7019990359007621753
+      ruong_5: 6325888121667287221
+      ruong_6: 7968124480972194772
+      ruong_7: 513524653981047182
+      ruong_8: -1448904165231887406
+      ruong_9: 8904733237986088217
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

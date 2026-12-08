@@ -1,0 +1,767 @@
+fileFormatVersion: 2
+guid: e61b7e90101ff3947bbdf0efaf5a2892
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4008005069889488021
+    second: "Bi\u1EC3n ch\u1EC9 \u0111\u01B0\u1EDDng g\u1ED7 gothic pixel art_0"
+  - first:
+      213: -40981592003344792
+    second: "Bi\u1EC3n ch\u1EC9 \u0111\u01B0\u1EDDng g\u1ED7 gothic pixel art_1"
+  - first:
+      213: -8048994970742669059
+    second: "Bi\u1EC3n ch\u1EC9 \u0111\u01B0\u1EDDng g\u1ED7 gothic pixel art_2"
+  - first:
+      213: -237246180027085134
+    second: "Bi\u1EC3n ch\u1EC9 \u0111\u01B0\u1EDDng g\u1ED7 gothic pixel art_3"
+  - first:
+      213: 9042222959688397183
+    second: "Bi\u1EC3n ch\u1EC9 \u0111\u01B0\u1EDDng g\u1ED7 gothic pixel art_4"
+  - first:
+      213: 6625958706235470285
+    second: "Bi\u1EC3n ch\u1EC9 \u0111\u01B0\u1EDDng g\u1ED7 gothic pixel art_5"
+  - first:
+      213: -8108398922052476273
+    second: "Bi\u1EC3n ch\u1EC9 \u0111\u01B0\u1EDDng g\u1ED7 gothic pixel art_6"
+  - first:
+      213: 1479117826056304666
+    second: "Bi\u1EC3n ch\u1EC9 \u0111\u01B0\u1EDDng g\u1ED7 gothic pixel art_7"
+  - first:
+      213: -2088975428632576801
+    second: "Bi\u1EC3n ch\u1EC9 \u0111\u01B0\u1EDDng g\u1ED7 gothic pixel art_8"
+  - first:
+      213: -3077074290569233511
+    second: "Bi\u1EC3n ch\u1EC9 \u0111\u01B0\u1EDDng g\u1ED7 gothic pixel art_9"
+  - first:
+      213: -5766111537748403093
+    second: "Bi\u1EC3n ch\u1EC9 \u0111\u01B0\u1EDDng g\u1ED7 gothic pixel art_10"
+  - first:
+      213: -8381265219435338383
+    second: "Bi\u1EC3n ch\u1EC9 \u0111\u01B0\u1EDDng g\u1ED7 gothic pixel art_11"
+  - first:
+      213: 8613122274136337189
+    second: "Bi\u1EC3n ch\u1EC9 \u0111\u01B0\u1EDDng g\u1ED7 gothic pixel art_12"
+  - first:
+      213: 7321350383939675896
+    second: "Bi\u1EC3n ch\u1EC9 \u0111\u01B0\u1EDDng g\u1ED7 gothic pixel art_13"
+  - first:
+      213: -2614688913246530704
+    second: "Bi\u1EC3n ch\u1EC9 \u0111\u01B0\u1EDDng g\u1ED7 gothic pixel art_14"
+  - first:
+      213: -8403277533719499072
+    second: "Bi\u1EC3n ch\u1EC9 \u0111\u01B0\u1EDDng g\u1ED7 gothic pixel art_15"
+  - first:
+      213: -1628788218901630632
+    second: "Bi\u1EC3n ch\u1EC9 \u0111\u01B0\u1EDDng g\u1ED7 gothic pixel art_16"
+  - first:
+      213: -7772491266443159777
+    second: "Bi\u1EC3n ch\u1EC9 \u0111\u01B0\u1EDDng g\u1ED7 gothic pixel art_17"
+  - first:
+      213: 4646085695818708417
+    second: "Bi\u1EC3n ch\u1EC9 \u0111\u01B0\u1EDDng g\u1ED7 gothic pixel art_18"
+  - first:
+      213: -8464150696081874597
+    second: "Bi\u1EC3n ch\u1EC9 \u0111\u01B0\u1EDDng g\u1ED7 gothic pixel art_19"
+  - first:
+      213: 5011980423898032629
+    second: "Bi\u1EC3n ch\u1EC9 \u0111\u01B0\u1EDDng g\u1ED7 gothic pixel art_20"
+  - first:
+      213: 1224601421680429600
+    second: "Bi\u1EC3n ch\u1EC9 \u0111\u01B0\u1EDDng g\u1ED7 gothic pixel art_21"
+  - first:
+      213: 3411197471681562323
+    second: "Bi\u1EC3n ch\u1EC9 \u0111\u01B0\u1EDDng g\u1ED7 gothic pixel art_22"
+  - first:
+      213: 257413378101482678
+    second: "Bi\u1EC3n ch\u1EC9 \u0111\u01B0\u1EDDng g\u1ED7 gothic pixel art_23"
+  - first:
+      213: -6946916230909447899
+    second: "Bi\u1EC3n ch\u1EC9 \u0111\u01B0\u1EDDng g\u1ED7 gothic pixel art_24"
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: "Bi\u1EC3n ch\u1EC9 \u0111\u01B0\u1EDDng g\u1ED7 gothic pixel art_0"
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 25
+        width: 1173
+        height: 1177
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6bb54fcf94b068c0800000000000000
+      internalID: -4008005069889488021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bi\u1EC3n ch\u1EC9 \u0111\u01B0\u1EDDng g\u1ED7 gothic pixel art_1"
+      rect:
+        serializedVersion: 2
+        x: 514
+        y: 1148
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8668f4e85776e6ff0800000000000000
+      internalID: -40981592003344792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bi\u1EC3n ch\u1EC9 \u0111\u01B0\u1EDDng g\u1ED7 gothic pixel art_2"
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 1154
+        width: 6
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df04af138b93c4090800000000000000
+      internalID: -8048994970742669059
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bi\u1EC3n ch\u1EC9 \u0111\u01B0\u1EDDng g\u1ED7 gothic pixel art_3"
+      rect:
+        serializedVersion: 2
+        x: 530
+        y: 1155
+        width: 191
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2beca233bd125bcf0800000000000000
+      internalID: -237246180027085134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bi\u1EC3n ch\u1EC9 \u0111\u01B0\u1EDDng g\u1ED7 gothic pixel art_4"
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 777
+        width: 16
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f71bb14cfdd6c7d70800000000000000
+      internalID: 9042222959688397183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bi\u1EC3n ch\u1EC9 \u0111\u01B0\u1EDDng g\u1ED7 gothic pixel art_5"
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 783
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc17295665224fb50800000000000000
+      internalID: 6625958706235470285
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bi\u1EC3n ch\u1EC9 \u0111\u01B0\u1EDDng g\u1ED7 gothic pixel art_6"
+      rect:
+        serializedVersion: 2
+        x: 1147
+        y: 757
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f82e6e9f32e297f80800000000000000
+      internalID: -8108398922052476273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bi\u1EC3n ch\u1EC9 \u0111\u01B0\u1EDDng g\u1ED7 gothic pixel art_7"
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 714
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a18b80b73d1e68410800000000000000
+      internalID: 1479117826056304666
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bi\u1EC3n ch\u1EC9 \u0111\u01B0\u1EDDng g\u1ED7 gothic pixel art_8"
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 711
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fdcf5df5ae77203e0800000000000000
+      internalID: -2088975428632576801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bi\u1EC3n ch\u1EC9 \u0111\u01B0\u1EDDng g\u1ED7 gothic pixel art_9"
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 698
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99b322b5c390c45d0800000000000000
+      internalID: -3077074290569233511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bi\u1EC3n ch\u1EC9 \u0111\u01B0\u1EDDng g\u1ED7 gothic pixel art_10"
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 616
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6c99394b18aaffa0800000000000000
+      internalID: -5766111537748403093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bi\u1EC3n ch\u1EC9 \u0111\u01B0\u1EDDng g\u1ED7 gothic pixel art_11"
+      rect:
+        serializedVersion: 2
+        x: 1155
+        y: 620
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 175683350b3cfab80800000000000000
+      internalID: -8381265219435338383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bi\u1EC3n ch\u1EC9 \u0111\u01B0\u1EDDng g\u1ED7 gothic pixel art_12"
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 604
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52ba6e4f215f78770800000000000000
+      internalID: 8613122274136337189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bi\u1EC3n ch\u1EC9 \u0111\u01B0\u1EDDng g\u1ED7 gothic pixel art_13"
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 584
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f6e4ee4269aa9560800000000000000
+      internalID: 7321350383939675896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bi\u1EC3n ch\u1EC9 \u0111\u01B0\u1EDDng g\u1ED7 gothic pixel art_14"
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 569
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 073d9cf5942c6bbd0800000000000000
+      internalID: -2614688913246530704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bi\u1EC3n ch\u1EC9 \u0111\u01B0\u1EDDng g\u1ED7 gothic pixel art_15"
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 569
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0cee0a50b9f816b80800000000000000
+      internalID: -8403277533719499072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bi\u1EC3n ch\u1EC9 \u0111\u01B0\u1EDDng g\u1ED7 gothic pixel art_16"
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 548
+        width: 28
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 851f60e9eb16569e0800000000000000
+      internalID: -1628788218901630632
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bi\u1EC3n ch\u1EC9 \u0111\u01B0\u1EDDng g\u1ED7 gothic pixel art_17"
+      rect:
+        serializedVersion: 2
+        x: 233
+        y: 399
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1754d3af50922490800000000000000
+      internalID: -7772491266443159777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bi\u1EC3n ch\u1EC9 \u0111\u01B0\u1EDDng g\u1ED7 gothic pixel art_18"
+      rect:
+        serializedVersion: 2
+        x: 506
+        y: 95
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c53c4703563a7040800000000000000
+      internalID: 4646085695818708417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bi\u1EC3n ch\u1EC9 \u0111\u01B0\u1EDDng g\u1ED7 gothic pixel art_19"
+      rect:
+        serializedVersion: 2
+        x: 530
+        y: 88
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b512aa279cb498a80800000000000000
+      internalID: -8464150696081874597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bi\u1EC3n ch\u1EC9 \u0111\u01B0\u1EDDng g\u1ED7 gothic pixel art_20"
+      rect:
+        serializedVersion: 2
+        x: 618
+        y: 95
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f967a314a12e8540800000000000000
+      internalID: 5011980423898032629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bi\u1EC3n ch\u1EC9 \u0111\u01B0\u1EDDng g\u1ED7 gothic pixel art_21"
+      rect:
+        serializedVersion: 2
+        x: 496
+        y: 73
+        width: 14
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02a43ba3188aef010800000000000000
+      internalID: 1224601421680429600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bi\u1EC3n ch\u1EC9 \u0111\u01B0\u1EDDng g\u1ED7 gothic pixel art_22"
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 79
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d64a46f602075f20800000000000000
+      internalID: 3411197471681562323
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bi\u1EC3n ch\u1EC9 \u0111\u01B0\u1EDDng g\u1ED7 gothic pixel art_23"
+      rect:
+        serializedVersion: 2
+        x: 536
+        y: 87
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b41c228a14829300800000000000000
+      internalID: 257413378101482678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bi\u1EC3n ch\u1EC9 \u0111\u01B0\u1EDDng g\u1ED7 gothic pixel art_24"
+      rect:
+        serializedVersion: 2
+        x: 723
+        y: 87
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5213f3c8e78979f90800000000000000
+      internalID: -6946916230909447899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      "Bi\u1EC3n ch\u1EC9 \u0111\u01B0\u1EDDng g\u1ED7 gothic pixel art_0": -4008005069889488021
+      "Bi\u1EC3n ch\u1EC9 \u0111\u01B0\u1EDDng g\u1ED7 gothic pixel art_1": -40981592003344792
+      "Bi\u1EC3n ch\u1EC9 \u0111\u01B0\u1EDDng g\u1ED7 gothic pixel art_10": -5766111537748403093
+      "Bi\u1EC3n ch\u1EC9 \u0111\u01B0\u1EDDng g\u1ED7 gothic pixel art_11": -8381265219435338383
+      "Bi\u1EC3n ch\u1EC9 \u0111\u01B0\u1EDDng g\u1ED7 gothic pixel art_12": 8613122274136337189
+      "Bi\u1EC3n ch\u1EC9 \u0111\u01B0\u1EDDng g\u1ED7 gothic pixel art_13": 7321350383939675896
+      "Bi\u1EC3n ch\u1EC9 \u0111\u01B0\u1EDDng g\u1ED7 gothic pixel art_14": -2614688913246530704
+      "Bi\u1EC3n ch\u1EC9 \u0111\u01B0\u1EDDng g\u1ED7 gothic pixel art_15": -8403277533719499072
+      "Bi\u1EC3n ch\u1EC9 \u0111\u01B0\u1EDDng g\u1ED7 gothic pixel art_16": -1628788218901630632
+      "Bi\u1EC3n ch\u1EC9 \u0111\u01B0\u1EDDng g\u1ED7 gothic pixel art_17": -7772491266443159777
+      "Bi\u1EC3n ch\u1EC9 \u0111\u01B0\u1EDDng g\u1ED7 gothic pixel art_18": 4646085695818708417
+      "Bi\u1EC3n ch\u1EC9 \u0111\u01B0\u1EDDng g\u1ED7 gothic pixel art_19": -8464150696081874597
+      "Bi\u1EC3n ch\u1EC9 \u0111\u01B0\u1EDDng g\u1ED7 gothic pixel art_2": -8048994970742669059
+      "Bi\u1EC3n ch\u1EC9 \u0111\u01B0\u1EDDng g\u1ED7 gothic pixel art_20": 5011980423898032629
+      "Bi\u1EC3n ch\u1EC9 \u0111\u01B0\u1EDDng g\u1ED7 gothic pixel art_21": 1224601421680429600
+      "Bi\u1EC3n ch\u1EC9 \u0111\u01B0\u1EDDng g\u1ED7 gothic pixel art_22": 3411197471681562323
+      "Bi\u1EC3n ch\u1EC9 \u0111\u01B0\u1EDDng g\u1ED7 gothic pixel art_23": 257413378101482678
+      "Bi\u1EC3n ch\u1EC9 \u0111\u01B0\u1EDDng g\u1ED7 gothic pixel art_24": -6946916230909447899
+      "Bi\u1EC3n ch\u1EC9 \u0111\u01B0\u1EDDng g\u1ED7 gothic pixel art_3": -237246180027085134
+      "Bi\u1EC3n ch\u1EC9 \u0111\u01B0\u1EDDng g\u1ED7 gothic pixel art_4": 9042222959688397183
+      "Bi\u1EC3n ch\u1EC9 \u0111\u01B0\u1EDDng g\u1ED7 gothic pixel art_5": 6625958706235470285
+      "Bi\u1EC3n ch\u1EC9 \u0111\u01B0\u1EDDng g\u1ED7 gothic pixel art_6": -8108398922052476273
+      "Bi\u1EC3n ch\u1EC9 \u0111\u01B0\u1EDDng g\u1ED7 gothic pixel art_7": 1479117826056304666
+      "Bi\u1EC3n ch\u1EC9 \u0111\u01B0\u1EDDng g\u1ED7 gothic pixel art_8": -2088975428632576801
+      "Bi\u1EC3n ch\u1EC9 \u0111\u01B0\u1EDDng g\u1ED7 gothic pixel art_9": -3077074290569233511
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
