@@ -8,6 +8,7 @@ using UnityEngine;
 public sealed class Level03AssetImporter : AssetPostprocessor
 {
     private const string Root = "Assets/Import/Level03/Art/";
+    private static readonly bool AutoOverrideImportSettings = false;
 
     private static readonly HashSet<string> CenteredMechanisms = new(StringComparer.Ordinal)
     {
@@ -16,9 +17,10 @@ public sealed class Level03AssetImporter : AssetPostprocessor
 
     public override uint GetVersion() => 9;
 
-    private void OnPreprocessTexture()
-    {
-        if (!assetPath.StartsWith(Root, StringComparison.Ordinal)) return;
+private void OnPreprocessTexture()
+{
+    if (!AutoOverrideImportSettings) return;
+    if (!assetPath.StartsWith(Root, StringComparison.Ordinal)) return;
         var importer = (TextureImporter)assetImporter;
         importer.textureType = TextureImporterType.Sprite;
         bool tileSheet = assetPath == Root + "Tiles/Castle_TileSheet_64px.png";

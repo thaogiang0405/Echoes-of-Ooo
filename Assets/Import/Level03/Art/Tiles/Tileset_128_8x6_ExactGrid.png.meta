@@ -1,0 +1,1713 @@
+fileFormatVersion: 2
+guid: e3a5308821c08a14eaef32a59cd0c5b5
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7325412712043824709
+    second: Tileset_128_8x6_ExactGrid_0
+  - first:
+      213: -4622692940397650430
+    second: Tileset_128_8x6_ExactGrid_1
+  - first:
+      213: -6639526835751607366
+    second: Tileset_128_8x6_ExactGrid_2
+  - first:
+      213: 2278417425913062131
+    second: Tileset_128_8x6_ExactGrid_3
+  - first:
+      213: -6095119928156556240
+    second: Tileset_128_8x6_ExactGrid_4
+  - first:
+      213: -2693980534513178288
+    second: Tileset_128_8x6_ExactGrid_5
+  - first:
+      213: -2845439727349698273
+    second: Tileset_128_8x6_ExactGrid_6
+  - first:
+      213: 5749761826008008948
+    second: Tileset_128_8x6_ExactGrid_7
+  - first:
+      213: 4683376785163014472
+    second: Tileset_128_8x6_ExactGrid_8
+  - first:
+      213: 4757016122122198526
+    second: Tileset_128_8x6_ExactGrid_9
+  - first:
+      213: -4497416804556928006
+    second: Tileset_128_8x6_ExactGrid_10
+  - first:
+      213: -7743501000369632693
+    second: Tileset_128_8x6_ExactGrid_11
+  - first:
+      213: 7875354922487745851
+    second: Tileset_128_8x6_ExactGrid_12
+  - first:
+      213: 6405438212568567941
+    second: Tileset_128_8x6_ExactGrid_13
+  - first:
+      213: 5179739029515967511
+    second: Tileset_128_8x6_ExactGrid_14
+  - first:
+      213: 9121975795308030943
+    second: Tileset_128_8x6_ExactGrid_15
+  - first:
+      213: -7559587068677839119
+    second: Tileset_128_8x6_ExactGrid_16
+  - first:
+      213: -2117039588993616381
+    second: Tileset_128_8x6_ExactGrid_17
+  - first:
+      213: 4020992341669767134
+    second: Tileset_128_8x6_ExactGrid_18
+  - first:
+      213: -2730528180404753565
+    second: Tileset_128_8x6_ExactGrid_19
+  - first:
+      213: 3137636552203594838
+    second: Tileset_128_8x6_ExactGrid_20
+  - first:
+      213: -3596007669579084051
+    second: Tileset_128_8x6_ExactGrid_21
+  - first:
+      213: -5792810974685324269
+    second: Tileset_128_8x6_ExactGrid_22
+  - first:
+      213: 8561303019983336248
+    second: Tileset_128_8x6_ExactGrid_23
+  - first:
+      213: -1715441497953303232
+    second: Tileset_128_8x6_ExactGrid_24
+  - first:
+      213: 910247872425769369
+    second: Tileset_128_8x6_ExactGrid_25
+  - first:
+      213: -6631736283686005457
+    second: Tileset_128_8x6_ExactGrid_26
+  - first:
+      213: -4931829914728641035
+    second: Tileset_128_8x6_ExactGrid_27
+  - first:
+      213: -3429670184958653419
+    second: Tileset_128_8x6_ExactGrid_28
+  - first:
+      213: 3396494025383219537
+    second: Tileset_128_8x6_ExactGrid_29
+  - first:
+      213: 2114779517527017019
+    second: Tileset_128_8x6_ExactGrid_30
+  - first:
+      213: 5954302286791230396
+    second: Tileset_128_8x6_ExactGrid_31
+  - first:
+      213: 6550335320528928784
+    second: Tileset_128_8x6_ExactGrid_32
+  - first:
+      213: -8843814955114116044
+    second: Tileset_128_8x6_ExactGrid_33
+  - first:
+      213: 6096562343024757865
+    second: Tileset_128_8x6_ExactGrid_34
+  - first:
+      213: 5369016897499658063
+    second: Tileset_128_8x6_ExactGrid_35
+  - first:
+      213: -2693080459427900966
+    second: Tileset_128_8x6_ExactGrid_36
+  - first:
+      213: -4323548655290539836
+    second: Tileset_128_8x6_ExactGrid_37
+  - first:
+      213: -36622465320478136
+    second: Tileset_128_8x6_ExactGrid_38
+  - first:
+      213: -904970985309732692
+    second: Tileset_128_8x6_ExactGrid_39
+  - first:
+      213: 6927987097112388087
+    second: Tileset_128_8x6_ExactGrid_40
+  - first:
+      213: 2927272857524005652
+    second: Tileset_128_8x6_ExactGrid_41
+  - first:
+      213: -20284986743658617
+    second: Tileset_128_8x6_ExactGrid_42
+  - first:
+      213: -8776689833424639599
+    second: Tileset_128_8x6_ExactGrid_43
+  - first:
+      213: 8414170005626421115
+    second: Tileset_128_8x6_ExactGrid_44
+  - first:
+      213: -3607878730505508936
+    second: Tileset_128_8x6_ExactGrid_45
+  - first:
+      213: 8356308816634936532
+    second: Tileset_128_8x6_ExactGrid_46
+  - first:
+      213: 4174143926662646039
+    second: Tileset_128_8x6_ExactGrid_47
+  - first:
+      213: -9024389228810004560
+    second: Tileset_128_8x6_ExactGrid_48
+  - first:
+      213: -6577016779199900979
+    second: Tileset_128_8x6_ExactGrid_49
+  - first:
+      213: 6102238140099041704
+    second: Tileset_128_8x6_ExactGrid_50
+  - first:
+      213: 4436691844301221596
+    second: Tileset_128_8x6_ExactGrid_51
+  - first:
+      213: -2961980460096516058
+    second: Tileset_128_8x6_ExactGrid_52
+  - first:
+      213: 277413852127611723
+    second: Tileset_128_8x6_ExactGrid_53
+  - first:
+      213: 4200963173367216234
+    second: Tileset_128_8x6_ExactGrid_54
+  - first:
+      213: -7556254809827784745
+    second: Tileset_128_8x6_ExactGrid_55
+  - first:
+      213: -9079694661170853087
+    second: Tileset_128_8x6_ExactGrid_56
+  - first:
+      213: 1588181309442691125
+    second: Tileset_128_8x6_ExactGrid_57
+  - first:
+      213: -37055736237250979
+    second: Tileset_128_8x6_ExactGrid_58
+  - first:
+      213: -1536267654260732095
+    second: Tileset_128_8x6_ExactGrid_59
+  - first:
+      213: -1318982487315654105
+    second: Tileset_128_8x6_ExactGrid_60
+  - first:
+      213: -2986196663311031657
+    second: Tileset_128_8x6_ExactGrid_61
+  - first:
+      213: 3529787770721090142
+    second: Tileset_128_8x6_ExactGrid_62
+  - first:
+      213: 487701184690649907
+    second: Tileset_128_8x6_ExactGrid_63
+  - first:
+      213: 8143974010458215563
+    second: Tileset_128_8x6_ExactGrid_64
+  - first:
+      213: 6156175333965552900
+    second: Tileset_128_8x6_ExactGrid_65
+  - first:
+      213: -7548922528274847090
+    second: Tileset_128_8x6_ExactGrid_66
+  - first:
+      213: 8378296471337940580
+    second: Tileset_128_8x6_ExactGrid_67
+  - first:
+      213: 8655999150043122374
+    second: Tileset_128_8x6_ExactGrid_68
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Tileset_128_8x6_ExactGrid_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 640
+        width: 130
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 546c086cc0819a560800000000000000
+      internalID: 7325412712043824709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_128_8x6_ExactGrid_1
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 511
+        width: 130
+        height: 130
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20e54e54345e8dfb0800000000000000
+      internalID: -4622692940397650430
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_128_8x6_ExactGrid_2
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 640
+        width: 120
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab32a564589abd3a0800000000000000
+      internalID: -6639526835751607366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_128_8x6_ExactGrid_3
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 511
+        width: 120
+        height: 130
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f2ab99c3909e9f10800000000000000
+      internalID: 2278417425913062131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_128_8x6_ExactGrid_4
+      rect:
+        serializedVersion: 2
+        x: 266
+        y: 640
+        width: 121
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 034f2daf7b8c96ba0800000000000000
+      internalID: -6095119928156556240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_128_8x6_ExactGrid_5
+      rect:
+        serializedVersion: 2
+        x: 266
+        y: 511
+        width: 121
+        height: 130
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05966882afe0d9ad0800000000000000
+      internalID: -2693980534513178288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_128_8x6_ExactGrid_6
+      rect:
+        serializedVersion: 2
+        x: 403
+        y: 640
+        width: 117
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f11798dc4a7f288d0800000000000000
+      internalID: -2845439727349698273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_128_8x6_ExactGrid_7
+      rect:
+        serializedVersion: 2
+        x: 403
+        y: 512
+        width: 117
+        height: 129
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f80f4ecae14bcf40800000000000000
+      internalID: 5749761826008008948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_128_8x6_ExactGrid_8
+      rect:
+        serializedVersion: 2
+        x: 530
+        y: 640
+        width: 120
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 841d3fc5f52bef040800000000000000
+      internalID: 4683376785163014472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_128_8x6_ExactGrid_9
+      rect:
+        serializedVersion: 2
+        x: 530
+        y: 511
+        width: 120
+        height: 130
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efd56e595f0540240800000000000000
+      internalID: 4757016122122198526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_128_8x6_ExactGrid_10
+      rect:
+        serializedVersion: 2
+        x: 664
+        y: 640
+        width: 122
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: afb038d9e37f591c0800000000000000
+      internalID: -4497416804556928006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_128_8x6_ExactGrid_11
+      rect:
+        serializedVersion: 2
+        x: 664
+        y: 511
+        width: 122
+        height: 130
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4a0613fdde898490800000000000000
+      internalID: -7743501000369632693
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_128_8x6_ExactGrid_12
+      rect:
+        serializedVersion: 2
+        x: 796
+        y: 640
+        width: 117
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3d810b9391ea4d60800000000000000
+      internalID: 7875354922487745851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_128_8x6_ExactGrid_13
+      rect:
+        serializedVersion: 2
+        x: 796
+        y: 511
+        width: 117
+        height: 130
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 580dcdaed10b4e850800000000000000
+      internalID: 6405438212568567941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_128_8x6_ExactGrid_14
+      rect:
+        serializedVersion: 2
+        x: 922
+        y: 640
+        width: 102
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71c9683343122e740800000000000000
+      internalID: 5179739029515967511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_128_8x6_ExactGrid_15
+      rect:
+        serializedVersion: 2
+        x: 922
+        y: 511
+        width: 102
+        height: 130
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fdbeb01d7a4c79e70800000000000000
+      internalID: 9121975795308030943
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_128_8x6_ExactGrid_16
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 379
+        width: 130
+        height: 133
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f622da0d93f61790800000000000000
+      internalID: -7559587068677839119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_128_8x6_ExactGrid_17
+      rect:
+        serializedVersion: 2
+        x: 134
+        y: 380
+        width: 124
+        height: 132
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 306b89ad5b3ce92e0800000000000000
+      internalID: -2117039588993616381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_128_8x6_ExactGrid_18
+      rect:
+        serializedVersion: 2
+        x: 267
+        y: 380
+        width: 120
+        height: 132
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed7eac90b3f6dc730800000000000000
+      internalID: 4020992341669767134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_128_8x6_ExactGrid_19
+      rect:
+        serializedVersion: 2
+        x: 403
+        y: 380
+        width: 121
+        height: 132
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36be7cd36173b1ad0800000000000000
+      internalID: -2730528180404753565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_128_8x6_ExactGrid_20
+      rect:
+        serializedVersion: 2
+        x: 530
+        y: 380
+        width: 120
+        height: 132
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65c606002df1b8b20800000000000000
+      internalID: 3137636552203594838
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_128_8x6_ExactGrid_21
+      rect:
+        serializedVersion: 2
+        x: 664
+        y: 384
+        width: 122
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dee8825b31a681ec0800000000000000
+      internalID: -3596007669579084051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_128_8x6_ExactGrid_22
+      rect:
+        serializedVersion: 2
+        x: 796
+        y: 384
+        width: 117
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31c95e23c1dcb9fa0800000000000000
+      internalID: -5792810974685324269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_128_8x6_ExactGrid_23
+      rect:
+        serializedVersion: 2
+        x: 922
+        y: 384
+        width: 102
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 833f598acbbdfc670800000000000000
+      internalID: 8561303019983336248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_128_8x6_ExactGrid_24
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 257
+        width: 88
+        height: 113
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0458781eb078138e0800000000000000
+      internalID: -1715441497953303232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_128_8x6_ExactGrid_25
+      rect:
+        serializedVersion: 2
+        x: 154
+        y: 257
+        width: 86
+        height: 113
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9993e750e99d1ac00800000000000000
+      internalID: 910247872425769369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_128_8x6_ExactGrid_26
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 257
+        width: 92
+        height: 114
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2593d68cf657f3a0800000000000000
+      internalID: -6631736283686005457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_128_8x6_ExactGrid_27
+      rect:
+        serializedVersion: 2
+        x: 398
+        y: 257
+        width: 99
+        height: 113
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5fd44ff82de9e8bb0800000000000000
+      internalID: -4931829914728641035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_128_8x6_ExactGrid_28
+      rect:
+        serializedVersion: 2
+        x: 508
+        y: 224
+        width: 127
+        height: 131
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51c8ac0532d5760d0800000000000000
+      internalID: -3429670184958653419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_128_8x6_ExactGrid_29
+      rect:
+        serializedVersion: 2
+        x: 641
+        y: 259
+        width: 126
+        height: 121
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15114b81255c22f20800000000000000
+      internalID: 3396494025383219537
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_128_8x6_ExactGrid_30
+      rect:
+        serializedVersion: 2
+        x: 769
+        y: 266
+        width: 9
+        height: 107
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b36487044c4395d10800000000000000
+      internalID: 2114779517527017019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_128_8x6_ExactGrid_31
+      rect:
+        serializedVersion: 2
+        x: 784
+        y: 266
+        width: 118
+        height: 108
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb3cc71f16ee1a250800000000000000
+      internalID: 5954302286791230396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_128_8x6_ExactGrid_32
+      rect:
+        serializedVersion: 2
+        x: 910
+        y: 273
+        width: 113
+        height: 95
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01042d3d44777ea50800000000000000
+      internalID: 6550335320528928784
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_128_8x6_ExactGrid_34
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 127
+        width: 126
+        height: 91
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96c830766275b9450800000000000000
+      internalID: 6096562343024757865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_128_8x6_ExactGrid_35
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 128
+        width: 126
+        height: 57
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4779880c64928a40800000000000000
+      internalID: 5369016897499658063
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_128_8x6_ExactGrid_36
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 153
+        width: 131
+        height: 66
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad11148379140aad0800000000000000
+      internalID: -2693080459427900966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_128_8x6_ExactGrid_37
+      rect:
+        serializedVersion: 2
+        x: 286
+        y: 127
+        width: 97
+        height: 95
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c02a48b76baff3c0800000000000000
+      internalID: -4323548655290539836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_128_8x6_ExactGrid_38
+      rect:
+        serializedVersion: 2
+        x: 386
+        y: 126
+        width: 125
+        height: 89
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84a16c3df04ed7ff0800000000000000
+      internalID: -36622465320478136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_128_8x6_ExactGrid_42
+      rect:
+        serializedVersion: 2
+        x: 792
+        y: 127
+        width: 103
+        height: 77
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 787eeda79eee7bff0800000000000000
+      internalID: -20284986743658617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_128_8x6_ExactGrid_43
+      rect:
+        serializedVersion: 2
+        x: 897
+        y: 127
+        width: 12
+        height: 67
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19921fee81fe23680800000000000000
+      internalID: -8776689833424639599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_128_8x6_ExactGrid_44
+      rect:
+        serializedVersion: 2
+        x: 924
+        y: 127
+        width: 99
+        height: 67
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7ffb193a0325c470800000000000000
+      internalID: 8414170005626421115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_128_8x6_ExactGrid_50
+      rect:
+        serializedVersion: 2
+        x: 874
+        y: 118
+        width: 16
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a99173e1418fa450800000000000000
+      internalID: 6102238140099041704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_128_8x6_ExactGrid_51
+      rect:
+        serializedVersion: 2
+        x: 897
+        y: 111
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cde627dc9bb429d30800000000000000
+      internalID: 4436691844301221596
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_128_8x6_ExactGrid_52
+      rect:
+        serializedVersion: 2
+        x: 927
+        y: 111
+        width: 20
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6209c4cf67ee4e6d0800000000000000
+      internalID: -2961980460096516058
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_128_8x6_ExactGrid_53
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 0
+        width: 126
+        height: 89
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4bc6dfbd6299d300800000000000000
+      internalID: 277413852127611723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_128_8x6_ExactGrid_54
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 0
+        width: 12
+        height: 44
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a68fc0f9fb1dc4a30800000000000000
+      internalID: 4200963173367216234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_128_8x6_ExactGrid_55
+      rect:
+        serializedVersion: 2
+        x: 149
+        y: 0
+        width: 106
+        height: 114
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d7c0e3094ac22790800000000000000
+      internalID: -7556254809827784745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_128_8x6_ExactGrid_56
+      rect:
+        serializedVersion: 2
+        x: 257
+        y: 28
+        width: 7
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12b86ebdfc17ef180800000000000000
+      internalID: -9079694661170853087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_128_8x6_ExactGrid_57
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 0
+        width: 110
+        height: 89
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5301f348c7a5a0610800000000000000
+      internalID: 1588181309442691125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_128_8x6_ExactGrid_58
+      rect:
+        serializedVersion: 2
+        x: 388
+        y: 32
+        width: 17
+        height: 35
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5620b4110a5c7ff0800000000000000
+      internalID: -37055736237250979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_128_8x6_ExactGrid_59
+      rect:
+        serializedVersion: 2
+        x: 388
+        y: 2
+        width: 24
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14fcddb35b41eaae0800000000000000
+      internalID: -1536267654260732095
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_128_8x6_ExactGrid_60
+      rect:
+        serializedVersion: 2
+        x: 426
+        y: 0
+        width: 75
+        height: 112
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72ad6928a6802bde0800000000000000
+      internalID: -1318982487315654105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_128_8x6_ExactGrid_61
+      rect:
+        serializedVersion: 2
+        x: 531
+        y: 0
+        width: 103
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 792a3edc4f5ee86d0800000000000000
+      internalID: -2986196663311031657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_128_8x6_ExactGrid_62
+      rect:
+        serializedVersion: 2
+        x: 646
+        y: 0
+        width: 16
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5a395e96435cf030800000000000000
+      internalID: 3529787770721090142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_128_8x6_ExactGrid_63
+      rect:
+        serializedVersion: 2
+        x: 670
+        y: 0
+        width: 91
+        height: 62
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33bf50eb4a9a4c600800000000000000
+      internalID: 487701184690649907
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_128_8x6_ExactGrid_64
+      rect:
+        serializedVersion: 2
+        x: 804
+        y: 0
+        width: 86
+        height: 71
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b841061c635350170800000000000000
+      internalID: 8143974010458215563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_128_8x6_ExactGrid_65
+      rect:
+        serializedVersion: 2
+        x: 897
+        y: 0
+        width: 19
+        height: 54
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40dd90479d02f6550800000000000000
+      internalID: 6156175333965552900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_128_8x6_ExactGrid_66
+      rect:
+        serializedVersion: 2
+        x: 927
+        y: 0
+        width: 96
+        height: 100
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8aeb39d4f6dc3790800000000000000
+      internalID: -7548922528274847090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_128_8x6_ExactGrid_67
+      rect:
+        serializedVersion: 2
+        x: 257
+        y: 0
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 466b1052040b54470800000000000000
+      internalID: 8378296471337940580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tileset_128_8x6_ExactGrid_68
+      rect:
+        serializedVersion: 2
+        x: 773
+        y: 3
+        width: 19
+        height: 27
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ca47629d59402870800000000000000
+      internalID: 8655999150043122374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 7f79410e3f0180b499d14a2b5dfb4cd0
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Tileset_128_8x6_ExactGrid_0: 7325412712043824709
+      Tileset_128_8x6_ExactGrid_1: -4622692940397650430
+      Tileset_128_8x6_ExactGrid_10: -4497416804556928006
+      Tileset_128_8x6_ExactGrid_11: -7743501000369632693
+      Tileset_128_8x6_ExactGrid_12: 7875354922487745851
+      Tileset_128_8x6_ExactGrid_13: 6405438212568567941
+      Tileset_128_8x6_ExactGrid_14: 5179739029515967511
+      Tileset_128_8x6_ExactGrid_15: 9121975795308030943
+      Tileset_128_8x6_ExactGrid_16: -7559587068677839119
+      Tileset_128_8x6_ExactGrid_17: -2117039588993616381
+      Tileset_128_8x6_ExactGrid_18: 4020992341669767134
+      Tileset_128_8x6_ExactGrid_19: -2730528180404753565
+      Tileset_128_8x6_ExactGrid_2: -6639526835751607366
+      Tileset_128_8x6_ExactGrid_20: 3137636552203594838
+      Tileset_128_8x6_ExactGrid_21: -3596007669579084051
+      Tileset_128_8x6_ExactGrid_22: -5792810974685324269
+      Tileset_128_8x6_ExactGrid_23: 8561303019983336248
+      Tileset_128_8x6_ExactGrid_24: -1715441497953303232
+      Tileset_128_8x6_ExactGrid_25: 910247872425769369
+      Tileset_128_8x6_ExactGrid_26: -6631736283686005457
+      Tileset_128_8x6_ExactGrid_27: -4931829914728641035
+      Tileset_128_8x6_ExactGrid_28: -3429670184958653419
+      Tileset_128_8x6_ExactGrid_29: 3396494025383219537
+      Tileset_128_8x6_ExactGrid_3: 2278417425913062131
+      Tileset_128_8x6_ExactGrid_30: 2114779517527017019
+      Tileset_128_8x6_ExactGrid_31: 5954302286791230396
+      Tileset_128_8x6_ExactGrid_32: 6550335320528928784
+      Tileset_128_8x6_ExactGrid_33: -8843814955114116044
+      Tileset_128_8x6_ExactGrid_34: 6096562343024757865
+      Tileset_128_8x6_ExactGrid_35: 5369016897499658063
+      Tileset_128_8x6_ExactGrid_36: -2693080459427900966
+      Tileset_128_8x6_ExactGrid_37: -4323548655290539836
+      Tileset_128_8x6_ExactGrid_38: -36622465320478136
+      Tileset_128_8x6_ExactGrid_39: -904970985309732692
+      Tileset_128_8x6_ExactGrid_4: -6095119928156556240
+      Tileset_128_8x6_ExactGrid_40: 6927987097112388087
+      Tileset_128_8x6_ExactGrid_41: 2927272857524005652
+      Tileset_128_8x6_ExactGrid_42: -20284986743658617
+      Tileset_128_8x6_ExactGrid_43: -8776689833424639599
+      Tileset_128_8x6_ExactGrid_44: 8414170005626421115
+      Tileset_128_8x6_ExactGrid_45: -3607878730505508936
+      Tileset_128_8x6_ExactGrid_46: 8356308816634936532
+      Tileset_128_8x6_ExactGrid_47: 4174143926662646039
+      Tileset_128_8x6_ExactGrid_48: -9024389228810004560
+      Tileset_128_8x6_ExactGrid_49: -6577016779199900979
+      Tileset_128_8x6_ExactGrid_5: -2693980534513178288
+      Tileset_128_8x6_ExactGrid_50: 6102238140099041704
+      Tileset_128_8x6_ExactGrid_51: 4436691844301221596
+      Tileset_128_8x6_ExactGrid_52: -2961980460096516058
+      Tileset_128_8x6_ExactGrid_53: 277413852127611723
+      Tileset_128_8x6_ExactGrid_54: 4200963173367216234
+      Tileset_128_8x6_ExactGrid_55: -7556254809827784745
+      Tileset_128_8x6_ExactGrid_56: -9079694661170853087
+      Tileset_128_8x6_ExactGrid_57: 1588181309442691125
+      Tileset_128_8x6_ExactGrid_58: -37055736237250979
+      Tileset_128_8x6_ExactGrid_59: -1536267654260732095
+      Tileset_128_8x6_ExactGrid_6: -2845439727349698273
+      Tileset_128_8x6_ExactGrid_60: -1318982487315654105
+      Tileset_128_8x6_ExactGrid_61: -2986196663311031657
+      Tileset_128_8x6_ExactGrid_62: 3529787770721090142
+      Tileset_128_8x6_ExactGrid_63: 487701184690649907
+      Tileset_128_8x6_ExactGrid_64: 8143974010458215563
+      Tileset_128_8x6_ExactGrid_65: 6156175333965552900
+      Tileset_128_8x6_ExactGrid_66: -7548922528274847090
+      Tileset_128_8x6_ExactGrid_67: 8378296471337940580
+      Tileset_128_8x6_ExactGrid_68: 8655999150043122374
+      Tileset_128_8x6_ExactGrid_7: 5749761826008008948
+      Tileset_128_8x6_ExactGrid_8: 4683376785163014472
+      Tileset_128_8x6_ExactGrid_9: 4757016122122198526
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

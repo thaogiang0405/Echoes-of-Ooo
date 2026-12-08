@@ -1,0 +1,2847 @@
+fileFormatVersion: 2
+guid: 8dea644adf625ca4ca00def3fd938b88
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -349280754192202406
+    second: gai_0
+  - first:
+      213: -9133068997304209576
+    second: gai_1
+  - first:
+      213: -7923137530192007536
+    second: gai_2
+  - first:
+      213: 902736414835250692
+    second: gai_3
+  - first:
+      213: 7785246884048182934
+    second: gai_4
+  - first:
+      213: 2148066566362920985
+    second: gai_5
+  - first:
+      213: -9168872836417033876
+    second: gai_6
+  - first:
+      213: 1732636140022199517
+    second: gai_7
+  - first:
+      213: 1627251392919173761
+    second: gai_8
+  - first:
+      213: -2944701158730040532
+    second: gai_9
+  - first:
+      213: 7112325218641377580
+    second: gai_10
+  - first:
+      213: -4889295509073761282
+    second: gai_11
+  - first:
+      213: -1451400154542191244
+    second: gai_12
+  - first:
+      213: 6709662429591433693
+    second: gai_13
+  - first:
+      213: -4642000352319894793
+    second: gai_14
+  - first:
+      213: 6850888240156951143
+    second: gai_15
+  - first:
+      213: -7431562323013435896
+    second: gai_16
+  - first:
+      213: 1151241944148007222
+    second: gai_17
+  - first:
+      213: -9148296662040095557
+    second: gai_18
+  - first:
+      213: -4696907436641520335
+    second: gai_19
+  - first:
+      213: -8927191893434421788
+    second: gai_20
+  - first:
+      213: 7444390044589039763
+    second: gai_21
+  - first:
+      213: 6956561998967186783
+    second: gai_22
+  - first:
+      213: -4399608947803874575
+    second: gai_23
+  - first:
+      213: -4071305935056468552
+    second: gai_24
+  - first:
+      213: -2667003498439270522
+    second: gai_25
+  - first:
+      213: 321697846793872085
+    second: gai_26
+  - first:
+      213: 3800418482295789625
+    second: gai_27
+  - first:
+      213: 5632787926807986160
+    second: gai_28
+  - first:
+      213: -4452722159892448571
+    second: gai_29
+  - first:
+      213: -3911406664225737726
+    second: gai_30
+  - first:
+      213: 5702284552565684955
+    second: gai_31
+  - first:
+      213: -7228558675171149247
+    second: gai_32
+  - first:
+      213: -499752378592150596
+    second: gai_33
+  - first:
+      213: -7051122503820824052
+    second: gai_34
+  - first:
+      213: -7287153118395683148
+    second: gai_35
+  - first:
+      213: 8323554783272567720
+    second: gai_36
+  - first:
+      213: -3703865348299139526
+    second: gai_37
+  - first:
+      213: 7133888072294152398
+    second: gai_38
+  - first:
+      213: -1347893228610871926
+    second: gai_39
+  - first:
+      213: 7523779347195458411
+    second: gai_40
+  - first:
+      213: 3762653149217266377
+    second: gai_41
+  - first:
+      213: 2352858045149308327
+    second: gai_42
+  - first:
+      213: 4714041418138688567
+    second: gai_43
+  - first:
+      213: 8195402899733299387
+    second: gai_44
+  - first:
+      213: -108794960303398875
+    second: gai_45
+  - first:
+      213: 2385432031177649718
+    second: gai_46
+  - first:
+      213: 5406130811969549011
+    second: gai_47
+  - first:
+      213: 6488387464630035234
+    second: gai_48
+  - first:
+      213: -8753182082681472177
+    second: gai_49
+  - first:
+      213: -4305488859884192650
+    second: gai_50
+  - first:
+      213: 2316580764343049904
+    second: gai_51
+  - first:
+      213: -6158857370184475527
+    second: gai_52
+  - first:
+      213: 8565228003261460984
+    second: gai_53
+  - first:
+      213: 8057878943247592338
+    second: gai_54
+  - first:
+      213: -1564396797178817008
+    second: gai_55
+  - first:
+      213: 4915296400196811201
+    second: gai_56
+  - first:
+      213: -2134571827008068362
+    second: gai_57
+  - first:
+      213: -7276400528194325196
+    second: gai_58
+  - first:
+      213: -487633719905388673
+    second: gai_59
+  - first:
+      213: -921518783193848179
+    second: gai_60
+  - first:
+      213: -4135923626409585993
+    second: gai_61
+  - first:
+      213: 7075069844110182627
+    second: gai_62
+  - first:
+      213: -5523003427357975316
+    second: gai_63
+  - first:
+      213: -5960146404917081270
+    second: gai_64
+  - first:
+      213: -5996765705007796295
+    second: gai_65
+  - first:
+      213: -2438080413881149545
+    second: gai_66
+  - first:
+      213: -455109654279708750
+    second: gai_67
+  - first:
+      213: 1700628114754949888
+    second: gai_68
+  - first:
+      213: 4745982451049961749
+    second: gai_69
+  - first:
+      213: 3657207449285957126
+    second: gai_70
+  - first:
+      213: -3587827557971488719
+    second: gai_71
+  - first:
+      213: 3172818257891120495
+    second: gai_72
+  - first:
+      213: -5324632756829269920
+    second: gai_73
+  - first:
+      213: 6861947935576342557
+    second: gai_74
+  - first:
+      213: 6351229958200303311
+    second: gai_75
+  - first:
+      213: 953687990471028200
+    second: gai_76
+  - first:
+      213: -9149286645450843206
+    second: gai_77
+  - first:
+      213: -7381640645159218357
+    second: gai_78
+  - first:
+      213: 6634677973533347140
+    second: gai_79
+  - first:
+      213: 1289326396206781803
+    second: gai_80
+  - first:
+      213: -5588504007678282523
+    second: gai_81
+  - first:
+      213: -5262772133665608405
+    second: gai_82
+  - first:
+      213: -6266884002952692991
+    second: gai_83
+  - first:
+      213: -8795134245060621257
+    second: gai_84
+  - first:
+      213: -6734497291440948192
+    second: gai_85
+  - first:
+      213: -11165746926188453
+    second: gai_86
+  - first:
+      213: 6102110941584759186
+    second: gai_87
+  - first:
+      213: -7902690043078873235
+    second: gai_88
+  - first:
+      213: 6887302162928091240
+    second: gai_89
+  - first:
+      213: 5934211228330712040
+    second: gai_90
+  - first:
+      213: -888242705322964542
+    second: gai_91
+  - first:
+      213: -4143912067651998709
+    second: gai_92
+  - first:
+      213: 2197186061710762826
+    second: gai_93
+  - first:
+      213: 7792642631683551840
+    second: gai_94
+  - first:
+      213: -1104793615881481703
+    second: gai_95
+  - first:
+      213: -1025537809507321649
+    second: gai_96
+  - first:
+      213: 4844619816981682422
+    second: gai_97
+  - first:
+      213: -1383691419212809327
+    second: gai_98
+  - first:
+      213: 845315161546593842
+    second: gai_99
+  - first:
+      213: -7641538434261747260
+    second: gai_100
+  - first:
+      213: 4503699413637989029
+    second: gai_101
+  - first:
+      213: 5080990560250297886
+    second: gai_102
+  - first:
+      213: 1056019342854932270
+    second: gai_103
+  - first:
+      213: 1300603412615226085
+    second: gai_104
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: gai_0
+      rect:
+        serializedVersion: 2
+        x: 605
+        y: 1195
+        width: 23
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a554e7f210b172bf0800000000000000
+      internalID: -349280754192202406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gai_1
+      rect:
+        serializedVersion: 2
+        x: 669
+        y: 1223
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85fac82d222d04180800000000000000
+      internalID: -9133068997304209576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gai_2
+      rect:
+        serializedVersion: 2
+        x: 737
+        y: 1242
+        width: 16
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09ee656156c5b0290800000000000000
+      internalID: -7923137530192007536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gai_3
+      rect:
+        serializedVersion: 2
+        x: 748
+        y: 1242
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40690148cf9278c00800000000000000
+      internalID: 902736414835250692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gai_4
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 1186
+        width: 72
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69e98640bc0ca0c60800000000000000
+      internalID: 7785246884048182934
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gai_5
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1252
+        height: 1236
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91874f149277fcd10800000000000000
+      internalID: 2148066566362920985
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gai_6
+      rect:
+        serializedVersion: 2
+        x: 476
+        y: 1178
+        width: 70
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6962aaebbe91c080800000000000000
+      internalID: -9168872836417033876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gai_7
+      rect:
+        serializedVersion: 2
+        x: 686
+        y: 1202
+        width: 8
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd4f603b36f8b0810800000000000000
+      internalID: 1732636140022199517
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gai_8
+      rect:
+        serializedVersion: 2
+        x: 693
+        y: 1208
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18af4333588259610800000000000000
+      internalID: 1627251392919173761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gai_9
+      rect:
+        serializedVersion: 2
+        x: 780
+        y: 1205
+        width: 53
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2bf638d5e15227d0800000000000000
+      internalID: -2944701158730040532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gai_10
+      rect:
+        serializedVersion: 2
+        x: 983
+        y: 1197
+        width: 93
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c29fb288a1e04b260800000000000000
+      internalID: 7112325218641377580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gai_11
+      rect:
+        serializedVersion: 2
+        x: 601
+        y: 1188
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efbeebb93abb52cb0800000000000000
+      internalID: -4889295509073761282
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gai_12
+      rect:
+        serializedVersion: 2
+        x: 760
+        y: 1154
+        width: 17
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47dc091df379bdbe0800000000000000
+      internalID: -1451400154542191244
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gai_13
+      rect:
+        serializedVersion: 2
+        x: 1025
+        y: 1100
+        width: 37
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd1f49e2e628d1d50800000000000000
+      internalID: 6709662429591433693
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gai_14
+      rect:
+        serializedVersion: 2
+        x: 760
+        y: 1140
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fa0cb0264d449fb0800000000000000
+      internalID: -4642000352319894793
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gai_15
+      rect:
+        serializedVersion: 2
+        x: 767
+        y: 1144
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 762c47e8e8e331f50800000000000000
+      internalID: 6850888240156951143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gai_16
+      rect:
+        serializedVersion: 2
+        x: 1220
+        y: 1100
+        width: 15
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80e7b9af079cdd890800000000000000
+      internalID: -7431562323013435896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gai_17
+      rect:
+        serializedVersion: 2
+        x: 1226
+        y: 996
+        width: 17
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 639d87bd2780aff00800000000000000
+      internalID: 1151241944148007222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gai_18
+      rect:
+        serializedVersion: 2
+        x: 1212
+        y: 947
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb45537d7a8ba0180800000000000000
+      internalID: -9148296662040095557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gai_19
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 773
+        width: 7
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1357718529b31deb0800000000000000
+      internalID: -4696907436641520335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gai_20
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 686
+        width: 120
+        height: 203
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ed281e654e3c1480800000000000000
+      internalID: -8927191893434421788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gai_21
+      rect:
+        serializedVersion: 2
+        x: 1204
+        y: 740
+        width: 32
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3902f21bd49cf4760800000000000000
+      internalID: 7444390044589039763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gai_22
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 721
+        width: 7
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f55ab66d74caa8060800000000000000
+      internalID: 6956561998967186783
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gai_23
+      rect:
+        serializedVersion: 2
+        x: 1222
+        y: 704
+        width: 15
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1fa158bd8f271f2c0800000000000000
+      internalID: -4399608947803874575
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gai_24
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 677
+        width: 23
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b50501a2d0df77c0800000000000000
+      internalID: -4071305935056468552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gai_25
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 580
+        width: 6
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68f9dc4d276ecfad0800000000000000
+      internalID: -2667003498439270522
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gai_26
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 570
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d2282bbc76e67400800000000000000
+      internalID: 321697846793872085
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gai_27
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 570
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 938d113697ccdb430800000000000000
+      internalID: 3800418482295789625
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gai_28
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 518
+        width: 27
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ffbf7096ceab2e40800000000000000
+      internalID: 5632787926807986160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gai_29
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 529
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5cab91089c0c432c0800000000000000
+      internalID: -4452722159892448571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gai_30
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 471
+        width: 5
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 204bab6cc54e7b9c0800000000000000
+      internalID: -3911406664225737726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gai_31
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 465
+        width: 33
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bdaffdba695922f40800000000000000
+      internalID: 5702284552565684955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gai_32
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 415
+        width: 19
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14afa58fe200fab90800000000000000
+      internalID: -7228558675171149247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gai_33
+      rect:
+        serializedVersion: 2
+        x: 1216
+        y: 389
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cbbbb560cd58019f0800000000000000
+      internalID: -499752378592150596
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gai_34
+      rect:
+        serializedVersion: 2
+        x: 1220
+        y: 377
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c023ff3f071652e90800000000000000
+      internalID: -7051122503820824052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gai_35
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 327
+        width: 5
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4be252a09d4deda90800000000000000
+      internalID: -7287153118395683148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gai_36
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 351
+        width: 21
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a3077da9f4338370800000000000000
+      internalID: 8323554783272567720
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gai_37
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 361
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3650c2f61a399cc0800000000000000
+      internalID: -3703865348299139526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gai_38
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 319
+        width: 12
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec83d70a769a00360800000000000000
+      internalID: 7133888072294152398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gai_39
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 270
+        width: 15
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8d9e7100425b4de0800000000000000
+      internalID: -1347893228610871926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gai_40
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 194
+        width: 47
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b63710e1475d96860800000000000000
+      internalID: 7523779347195458411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gai_41
+      rect:
+        serializedVersion: 2
+        x: 1210
+        y: 256
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ca99149a11a73430800000000000000
+      internalID: 3762653149217266377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gai_42
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 166
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a56b041de707a020800000000000000
+      internalID: 2352858045149308327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gai_43
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 162
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73c92a891b3ab6140800000000000000
+      internalID: 4714041418138688567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gai_44
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 130
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb04fc5248bebb170800000000000000
+      internalID: 8195402899733299387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gai_45
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 128
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52063cd5f8b7d7ef0800000000000000
+      internalID: -108794960303398875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gai_46
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 111
+        width: 86
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63eae263bc1ca1120800000000000000
+      internalID: 2385432031177649718
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gai_47
+      rect:
+        serializedVersion: 2
+        x: 183
+        y: 126
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d23db0a45f660b40800000000000000
+      internalID: 5406130811969549011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gai_48
+      rect:
+        serializedVersion: 2
+        x: 241
+        y: 128
+        width: 7
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 223ee5aa5026b0a50800000000000000
+      internalID: 6488387464630035234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gai_49
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 128
+        width: 19
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4bf47ba543768680800000000000000
+      internalID: -8753182082681472177
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gai_50
+      rect:
+        serializedVersion: 2
+        x: 301
+        y: 89
+        width: 38
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67c733281b4df34c0800000000000000
+      internalID: -4305488859884192650
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gai_51
+      rect:
+        serializedVersion: 2
+        x: 346
+        y: 95
+        width: 25
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0be9b207ee5262020800000000000000
+      internalID: 2316580764343049904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gai_52
+      rect:
+        serializedVersion: 2
+        x: 370
+        y: 111
+        width: 15
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97c9bd35ad7578aa0800000000000000
+      internalID: -6158857370184475527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gai_53
+      rect:
+        serializedVersion: 2
+        x: 378
+        y: 79
+        width: 39
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f1b0aa0d7dcdd670800000000000000
+      internalID: 8565228003261460984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gai_54
+      rect:
+        serializedVersion: 2
+        x: 478
+        y: 95
+        width: 94
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29b6f57d43653df60800000000000000
+      internalID: 8057878943247592338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gai_55
+      rect:
+        serializedVersion: 2
+        x: 571
+        y: 97
+        width: 55
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 016d568c6652a4ae0800000000000000
+      internalID: -1564396797178817008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gai_56
+      rect:
+        serializedVersion: 2
+        x: 946
+        y: 134
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c9bc7b9804a63440800000000000000
+      internalID: 4915296400196811201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gai_57
+      rect:
+        serializedVersion: 2
+        x: 1005
+        y: 89
+        width: 55
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f4a0a79b3a7062e0800000000000000
+      internalID: -2134571827008068362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gai_58
+      rect:
+        serializedVersion: 2
+        x: 1125
+        y: 124
+        width: 18
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43533898548050b90800000000000000
+      internalID: -7276400528194325196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gai_59
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 111
+        width: 13
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f77798027b39b39f0800000000000000
+      internalID: -487633719905388673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gai_60
+      rect:
+        serializedVersion: 2
+        x: 247
+        y: 119
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8661e19c8b1633f0800000000000000
+      internalID: -921518783193848179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gai_61
+      rect:
+        serializedVersion: 2
+        x: 259
+        y: 93
+        width: 47
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b216b5ff5f3a96c0800000000000000
+      internalID: -4135923626409585993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gai_62
+      rect:
+        serializedVersion: 2
+        x: 293
+        y: 124
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e80443b982bf2260800000000000000
+      internalID: 7075069844110182627
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gai_63
+      rect:
+        serializedVersion: 2
+        x: 625
+        y: 124
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cec101b15a95a53b0800000000000000
+      internalID: -5523003427357975316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gai_64
+      rect:
+        serializedVersion: 2
+        x: 697
+        y: 111
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4b88954c6e494da0800000000000000
+      internalID: -5960146404917081270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gai_65
+      rect:
+        serializedVersion: 2
+        x: 928
+        y: 118
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9bfe3cf0d5537cca0800000000000000
+      internalID: -5996765705007796295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gai_66
+      rect:
+        serializedVersion: 2
+        x: 175
+        y: 58
+        width: 101
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 797d6c4f7c23a2ed0800000000000000
+      internalID: -2438080413881149545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gai_67
+      rect:
+        serializedVersion: 2
+        x: 185
+        y: 111
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2bf9ec24e202fa9f0800000000000000
+      internalID: -455109654279708750
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gai_68
+      rect:
+        serializedVersion: 2
+        x: 438
+        y: 97
+        width: 31
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 003d2039248d99710800000000000000
+      internalID: 1700628114754949888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gai_69
+      rect:
+        serializedVersion: 2
+        x: 802
+        y: 101
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5191219d4ed1dd140800000000000000
+      internalID: 4745982451049961749
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gai_70
+      rect:
+        serializedVersion: 2
+        x: 816
+        y: 49
+        width: 77
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6061a946cc201c230800000000000000
+      internalID: 3657207449285957126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gai_71
+      rect:
+        serializedVersion: 2
+        x: 900
+        y: 97
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13090cb58d9753ec0800000000000000
+      internalID: -3587827557971488719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gai_72
+      rect:
+        serializedVersion: 2
+        x: 932
+        y: 111
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f65597e256d180c20800000000000000
+      internalID: 3172818257891120495
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gai_73
+      rect:
+        serializedVersion: 2
+        x: 952
+        y: 109
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06058c108ba1b16b0800000000000000
+      internalID: -5324632756829269920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gai_74
+      rect:
+        serializedVersion: 2
+        x: 963
+        y: 97
+        width: 19
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d10c04f8a498a3f50800000000000000
+      internalID: 6861947935576342557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gai_75
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 92
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fce19592ff9142850800000000000000
+      internalID: 6351229958200303311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gai_76
+      rect:
+        serializedVersion: 2
+        x: 466
+        y: 97
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ede49aac2e2c3d00800000000000000
+      internalID: 953687990471028200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gai_77
+      rect:
+        serializedVersion: 2
+        x: 631
+        y: 74
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abb5dad5544370180800000000000000
+      internalID: -9149286645450843206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gai_78
+      rect:
+        serializedVersion: 2
+        x: 715
+        y: 76
+        width: 24
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4313bd51f42f8990800000000000000
+      internalID: -7381640645159218357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gai_79
+      rect:
+        serializedVersion: 2
+        x: 932
+        y: 83
+        width: 20
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44d4093077c131c50800000000000000
+      internalID: 6634677973533347140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gai_80
+      rect:
+        serializedVersion: 2
+        x: 1129
+        y: 99
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b659075b68b94e110800000000000000
+      internalID: 1289326396206781803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gai_81
+      rect:
+        serializedVersion: 2
+        x: 366
+        y: 85
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e43d74d635a172b0800000000000000
+      internalID: -5588504007678282523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gai_82
+      rect:
+        serializedVersion: 2
+        x: 735
+        y: 61
+        width: 22
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2d6907b0a0e6f6b0800000000000000
+      internalID: -5262772133665608405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gai_83
+      rect:
+        serializedVersion: 2
+        x: 752
+        y: 84
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10b3d63e33e8709a0800000000000000
+      internalID: -6266884002952692991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gai_84
+      rect:
+        serializedVersion: 2
+        x: 754
+        y: 77
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73cc943b00861f580800000000000000
+      internalID: -8795134245060621257
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gai_85
+      rect:
+        serializedVersion: 2
+        x: 770
+        y: 61
+        width: 27
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02cf4d2f4624a82a0800000000000000
+      internalID: -6734497291440948192
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gai_86
+      rect:
+        serializedVersion: 2
+        x: 890
+        y: 78
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5800d4ffc458dff0800000000000000
+      internalID: -11165746926188453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gai_87
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 61
+        width: 14
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2991f2d229d0fa450800000000000000
+      internalID: 6102110941584759186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gai_88
+      rect:
+        serializedVersion: 2
+        x: 116
+        y: 33
+        width: 26
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6f644ca641045290800000000000000
+      internalID: -7902690043078873235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gai_89
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 65
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 860cb12a3dc949f50800000000000000
+      internalID: 6887302162928091240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gai_90
+      rect:
+        serializedVersion: 2
+        x: 369
+        y: 55
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8eb59cedbad8a5250800000000000000
+      internalID: 5934211228330712040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gai_91
+      rect:
+        serializedVersion: 2
+        x: 593
+        y: 49
+        width: 13
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c984e237f35ca3f0800000000000000
+      internalID: -888242705322964542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gai_92
+      rect:
+        serializedVersion: 2
+        x: 808
+        y: 63
+        width: 23
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0ce52b0eeddd76c0800000000000000
+      internalID: -4143912067651998709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gai_93
+      rect:
+        serializedVersion: 2
+        x: 938
+        y: 61
+        width: 12
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a43a5b9f419fd7e10800000000000000
+      internalID: 2197186061710762826
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gai_94
+      rect:
+        serializedVersion: 2
+        x: 954
+        y: 63
+        width: 6
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0623013bf27052c60800000000000000
+      internalID: 7792642631683551840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gai_95
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 41
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 912d34f4f0cfaa0f0800000000000000
+      internalID: -1104793615881481703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gai_96
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 21
+        width: 33
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc87598bbce84c1f0800000000000000
+      internalID: -1025537809507321649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gai_97
+      rect:
+        serializedVersion: 2
+        x: 269
+        y: 37
+        width: 19
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f8d20f3e0c8b3340800000000000000
+      internalID: 4844619816981682422
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gai_98
+      rect:
+        serializedVersion: 2
+        x: 870
+        y: 36
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19b701f3cf32ccce0800000000000000
+      internalID: -1383691419212809327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gai_99
+      rect:
+        serializedVersion: 2
+        x: 243
+        y: 17
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2369c3729a92bbb00800000000000000
+      internalID: 845315161546593842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gai_100
+      rect:
+        serializedVersion: 2
+        x: 488
+        y: 22
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c97558d74dc3f590800000000000000
+      internalID: -7641538434261747260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gai_101
+      rect:
+        serializedVersion: 2
+        x: 496
+        y: 21
+        width: 12
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a2070d41ca508e30800000000000000
+      internalID: 4503699413637989029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gai_102
+      rect:
+        serializedVersion: 2
+        x: 621
+        y: 23
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1ef4da8efd438640800000000000000
+      internalID: 5080990560250297886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gai_103
+      rect:
+        serializedVersion: 2
+        x: 627
+        y: 21
+        width: 15
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e274fce4ffbb7ae00800000000000000
+      internalID: 1056019342854932270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gai_104
+      rect:
+        serializedVersion: 2
+        x: 641
+        y: 20
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e26792b9ebac0210800000000000000
+      internalID: 1300603412615226085
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      gai_0: -349280754192202406
+      gai_1: -9133068997304209576
+      gai_10: 7112325218641377580
+      gai_100: -7641538434261747260
+      gai_101: 4503699413637989029
+      gai_102: 5080990560250297886
+      gai_103: 1056019342854932270
+      gai_104: 1300603412615226085
+      gai_11: -4889295509073761282
+      gai_12: -1451400154542191244
+      gai_13: 6709662429591433693
+      gai_14: -4642000352319894793
+      gai_15: 6850888240156951143
+      gai_16: -7431562323013435896
+      gai_17: 1151241944148007222
+      gai_18: -9148296662040095557
+      gai_19: -4696907436641520335
+      gai_2: -7923137530192007536
+      gai_20: -8927191893434421788
+      gai_21: 7444390044589039763
+      gai_22: 6956561998967186783
+      gai_23: -4399608947803874575
+      gai_24: -4071305935056468552
+      gai_25: -2667003498439270522
+      gai_26: 321697846793872085
+      gai_27: 3800418482295789625
+      gai_28: 5632787926807986160
+      gai_29: -4452722159892448571
+      gai_3: 902736414835250692
+      gai_30: -3911406664225737726
+      gai_31: 5702284552565684955
+      gai_32: -7228558675171149247
+      gai_33: -499752378592150596
+      gai_34: -7051122503820824052
+      gai_35: -7287153118395683148
+      gai_36: 8323554783272567720
+      gai_37: -3703865348299139526
+      gai_38: 7133888072294152398
+      gai_39: -1347893228610871926
+      gai_4: 7785246884048182934
+      gai_40: 7523779347195458411
+      gai_41: 3762653149217266377
+      gai_42: 2352858045149308327
+      gai_43: 4714041418138688567
+      gai_44: 8195402899733299387
+      gai_45: -108794960303398875
+      gai_46: 2385432031177649718
+      gai_47: 5406130811969549011
+      gai_48: 6488387464630035234
+      gai_49: -8753182082681472177
+      gai_5: 2148066566362920985
+      gai_50: -4305488859884192650
+      gai_51: 2316580764343049904
+      gai_52: -6158857370184475527
+      gai_53: 8565228003261460984
+      gai_54: 8057878943247592338
+      gai_55: -1564396797178817008
+      gai_56: 4915296400196811201
+      gai_57: -2134571827008068362
+      gai_58: -7276400528194325196
+      gai_59: -487633719905388673
+      gai_6: -9168872836417033876
+      gai_60: -921518783193848179
+      gai_61: -4135923626409585993
+      gai_62: 7075069844110182627
+      gai_63: -5523003427357975316
+      gai_64: -5960146404917081270
+      gai_65: -5996765705007796295
+      gai_66: -2438080413881149545
+      gai_67: -455109654279708750
+      gai_68: 1700628114754949888
+      gai_69: 4745982451049961749
+      gai_7: 1732636140022199517
+      gai_70: 3657207449285957126
+      gai_71: -3587827557971488719
+      gai_72: 3172818257891120495
+      gai_73: -5324632756829269920
+      gai_74: 6861947935576342557
+      gai_75: 6351229958200303311
+      gai_76: 953687990471028200
+      gai_77: -9149286645450843206
+      gai_78: -7381640645159218357
+      gai_79: 6634677973533347140
+      gai_8: 1627251392919173761
+      gai_80: 1289326396206781803
+      gai_81: -5588504007678282523
+      gai_82: -5262772133665608405
+      gai_83: -6266884002952692991
+      gai_84: -8795134245060621257
+      gai_85: -6734497291440948192
+      gai_86: -11165746926188453
+      gai_87: 6102110941584759186
+      gai_88: -7902690043078873235
+      gai_89: 6887302162928091240
+      gai_9: -2944701158730040532
+      gai_90: 5934211228330712040
+      gai_91: -888242705322964542
+      gai_92: -4143912067651998709
+      gai_93: 2197186061710762826
+      gai_94: 7792642631683551840
+      gai_95: -1104793615881481703
+      gai_96: -1025537809507321649
+      gai_97: 4844619816981682422
+      gai_98: -1383691419212809327
+      gai_99: 845315161546593842
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
