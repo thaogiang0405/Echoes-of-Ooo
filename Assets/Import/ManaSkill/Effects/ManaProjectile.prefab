@@ -15,6 +15,7 @@ GameObject:
   - component: {fileID: 7411540519787920075}
   - component: {fileID: 2692468070283797953}
   - component: {fileID: 7789889127961954441}
+  - component: {fileID: 4366076872507849829}
   m_Layer: 0
   m_Name: ManaProjectile
   m_TagString: Untagged
@@ -226,3 +227,16 @@ MonoBehaviour:
     _json: '{"nest":{"source":"Macro","macro":0,"embed":null}}'
     _objectReferences:
     - {fileID: 11400000, guid: a234775a8bb298f468d29b9116c305cf, type: 2}
+--- !u!114 &4366076872507849829
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4631887358910402924}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 77bdccdd6d564f99a68e449f16dfb1ed, type: 3}
+  m_Name:
+  m_EditorClassIdentifier: Assembly-CSharp::ManaProjectileZombieHit
+  hitEffectPrefab: {fileID: 7257257278311349478, guid: d0fd2ed88b21f3c4a92dc33921029389, type: 3}
