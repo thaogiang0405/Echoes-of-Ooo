@@ -11,18 +11,21 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/MainMenu.unity
     guid: 00c8470268a8fbb4f967d168f296d48e
-  - enabled: 1
+  - enabled: 0
     path: Assets/Scenes/HomeScene.unity
     guid: 01b0d03c4ef09b6458f9a47184e4e61a
   - enabled: 0
     path: Assets/Scenes/GraveyardScene.unity
     guid: 74962170dc22e944d802103c5b0f9ef6
   - enabled: 1
+    path: Assets/Scenes/Level01_Graveyard.unity
+    guid: 5b9d48afb5d99644fac1d69106f85d88
+  - enabled: 1
     path: Assets/Scenes/Lv2Scene.unity
     guid: e22b185a5cea54b4fb3dac538287e1a4
   - enabled: 1
-    path: Assets/Scenes/Level01_Graveyard.unity
-    guid: 5b9d48afb5d99644fac1d69106f85d88
+    path: Assets/Scenes/Level03_Scene.unity
+    guid: cbc2ced6aa4017d4c8f86454f63678b6
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
   m_UseUCBPForAssetBundles: 0
