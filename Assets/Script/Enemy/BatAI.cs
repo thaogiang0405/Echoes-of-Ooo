@@ -28,6 +28,10 @@ public class BatAI : MonoBehaviour
     [Header("Attack")]
     [SerializeField] private GameObject attackHitbox;
     [SerializeField] private float attackRange = 0.8f;
+    [SerializeField] private float diveSpeed = 8f;
+    [SerializeField] private float biteHeight = 0.15f;
+    [SerializeField] private float sideGap = 0.45f;
+    [SerializeField] private float diveTimeout = 0.6f;
     [SerializeField] private float attackCooldown = 1.5f;
     [SerializeField] private float attackHitDelay = 0.1f;
     [SerializeField] private float hitboxDuration = 0.3f;
@@ -56,7 +60,36 @@ public class BatAI : MonoBehaviour
     private bool isDead;
 
     private Coroutine attackRoutine;
+    private Collider2D playerBody;
+    private float attackSide = 1f;
 
+    private Bounds PlayerBounds()
+    {
+        if (playerBody == null && player != null)
+        {
+            foreach (var c in player.GetComponentsInChildren<Collider2D>())
+                if (!c.isTrigger && c.enabled) { playerBody = c; break; }
+        }
+        return playerBody != null ? playerBody.bounds : new Bounds(player.position + Vector3.up * 0.8f, new Vector3(0.8f, 1.6f, 0f));
+    }
+
+    private Vector2 ChaseTarget()
+    {
+        Bounds b = PlayerBounds();
+        float dx = rb.position.x - b.center.x;
+        if (Mathf.Abs(dx) > 0.1f) attackSide = Mathf.Sign(dx);
+        return new Vector2(b.center.x + attackSide * (b.extents.x + sideGap), b.max.y + chaseHeight);
+    }
+
+    private Vector2 BiteTarget()
+{
+    Bounds b = PlayerBounds();
+
+    return new Vector2(
+        b.center.x + attackSide * (b.extents.x + sideGap),
+        b.max.y + biteHeight
+    );
+}
     private void Awake()
     {
         rb = GetComponent<Rigidbody2D>();
@@ -117,7 +150,7 @@ public class BatAI : MonoBehaviour
             return;
         }
 
-        Vector2 playerPosition = player.position;
+        Vector2 playerPosition = PlayerBounds().center;
 
         // Khoang cach phat hien Player
         float distance = Vector2.Distance(
@@ -126,10 +159,7 @@ public class BatAI : MonoBehaviour
         );
 
         // Vi tri Bat can bay den
-        Vector2 attackTarget = new Vector2(
-            playerPosition.x,
-            playerPosition.y + chaseHeight
-        );
+        Vector2 attackTarget = ChaseTarget();
 
         // Khoang cach den vi tri tan cong tren cao
         float distanceToAttack = Vector2.Distance(
@@ -198,13 +228,10 @@ public class BatAI : MonoBehaviour
         // DUOI THEO VA TAN CONG
         if (isChasing)
         {
-            if (distanceToAttack <= attackRange)
+            FacePlayer();
+            if (distanceToAttack <= attackRange && Time.time >= nextAttackTime)
             {
-                if (Time.time >= nextAttackTime)
-                {
-                    attackRoutine = StartCoroutine(Attack());
-                }
-
+                attackRoutine = StartCoroutine(Attack());
                 return;
             }
 
@@ -262,22 +289,60 @@ public class BatAI : MonoBehaviour
 
         rb.MovePosition(nextPosition);
 
-        // Xoay mat theo Player
-        float direction = target.x - rb.position.x;
+        if (!isChasing)
+            FaceDirection(target.x - rb.position.x);
+    }
 
-        if (spriteRenderer != null &&
-            Mathf.Abs(direction) > 0.05f)
-        {
+    private void FaceDirection(float direction)
+    {
+        if (spriteRenderer != null && Mathf.Abs(direction) > 0.05f)
             spriteRenderer.flipX = direction < 0f;
-        }
+    }
+
+    private void FacePlayer()
+    {
+        if (player != null)
+            FaceDirection(PlayerBounds().center.x - rb.position.x);
     }
 
     private IEnumerator Attack()
     {
         isAttacking = true;
 
-        nextAttackTime = Time.time +
-            Mathf.Max(attackCooldown, attackDuration);
+        // Lao xuong gan Player truoc khi phat animation can.
+        float elapsed = 0f;
+        while (player != null && elapsed < diveTimeout)
+        {
+            Vector2 biteTarget = BiteTarget();
+            if ((rb.position.x - PlayerBounds().center.x) * attackSide < -0.1f)
+            {
+                nextAttackTime = Time.time + 0.25f;
+                isAttacking = false;
+                attackRoutine = null;
+                yield break;
+            }
+            if (Vector2.Distance(rb.position, biteTarget) <= 0.12f)
+                break;
+            FacePlayer();
+            MoveTowards(biteTarget, diveSpeed);
+            yield return new WaitForFixedUpdate();
+            elapsed += Time.fixedDeltaTime;
+        }
+
+        if (player == null)
+        {
+            isAttacking = false;
+            attackRoutine = null;
+            yield break;
+        }
+        if (Vector2.Distance(rb.position, BiteTarget()) > 0.35f)
+        {
+            nextAttackTime = Time.time + 0.25f;
+            isAttacking = false;
+            attackRoutine = null;
+            yield break;
+        }
+        FacePlayer();
 
         if (showDebug)
         {
@@ -340,6 +405,7 @@ public class BatAI : MonoBehaviour
 
         yield return new WaitForSeconds(remaining);
 
+        nextAttackTime = Time.time + Mathf.Max(0f, attackCooldown);
         isAttacking = false;
         attackRoutine = null;
     }
