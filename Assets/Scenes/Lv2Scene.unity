@@ -2523,11 +2523,14 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Unity.VisualScripting.Core::Unity.VisualScripting.Variables
   _data:
-    _json: '{"declarations":{"Kind":"Object","collection":{"$content":[{"name":"MenuBoard","value":null,"typeHandle":{"Identification":"UnityEngine.GameObject,
-      UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null","$version":"A"},"$version":"A"},{"name":"FillHealth","value":null,"typeHandle":{"Identification":"UnityEngine.UI.Image,
-      UnityEngine.UI, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null","$version":"A"},"$version":"A"},{"name":"PlayerAnimator","value":null,"typeHandle":{"Identification":"UnityEngine.Animator,
+    _json: '{"declarations":{"Kind":"Object","collection":{"$content":[{"name":"MenuBoard","value":{"$content":0,"$type":"UnityEngine.Object"},"typeHandle":{"Identification":"UnityEngine.GameObject,
+      UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null","$version":"A"},"$version":"A"},{"name":"FillHealth","value":{"$content":1,"$type":"UnityEngine.Object"},"typeHandle":{"Identification":"UnityEngine.UI.Image,
+      UnityEngine.UI, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null","$version":"A"},"$version":"A"},{"name":"PlayerAnimator","value":{"$content":2,"$type":"UnityEngine.Object"},"typeHandle":{"Identification":"UnityEngine.Animator,
       UnityEngine.AnimationModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null","$version":"A"},"$version":"A"}],"$version":"A"},"$version":"A"}}'
-    _objectReferences: []
+    _objectReferences:
+    - {fileID: 2145778342}
+    - {fileID: 951024212}
+    - {fileID: 1102410093}
 --- !u!61 &207689430
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -6251,7 +6254,7 @@ Transform:
   m_GameObject: {fileID: 519420028}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 38.931797, y: 6.3658924, z: -10}
+  m_LocalPosition: {x: -36.16853, y: -7.9320254, z: -10}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -6643,7 +6646,7 @@ Transform:
   m_GameObject: {fileID: 564643412}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 44.73, y: 6.37, z: -10}
+  m_LocalPosition: {x: -45, y: -8.6, z: -10}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -12886,7 +12889,7 @@ Transform:
   m_GameObject: {fileID: 1102410087}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 44.73, y: 6.37, z: 0}
+  m_LocalPosition: {x: -45, y: -8.6, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -18430,6 +18433,11 @@ RectTransform:
   m_AnchoredPosition: {x: 219.4175, y: -29.02}
   m_SizeDelta: {x: 438.835, y: 58.04}
   m_Pivot: {x: 0.5, y: 0.5}
+--- !u!1 &1565839117 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 1786619133677697088, guid: 4abaf7a8b6adc624eab868700311672e, type: 3}
+  m_PrefabInstance: {fileID: 1847645041}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1578835941
 GameObject:
   m_ObjectHideFlags: 0
@@ -20308,15 +20316,15 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 874881565300428007, guid: 4abaf7a8b6adc624eab868700311672e, type: 3}
       propertyPath: m_LocalScale.x
-      value: 7.71823
+      value: 2.592843
       objectReference: {fileID: 0}
     - target: {fileID: 874881565300428007, guid: 4abaf7a8b6adc624eab868700311672e, type: 3}
       propertyPath: m_LocalScale.y
-      value: 7.71823
+      value: 2.592843
       objectReference: {fileID: 0}
     - target: {fileID: 874881565300428007, guid: 4abaf7a8b6adc624eab868700311672e, type: 3}
       propertyPath: m_LocalScale.z
-      value: 7.71823
+      value: 2.592843
       objectReference: {fileID: 0}
     - target: {fileID: 874881565300428007, guid: 4abaf7a8b6adc624eab868700311672e, type: 3}
       propertyPath: m_LocalPosition.x
@@ -20348,11 +20356,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 874881565300428007, guid: 4abaf7a8b6adc624eab868700311672e, type: 3}
       propertyPath: m_AnchoredPosition.x
-      value: -960
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 874881565300428007, guid: 4abaf7a8b6adc624eab868700311672e, type: 3}
       propertyPath: m_AnchoredPosition.y
-      value: -523.4108
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 874881565300428007, guid: 4abaf7a8b6adc624eab868700311672e, type: 3}
       propertyPath: m_LocalEulerAnglesHint.x
@@ -20908,6 +20916,8 @@ GameObject:
   - component: {fileID: 1885352644}
   - component: {fileID: 1885352643}
   - component: {fileID: 1885352642}
+  - component: {fileID: 1885352646}
+  - component: {fileID: 1885352645}
   m_Layer: 5
   m_Name: Setting
   m_TagString: Untagged
@@ -21028,6 +21038,41 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1885352640}
   m_CullTransparentMesh: 1
+--- !u!114 &1885352645
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1885352640}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d2fe5546f775c47d2820aa5e8a715f53, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.VisualScripting.Flow::Unity.VisualScripting.ScriptMachine
+  _data:
+    _json: '{"nest":{"source":"Macro","macro":0,"embed":null}}'
+    _objectReferences:
+    - {fileID: 11400000, guid: 487abfa2a6582784fb832d4c384c4aac, type: 2}
+--- !u!114 &1885352646
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1885352640}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e741851cba3ad425c91ecf922cc6b379, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.VisualScripting.Core::Unity.VisualScripting.Variables
+  _data:
+    _json: '{"declarations":{"Kind":"Object","collection":{"$content":[{"name":"CloseSetting","value":{"$content":0,"$type":"UnityEngine.Object"},"typeHandle":{"Identification":"UnityEngine.GameObject,
+      UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null","$version":"A"},"$version":"A"},{"name":"SettingsPanel","value":{"$content":1,"$type":"UnityEngine.Object"},"typeHandle":{"Identification":"UnityEngine.GameObject,
+      UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null","$version":"A"},"$version":"A"}],"$version":"A"},"$version":"A"}}'
+    _objectReferences:
+    - {fileID: 1565839117}
+    - {fileID: 1847645043}
 --- !u!1001 &1886388058
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -23063,6 +23108,8 @@ MonoBehaviour:
   _data:
     _json: '{"declarations":{"Kind":"Scene","collection":{"$content":[{"name":"LevelCoinCount","value":{"$content":0,"$type":"System.Int32"},"typeHandle":{"Identification":"System.Int32,
       mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089","$version":"A"},"$version":"A"},{"name":"LevelGoldMax","value":{"$content":66,"$type":"System.Int32"},"typeHandle":{"Identification":"System.Int32,
+      mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089","$version":"A"},"$version":"A"},{"name":"StartHealth","value":{"$content":0,"$type":"System.Int32"},"typeHandle":{"Identification":"System.Int32,
+      mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089","$version":"A"},"$version":"A"},{"name":"StartCoinCount","value":{"$content":0,"$type":"System.Int32"},"typeHandle":{"Identification":"System.Int32,
       mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089","$version":"A"},"$version":"A"}],"$version":"A"},"$version":"A"}}'
     _objectReferences: []
 --- !u!4 &2068642831
