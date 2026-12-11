@@ -3001,6 +3001,11 @@ Transform:
   m_Children: []
   m_Father: {fileID: 1843437804}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &336370029 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 1786619133677697088, guid: 4abaf7a8b6adc624eab868700311672e, type: 3}
+  m_PrefabInstance: {fileID: 926319940}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &360933013
 GameObject:
   m_ObjectHideFlags: 0
@@ -4992,7 +4997,7 @@ Transform:
   m_GameObject: {fileID: 519420028}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 7.4299393, y: 6.9826784, z: -10}
+  m_LocalPosition: {x: -2.1622314, y: 6.976055, z: -10}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -5999,6 +6004,8 @@ GameObject:
   - component: {fileID: 658910070}
   - component: {fileID: 658910069}
   - component: {fileID: 658910068}
+  - component: {fileID: 658910072}
+  - component: {fileID: 658910071}
   m_Layer: 5
   m_Name: Setting
   m_TagString: Untagged
@@ -6119,6 +6126,41 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 658910066}
   m_CullTransparentMesh: 1
+--- !u!114 &658910071
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 658910066}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d2fe5546f775c47d2820aa5e8a715f53, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.VisualScripting.Flow::Unity.VisualScripting.ScriptMachine
+  _data:
+    _json: '{"nest":{"source":"Macro","macro":0,"embed":null}}'
+    _objectReferences:
+    - {fileID: 11400000, guid: 487abfa2a6582784fb832d4c384c4aac, type: 2}
+--- !u!114 &658910072
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 658910066}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e741851cba3ad425c91ecf922cc6b379, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.VisualScripting.Core::Unity.VisualScripting.Variables
+  _data:
+    _json: '{"declarations":{"Kind":"Object","collection":{"$content":[{"name":"CloseSetting","value":{"$content":0,"$type":"UnityEngine.Object"},"typeHandle":{"Identification":"UnityEngine.GameObject,
+      UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null","$version":"A"},"$version":"A"},{"name":"SettingsPanel","value":{"$content":1,"$type":"UnityEngine.Object"},"typeHandle":{"Identification":"UnityEngine.GameObject,
+      UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null","$version":"A"},"$version":"A"}],"$version":"A"},"$version":"A"}}'
+    _objectReferences:
+    - {fileID: 336370029}
+    - {fileID: 2098646968}
 --- !u!1 &674517319
 GameObject:
   m_ObjectHideFlags: 0
