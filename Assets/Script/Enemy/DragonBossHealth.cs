@@ -15,6 +15,9 @@ public class DragonBossHealth : MonoBehaviour
     private Animator animator;
     private int currentHealth;
 
+    public int CurrentHealth => currentHealth;
+    public int MaxHealth => maxHealth;
+
     private void Awake()
     {
         animator = GetComponent<Animator>();

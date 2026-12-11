@@ -14,6 +14,9 @@ public class EclipseQueenHealth : MonoBehaviour
     private CapsuleCollider2D hurtbox;
     private int currentHealth;
 
+    public int CurrentHealth => currentHealth;
+    public int MaxHealth => maxHealth;
+
     private void Awake()
     {
         animator = GetComponent<Animator>();
