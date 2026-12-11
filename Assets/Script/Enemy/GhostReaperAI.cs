@@ -26,8 +26,8 @@ public class GhostReaperAI : MonoBehaviour
     [SerializeField] private float minAttackDistance = 1.8f;
     [SerializeField] private float attackHeightRange = 1.5f;
     [SerializeField] private float attackCooldown = 1f;
-    [SerializeField] private float attackDuration = 0.5f;
-    [SerializeField] private float hitDelay = 0.25f;
+    [SerializeField] private float attackDuration = 0.75f;
+    [SerializeField] private float hitDelay = 0.375f;
     [SerializeField] private int attackDamage = 1;
 
     [Header("Health")]
@@ -315,7 +315,14 @@ public class GhostReaperAI : MonoBehaviour
         if (animator != null)
         {
             animator.ResetTrigger(AttackHash);
-            animator.SetTrigger(AttackHash);
+            if (animator.HasState(0, Animator.StringToHash("Base Layer.Ghost_Attack")))
+                animator.Play("Ghost_Attack", 0, 0f);
+            else
+            {
+                Debug.LogWarning("GHOST: Missing Ghost_Attack state; using Attack trigger.", this);
+                animator.SetTrigger(AttackHash);
+            }
+            animator.Update(0f);
         }
 
         Debug.Log("GHOST: Dang chem Player!");
@@ -368,6 +375,18 @@ public class GhostReaperAI : MonoBehaviour
         yield return new WaitForSeconds(
             Mathf.Max(0f, duration - delay)
         );
+
+        // Wait for the actual attack state to finish.
+        if (animator != null)
+        {
+            while (!isDead)
+            {
+                AnimatorStateInfo state = animator.GetCurrentAnimatorStateInfo(0);
+                if (!state.IsName("Ghost_Attack") || state.normalizedTime >= 1f)
+                    break;
+                yield return null;
+            }
+        }
 
         if (isDead)
             yield break;
@@ -460,104 +479,36 @@ public class GhostReaperAI : MonoBehaviour
 
         isDead = true;
         isAttacking = false;
-
         StopAllCoroutines();
 
-        UpdateFacing(facingDirection);
-
-        if (bodyCollider != null)
+        if (animator != null)
         {
-            bodyCollider.enabled = false;
+            animator.ResetTrigger(AttackHash);
+            animator.ResetTrigger(DieHash);
+            animator.SetBool(IsMovingHash, false);
+            animator.Play("Base Layer.Ghost_Death", 0, 0f);
+            animator.Update(0f);
         }
-
-        Transform attackHitbox =
-            transform.Find("AttackHitbox");
-
-        if (attackHitbox != null)
+        else
         {
-            attackHitbox.gameObject.SetActive(false);
+            Debug.LogError("GHOST: Visual khong co Animator!", this);
         }
-
-        if (animator == null)
-        {
-            Debug.LogError(
-                "GHOST: Visual khong co Animator!",
-                this
-            );
-
-            Destroy(gameObject);
-            return;
-        }
-
-        animator.ResetTrigger(AttackHash);
-        animator.SetBool(IsMovingHash, false);
-        animator.SetTrigger(DieHash);
 
         Debug.Log("GHOST: Da chet!");
-
         StartCoroutine(DestroyAfterDeath());
     }
 
     private IEnumerator DestroyAfterDeath()
     {
-        float timeout = 2f;
-
-        // Doi Animator vao Ghost_Death
-        while (timeout > 0f)
-        {
-            if (animator == null)
-                yield break;
-
-            AnimatorStateInfo state =
-                animator.GetCurrentAnimatorStateInfo(0);
-
-            if (state.IsName("Ghost_Death"))
-                break;
-
-            timeout -= Time.deltaTime;
-            yield return null;
-        }
-
-        if (timeout <= 0f)
-        {
-            Debug.LogWarning(
-                "GHOST: Khong vao state Ghost_Death. " +
-                "Kiem tra Trigger Die va Animator!",
-                this
-            );
-
-            yield break;
-        }
-
-        // Doi animation Death chay het
-        while (animator != null)
-        {
-            AnimatorStateInfo state =
-                animator.GetCurrentAnimatorStateInfo(0);
-
-            if (state.IsName("Ghost_Death") &&
-                state.normalizedTime >= 1f &&
-                !animator.IsInTransition(0))
-            {
-                Destroy(gameObject);
-                yield break;
-            }
-
-            yield return null;
-        }
+        yield return new WaitForSeconds(2f);
+        Destroy(gameObject);
     }
-
-    // ==============================
-    // TEST DEATH
-    // ==============================
 
     [ContextMenu("Test Death")]
     private void TestDeath()
     {
         if (Application.isPlaying)
-        {
             TakeDamage(maxHealth);
-        }
     }
 
     // ==============================
