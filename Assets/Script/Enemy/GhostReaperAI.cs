@@ -33,10 +33,11 @@ public class GhostReaperAI : MonoBehaviour
     [SerializeField] private int maxHealth = 3;
 
     [Header("Facing")]
-    [SerializeField] private bool faceRightByDefault = false;
+    // Sprite goc quay sang phai
+    [SerializeField] private bool faceRightByDefault = true;
 
-    // Chi dao huong hinh khi chem
-    [SerializeField] private bool reverseAttackFacing = true;
+    // Chi bat neu Sprite Attack co huong nguoc
+    [SerializeField] private bool reverseAttackFacing = false;
 
     private Rigidbody2D rb;
     private CircleCollider2D bodyCollider;
@@ -77,7 +78,7 @@ public class GhostReaperAI : MonoBehaviour
 
         bodyCollider.isTrigger = true;
 
-        // Animator va SpriteRenderer tren Visual
+        // Tim doi tuong Visual
         if (visual == null)
             visual = transform.Find("Visual");
 
@@ -104,6 +105,7 @@ public class GhostReaperAI : MonoBehaviour
         patrolCenter = rb.position;
         patrolDirection = 1;
 
+        // Tu dong tim Player
         if (player == null)
         {
             GameObject playerObject =
@@ -159,6 +161,7 @@ public class GhostReaperAI : MonoBehaviour
                 isChasing = false;
         }
 
+        // Khong phat hien Player thi tuan tra
         if (!isChasing)
         {
             Patrol();
@@ -168,13 +171,13 @@ public class GhostReaperAI : MonoBehaviour
         float dx = playerPosition.x - myPosition.x;
         float dy = playerPosition.y - myPosition.y;
 
-        // Quay ve Player khi duoi theo
+        // Luon quay mat ve phia Player
         if (Mathf.Abs(dx) > 0.05f)
         {
             UpdateFacing(dx > 0f ? 1 : -1);
         }
 
-        // Du gan moi tan cong
+        // Kiem tra khoang cach tan cong
         if (Mathf.Abs(dx) <= attackRange &&
             Mathf.Abs(dy) <= attackHeightRange)
         {
@@ -219,9 +222,11 @@ public class GhostReaperAI : MonoBehaviour
 
         rb.MovePosition(next);
 
+        // Quay mat theo huong tuan tra
         UpdateFacing(patrolDirection);
         SetMoving(true);
 
+        // Doi huong khi den diem cuoi
         if (Vector2.Distance(next, target) <= 0.02f)
         {
             patrolDirection *= -1;
@@ -255,6 +260,8 @@ public class GhostReaperAI : MonoBehaviour
         float dx =
             player.position.x - rb.position.x;
 
+        // Player ben trai: quay trai
+        // Player ben phai: quay phai
         if (Mathf.Abs(dx) > 0.05f)
         {
             UpdateFacing(dx > 0f ? 1 : -1);
@@ -271,7 +278,7 @@ public class GhostReaperAI : MonoBehaviour
         isAttacking = true;
         SetMoving(false);
 
-        // Xac dinh Player dang o ben nao
+        // Xac dinh huong Player truoc khi chem
         if (player != null)
         {
             float dx =
@@ -283,9 +290,9 @@ public class GhostReaperAI : MonoBehaviour
             }
         }
 
-        // DAO HUONG RIENG CHO ANIMATION ATTACK
         UpdateFacing(facingDirection);
 
+        // Chay animation tan cong
         if (animator != null)
         {
             animator.ResetTrigger(AttackHash);
@@ -320,6 +327,8 @@ public class GhostReaperAI : MonoBehaviour
                 Mathf.Abs(dx) < 0.1f ||
                 Mathf.Sign(dx) == facingDirection;
 
+            // Chi gay sat thuong khi Player
+            // nam trong tam danh va dung huong
             if (Mathf.Abs(dx) <= attackRange &&
                 Mathf.Abs(dy) <= attackHeightRange &&
                 playerInFront)
@@ -336,7 +345,7 @@ public class GhostReaperAI : MonoBehaviour
             }
         }
 
-        // Doi animation chem ket thuc
+        // Doi animation tan cong ket thuc
         yield return new WaitForSeconds(
             Mathf.Max(0f, duration - delay)
         );
@@ -344,16 +353,18 @@ public class GhostReaperAI : MonoBehaviour
         if (isDead)
             yield break;
 
-        // KET THUC ATTACK
         isAttacking = false;
 
-        // Tra huong sprite ve binh thuong
+        // Tra huong Sprite ve binh thuong
         UpdateFacing(facingDirection);
 
         nextAttackTime = Time.time +
             Mathf.Max(0f, attackCooldown);
     }
 
+    // ==============================
+    // XU LY HUONG QUAY CUA GHOST
+    // ==============================
     private void UpdateFacing(int direction)
     {
         if (direction == 0)
@@ -364,12 +375,22 @@ public class GhostReaperAI : MonoBehaviour
         if (spriteRenderer == null)
             return;
 
-        // Huong binh thuong cho Idle va Run
-        bool flip = faceRightByDefault
-            ? direction < 0
-            : direction > 0;
+        bool flip;
 
-        // Dao huong rieng Attack
+        if (faceRightByDefault)
+        {
+            // Sprite goc quay phai
+            // Di trai thi lat Sprite
+            flip = direction < 0;
+        }
+        else
+        {
+            // Sprite goc quay trai
+            // Di phai thi lat Sprite
+            flip = direction > 0;
+        }
+
+        // Chi dao huong Attack neu can
         if (isAttacking && reverseAttackFacing)
         {
             flip = !flip;
@@ -380,11 +401,10 @@ public class GhostReaperAI : MonoBehaviour
 
     private void LateUpdate()
     {
-        // Dam bao sprite giu dung huong
-        // neu Animator cap nhat hinh trong frame
         if (isDead || spriteRenderer == null)
             return;
 
+        // Giu dung huong Sprite moi frame
         UpdateFacing(facingDirection);
     }
 
@@ -399,7 +419,9 @@ public class GhostReaperAI : MonoBehaviour
         }
     }
 
-    // Nhan sat thuong tu kiem Player
+    // ==============================
+    // NHAN SAT THUONG
+    // ==============================
     public void TakeDamage(int damage)
     {
         if (isDead || damage <= 0)
@@ -420,6 +442,9 @@ public class GhostReaperAI : MonoBehaviour
         }
     }
 
+    // ==============================
+    // XU LY KHI GHOST CHET
+    // ==============================
     private void Die()
     {
         if (isDead)
@@ -430,7 +455,6 @@ public class GhostReaperAI : MonoBehaviour
 
         StopAllCoroutines();
 
-        // Khong giu huong dao cua Attack
         UpdateFacing(facingDirection);
 
         if (bodyCollider != null)
@@ -464,15 +488,14 @@ public class GhostReaperAI : MonoBehaviour
 
         Debug.Log("GHOST: Da chet!");
 
-        // Death chay het roi moi xoa
         StartCoroutine(DestroyAfterDeath());
     }
 
     private IEnumerator DestroyAfterDeath()
     {
-        // Doi Animator vao Ghost_Death
         float timeout = 2f;
 
+        // Doi Animator vao Ghost_Death
         while (timeout > 0f)
         {
             if (animator == null)
@@ -499,7 +522,7 @@ public class GhostReaperAI : MonoBehaviour
             yield break;
         }
 
-        // Doi Death phat het mot luot
+        // Doi animation Death chay het
         while (animator != null)
         {
             AnimatorStateInfo state =
@@ -526,6 +549,9 @@ public class GhostReaperAI : MonoBehaviour
         }
     }
 
+    // ==============================
+    // HIEN THI PHAM VI TRONG SCENE
+    // ==============================
     private void OnDrawGizmosSelected()
     {
         Vector3 center = Application.isPlaying
@@ -555,7 +581,7 @@ public class GhostReaperAI : MonoBehaviour
         Gizmos.DrawWireSphere(left, 0.15f);
         Gizmos.DrawWireSphere(right, 0.15f);
 
-        // Pham vi phat hien
+        // Pham vi phat hien Player
         Gizmos.color = Color.yellow;
 
         Gizmos.DrawWireSphere(
@@ -563,7 +589,7 @@ public class GhostReaperAI : MonoBehaviour
             detectionRange
         );
 
-        // Tam danh
+        // Pham vi tan cong
         Gizmos.color = Color.red;
 
         Gizmos.DrawLine(

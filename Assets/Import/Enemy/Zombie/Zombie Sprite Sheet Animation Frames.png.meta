@@ -1,0 +1,1514 @@
+fileFormatVersion: 2
+guid: e6f84a9cece4c1c459b29a0f0a652e4c
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6750299539089259971
+    second: Zombie Sprite Sheet Animation Frames_0
+  - first:
+      213: -3270920163237597071
+    second: Zombie Sprite Sheet Animation Frames_1
+  - first:
+      213: -5083744666816928213
+    second: Zombie Sprite Sheet Animation Frames_2
+  - first:
+      213: 5616769526212502800
+    second: Zombie Sprite Sheet Animation Frames_3
+  - first:
+      213: 1841461595814572613
+    second: Zombie Sprite Sheet Animation Frames_4
+  - first:
+      213: -8177081133108775679
+    second: Zombie Sprite Sheet Animation Frames_5
+  - first:
+      213: -7641848322162365649
+    second: Zombie Sprite Sheet Animation Frames_6
+  - first:
+      213: -1670390568328581147
+    second: Zombie Sprite Sheet Animation Frames_7
+  - first:
+      213: 561036320747604024
+    second: Zombie Sprite Sheet Animation Frames_8
+  - first:
+      213: 1154238174903805461
+    second: Zombie Sprite Sheet Animation Frames_9
+  - first:
+      213: -710324292604772132
+    second: Zombie Sprite Sheet Animation Frames_10
+  - first:
+      213: -4311937308385971768
+    second: Zombie Sprite Sheet Animation Frames_11
+  - first:
+      213: -2444852998648489369
+    second: Zombie Sprite Sheet Animation Frames_12
+  - first:
+      213: 6931176398595999217
+    second: Zombie Sprite Sheet Animation Frames_13
+  - first:
+      213: 6418458548621304958
+    second: Zombie Sprite Sheet Animation Frames_14
+  - first:
+      213: 6293383849339447827
+    second: Zombie Sprite Sheet Animation Frames_15
+  - first:
+      213: -9212665393307527526
+    second: Zombie Sprite Sheet Animation Frames_16
+  - first:
+      213: 4779075440916490772
+    second: Zombie Sprite Sheet Animation Frames_17
+  - first:
+      213: -9066404617144240555
+    second: Zombie Sprite Sheet Animation Frames_18
+  - first:
+      213: 1642017438314729993
+    second: Zombie Sprite Sheet Animation Frames_19
+  - first:
+      213: -1385364956603356118
+    second: Zombie Sprite Sheet Animation Frames_20
+  - first:
+      213: 3035529459254196382
+    second: Zombie Sprite Sheet Animation Frames_21
+  - first:
+      213: 3165868881489815128
+    second: Zombie Sprite Sheet Animation Frames_22
+  - first:
+      213: 701540449762453581
+    second: Zombie Sprite Sheet Animation Frames_23
+  - first:
+      213: 8794126771676106190
+    second: Zombie Sprite Sheet Animation Frames_24
+  - first:
+      213: -6336396049070071406
+    second: Zombie Sprite Sheet Animation Frames_25
+  - first:
+      213: -6312960952328335018
+    second: Zombie Sprite Sheet Animation Frames_26
+  - first:
+      213: -5645272965350909844
+    second: Zombie Sprite Sheet Animation Frames_27
+  - first:
+      213: 6549089842465751830
+    second: Zombie Sprite Sheet Animation Frames_28
+  - first:
+      213: -3167449407195763597
+    second: Zombie Sprite Sheet Animation Frames_29
+  - first:
+      213: 4672681376644120266
+    second: Zombie Sprite Sheet Animation Frames_30
+  - first:
+      213: 5012987759496785898
+    second: Zombie Sprite Sheet Animation Frames_31
+  - first:
+      213: -661175529983116913
+    second: Zombie Sprite Sheet Animation Frames_32
+  - first:
+      213: 4440543852151946223
+    second: Zombie Sprite Sheet Animation Frames_33
+  - first:
+      213: 7863235076349902476
+    second: Zombie Sprite Sheet Animation Frames_34
+  - first:
+      213: 5137398133356334117
+    second: Zombie Sprite Sheet Animation Frames_35
+  - first:
+      213: -2810618545655661855
+    second: Zombie Sprite Sheet Animation Frames_36
+  - first:
+      213: -2523356799302836814
+    second: Zombie Sprite Sheet Animation Frames_37
+  - first:
+      213: 310704569320466452
+    second: Zombie Sprite Sheet Animation Frames_38
+  - first:
+      213: 4928371540085627458
+    second: Zombie Sprite Sheet Animation Frames_39
+  - first:
+      213: -288776916998131961
+    second: Zombie Sprite Sheet Animation Frames_40
+  - first:
+      213: 6949280754937914497
+    second: Zombie Sprite Sheet Animation Frames_41
+  - first:
+      213: 3991452502743193340
+    second: Zombie Sprite Sheet Animation Frames_42
+  - first:
+      213: -4890081267337068234
+    second: Zombie Sprite Sheet Animation Frames_43
+  - first:
+      213: 7946661365236261513
+    second: Zombie Sprite Sheet Animation Frames_44
+  - first:
+      213: 4052774457082005434
+    second: Zombie Sprite Sheet Animation Frames_45
+  - first:
+      213: 3493571153780511380
+    second: Zombie Sprite Sheet Animation Frames_46
+  - first:
+      213: 8899972106332555432
+    second: Zombie Sprite Sheet Animation Frames_47
+  - first:
+      213: 2200393551423869441
+    second: Zombie Sprite Sheet Animation Frames_48
+  - first:
+      213: 1467533143603570139
+    second: Zombie Sprite Sheet Animation Frames_49
+  - first:
+      213: -5524613139073090425
+    second: Zombie Sprite Sheet Animation Frames_50
+  - first:
+      213: 610986283616119177
+    second: Zombie Sprite Sheet Animation Frames_51
+  - first:
+      213: -193004190298494480
+    second: Zombie Sprite Sheet Animation Frames_52
+  - first:
+      213: -1445925361842861543
+    second: Zombie Sprite Sheet Animation Frames_53
+  - first:
+      213: 7891087620472832391
+    second: Zombie Sprite Sheet Animation Frames_54
+  - first:
+      213: -5496481292671391967
+    second: Zombie Sprite Sheet Animation Frames_55
+  - first:
+      213: -7127553797054552963
+    second: Zombie Sprite Sheet Animation Frames_56
+  - first:
+      213: 700568720190113345
+    second: Zombie Sprite Sheet Animation Frames_57
+  - first:
+      213: -5549092585195960800
+    second: Zombie Sprite Sheet Animation Frames_58
+  - first:
+      213: 353013352907496961
+    second: Zombie Sprite Sheet Animation Frames_59
+  - first:
+      213: 8510276522257915921
+    second: Zombie Sprite Sheet Animation Frames_60
+  - first:
+      213: -2574989334829907997
+    second: Zombie Sprite Sheet Animation Frames_61
+  - first:
+      213: -2773082792775343514
+    second: Zombie Sprite Sheet Animation Frames_62
+  - first:
+      213: -911250256379887283
+    second: Zombie Sprite Sheet Animation Frames_63
+  - first:
+      213: 8009910111487255064
+    second: Zombie Sprite Sheet Animation Frames_64
+  - first:
+      213: -4292528548199558928
+    second: Zombie Sprite Sheet Animation Frames_65
+  - first:
+      213: -342647419189996056
+    second: Zombie Sprite Sheet Animation Frames_66
+  - first:
+      213: 524704413741981565
+    second: Zombie Sprite Sheet Animation Frames_67
+  - first:
+      213: 3016420354434864941
+    second: Zombie Sprite Sheet Animation Frames_68
+  - first:
+      213: -4812044168667950562
+    second: Zombie Sprite Sheet Animation Frames_69
+  - first:
+      213: -896165445268448175
+    second: Zombie Sprite Sheet Animation Frames_70
+  - first:
+      213: -6725079171564922339
+    second: Zombie Sprite Sheet Animation Frames_71
+  - first:
+      213: -4081815648751470123
+    second: Zombie Sprite Sheet Animation Frames_72
+  - first:
+      213: 5200591241076165658
+    second: Zombie Sprite Sheet Animation Frames_73
+  - first:
+      213: -8427352703926567170
+    second: Zombie Sprite Sheet Animation Frames_74
+  - first:
+      213: 2378721728652711146
+    second: Zombie Sprite Sheet Animation Frames_75
+  - first:
+      213: -8312433657825400296
+    second: Zombie Sprite Sheet Animation Frames_76
+  - first:
+      213: -4886411552868119150
+    second: Zombie Sprite Sheet Animation Frames_77
+  - first:
+      213: 7828708483540572628
+    second: Zombie Sprite Sheet Animation Frames_78
+  - first:
+      213: -5080132084733659889
+    second: Zombie Sprite Sheet Animation Frames_79
+  - first:
+      213: 435259144971277328
+    second: Zombie Sprite Sheet Animation Frames_80
+  - first:
+      213: -6421927625596170235
+    second: Zombie Sprite Sheet Animation Frames_81
+  - first:
+      213: -384543036185316772
+    second: Zombie Sprite Sheet Animation Frames_82
+  - first:
+      213: 3286350677260476388
+    second: Zombie Sprite Sheet Animation Frames_83
+  - first:
+      213: -4759387688671011242
+    second: Zombie Sprite Sheet Animation Frames_84
+  - first:
+      213: 2038293596529945657
+    second: Zombie Sprite Sheet Animation Frames_85
+  - first:
+      213: -1252434940265051166
+    second: Zombie Sprite Sheet Animation Frames_86
+  - first:
+      213: 5408992860621147336
+    second: Zombie Sprite Sheet Animation Frames_87
+  - first:
+      213: 5743697992836099923
+    second: Zombie Sprite Sheet Animation Frames_88
+  - first:
+      213: 6591353169972863334
+    second: Zombie Sprite Sheet Animation Frames_89
+  - first:
+      213: -2634463378564419454
+    second: Zombie Sprite Sheet Animation Frames_90
+  - first:
+      213: -6674261411344666455
+    second: Zombie Sprite Sheet Animation Frames_91
+  - first:
+      213: -5069044625179445260
+    second: Zombie Sprite Sheet Animation Frames_92
+  - first:
+      213: -2960231910515682376
+    second: Zombie Sprite Sheet Animation Frames_93
+  - first:
+      213: -9041851275518323315
+    second: Zombie Sprite Sheet Animation Frames_94
+  - first:
+      213: 8395301176642070656
+    second: Zombie Sprite Sheet Animation Frames_95
+  - first:
+      213: -5867724221325895855
+    second: Zombie Sprite Sheet Animation Frames_96
+  - first:
+      213: -8349567497659069585
+    second: Zombie Sprite Sheet Animation Frames_97
+  - first:
+      213: -1338248773468178182
+    second: Zombie Sprite Sheet Animation Frames_98
+  - first:
+      213: 2097629105658544183
+    second: Zombie Sprite Sheet Animation Frames_99
+  - first:
+      213: 1790480902927845978
+    second: Zombie Sprite Sheet Animation Frames_100
+  - first:
+      213: 1581075863612967110
+    second: Zombie Sprite Sheet Animation Frames_101
+  - first:
+      213: -3655108271251634479
+    second: Zombie Sprite Sheet Animation Frames_102
+  - first:
+      213: 7742136515303097736
+    second: Zombie Sprite Sheet Animation Frames_103
+  - first:
+      213: 7566209791279093462
+    second: Zombie Sprite Sheet Animation Frames_104
+  - first:
+      213: -4179012693303168538
+    second: Zombie Sprite Sheet Animation Frames_105
+  - first:
+      213: -7150747570861083318
+    second: Zombie Sprite Sheet Animation Frames_106
+  - first:
+      213: -6688210452443366590
+    second: Zombie Sprite Sheet Animation Frames_107
+  - first:
+      213: 5002350752077973158
+    second: Zombie Sprite Sheet Animation Frames_108
+  - first:
+      213: 6117140449953462444
+    second: Zombie Sprite Sheet Animation Frames_109
+  - first:
+      213: 5949069405550687885
+    second: Zombie Sprite Sheet Animation Frames_110
+  - first:
+      213: 8313409010803948587
+    second: Zombie Sprite Sheet Animation Frames_111
+  - first:
+      213: -8542089311433164436
+    second: Zombie Sprite Sheet Animation Frames_112
+  - first:
+      213: 9122433719245440525
+    second: Zombie Sprite Sheet Animation Frames_113
+  - first:
+      213: -3042238905236785645
+    second: Zombie Sprite Sheet Animation Frames_114
+  - first:
+      213: 4140560547781150273
+    second: Zombie Sprite Sheet Animation Frames_115
+  - first:
+      213: -7058581196853103386
+    second: Zombie Sprite Sheet Animation Frames_116
+  - first:
+      213: 1445375965237343807
+    second: Zombie Sprite Sheet Animation Frames_117
+  - first:
+      213: 6547884274441095409
+    second: Zombie Sprite Sheet Animation Frames_118
+  - first:
+      213: -1206444198294843762
+    second: Zombie Sprite Sheet Animation Frames_119
+  - first:
+      213: -6649381867959288739
+    second: Zombie Sprite Sheet Animation Frames_120
+  - first:
+      213: -8385502268615025619
+    second: Zombie Sprite Sheet Animation Frames_121
+  - first:
+      213: -8959814779038996818
+    second: Zombie Sprite Sheet Animation Frames_122
+  - first:
+      213: 2656818354652893683
+    second: Zombie Sprite Sheet Animation Frames_123
+  - first:
+      213: -2019522992443977545
+    second: Zombie Sprite Sheet Animation Frames_124
+  - first:
+      213: -2436508215451412913
+    second: Zombie Sprite Sheet Animation Frames_125
+  - first:
+      213: -7578071440927507927
+    second: Zombie Sprite Sheet Animation Frames_126
+  - first:
+      213: 3972703392078674304
+    second: Zombie Sprite Sheet Animation Frames_127
+  - first:
+      213: -5897700538495472361
+    second: Zombie Sprite Sheet Animation Frames_128
+  - first:
+      213: -3168283831208189558
+    second: Zombie Sprite Sheet Animation Frames_129
+  - first:
+      213: 1428313144964713015
+    second: Zombie Sprite Sheet Animation Frames_130
+  - first:
+      213: -7085912336266496266
+    second: Zombie Sprite Sheet Animation Frames_131
+  - first:
+      213: -4045245072683130467
+    second: Zombie Sprite Sheet Animation Frames_132
+  - first:
+      213: -4089880321901434981
+    second: Zombie Sprite Sheet Animation Frames_133
+  - first:
+      213: 8666924417115870260
+    second: Zombie Sprite Sheet Animation Frames_134
+  - first:
+      213: 7317470030277067932
+    second: Zombie Sprite Sheet Animation Frames_135
+  - first:
+      213: 5575539044720048484
+    second: Zombie Sprite Sheet Animation Frames_136
+  - first:
+      213: 1026634561571508437
+    second: Zombie Sprite Sheet Animation Frames_137
+  - first:
+      213: 1356123289404553558
+    second: Zombie Sprite Sheet Animation Frames_138
+  - first:
+      213: -3455979881119943045
+    second: Zombie Sprite Sheet Animation Frames_139
+  - first:
+      213: -4631547098260544351
+    second: Zombie Sprite Sheet Animation Frames_140
+  - first:
+      213: 272778912826946487
+    second: Zombie Sprite Sheet Animation Frames_141
+  - first:
+      213: 8745594969677269985
+    second: Zombie Sprite Sheet Animation Frames_142
+  - first:
+      213: 2681015338415224825
+    second: Zombie Sprite Sheet Animation Frames_143
+  - first:
+      213: 4540049063307879078
+    second: Zombie Sprite Sheet Animation Frames_144
+  - first:
+      213: 6974795246691715009
+    second: Zombie Sprite Sheet Animation Frames_145
+  - first:
+      213: -9054734698191113133
+    second: Zombie Sprite Sheet Animation Frames_146
+  - first:
+      213: -8834055574388210768
+    second: Zombie Sprite Sheet Animation Frames_147
+  - first:
+      213: 6463533304380774206
+    second: Zombie Sprite Sheet Animation Frames_148
+  - first:
+      213: -2063667791072921171
+    second: Zombie Sprite Sheet Animation Frames_149
+  - first:
+      213: 5196100448418534373
+    second: Zombie Sprite Sheet Animation Frames_150
+  - first:
+      213: -8059625055777881938
+    second: Zombie Sprite Sheet Animation Frames_151
+  - first:
+      213: -4766946119975827685
+    second: Zombie Sprite Sheet Animation Frames_152
+  - first:
+      213: 5459652476722871717
+    second: Zombie Sprite Sheet Animation Frames_153
+  - first:
+      213: -1746579429954357756
+    second: Zombie Sprite Sheet Animation Frames_154
+  - first:
+      213: -3567224156708930636
+    second: Zombie Sprite Sheet Animation Frames_155
+  - first:
+      213: 1674119779999000911
+    second: Zombie Sprite Sheet Animation Frames_156
+  - first:
+      213: 1130047657928946995
+    second: Zombie Sprite Sheet Animation Frames_157
+  - first:
+      213: 3352903191746514055
+    second: Zombie Sprite Sheet Animation Frames_158
+  - first:
+      213: -4358160626908378598
+    second: Zombie Sprite Sheet Animation Frames_159
+  - first:
+      213: -5462293185701708797
+    second: Zombie Sprite Sheet Animation Frames_160
+  - first:
+      213: -7538954477479905220
+    second: Zombie Sprite Sheet Animation Frames_161
+  - first:
+      213: -3668154394083159491
+    second: Zombie Sprite Sheet Animation Frames_162
+  - first:
+      213: -493061339087170412
+    second: Zombie Sprite Sheet Animation Frames_163
+  - first:
+      213: 1175816164278904102
+    second: Zombie Sprite Sheet Animation Frames_164
+  - first:
+      213: 5312194978294710701
+    second: Zombie Sprite Sheet Animation Frames_165
+  - first:
+      213: -6550230760025495443
+    second: Zombie Sprite Sheet Animation Frames_166
+  - first:
+      213: -6663478775257994900
+    second: Zombie Sprite Sheet Animation Frames_167
+  - first:
+      213: 1737444857490393444
+    second: Zombie Sprite Sheet Animation Frames_168
+  - first:
+      213: -8492506679764417895
+    second: Zombie Sprite Sheet Animation Frames_169
+  - first:
+      213: -7174759502969207378
+    second: Zombie Sprite Sheet Animation Frames_170
+  - first:
+      213: 1934760291451874905
+    second: Zombie Sprite Sheet Animation Frames_171
+  - first:
+      213: -9078780262459603245
+    second: Zombie Sprite Sheet Animation Frames_172
+  - first:
+      213: 4574715894679105936
+    second: Zombie Sprite Sheet Animation Frames_173
+  - first:
+      213: 8584073763848920217
+    second: Zombie Sprite Sheet Animation Frames_174
+  - first:
+      213: 2827077139284138167
+    second: Zombie Sprite Sheet Animation Frames_175
+  - first:
+      213: 6625597745269760222
+    second: Zombie Sprite Sheet Animation Frames_176
+  - first:
+      213: 6917602731345807257
+    second: Zombie Sprite Sheet Animation Frames_177
+  - first:
+      213: -194712325631929343
+    second: Zombie Sprite Sheet Animation Frames_178
+  - first:
+      213: 4300817819957531984
+    second: Zombie Sprite Sheet Animation Frames_179
+  - first:
+      213: -4068285795492591112
+    second: Zombie Sprite Sheet Animation Frames_180
+  - first:
+      213: 6176557334999294541
+    second: Zombie Sprite Sheet Animation Frames_181
+  - first:
+      213: -4201346732976790805
+    second: Zombie Sprite Sheet Animation Frames_182
+  - first:
+      213: -3125405599200855175
+    second: Zombie Sprite Sheet Animation Frames_183
+  - first:
+      213: -1005928627003984558
+    second: Zombie Sprite Sheet Animation Frames_184
+  - first:
+      213: 7634381500386827707
+    second: Zombie Sprite Sheet Animation Frames_185
+  - first:
+      213: 1905804319829687382
+    second: Zombie Sprite Sheet Animation Frames_186
+  - first:
+      213: 289111478072541682
+    second: Zombie Sprite Sheet Animation Frames_187
+  - first:
+      213: -4881109732197517218
+    second: Zombie Sprite Sheet Animation Frames_188
+  - first:
+      213: -4802178996787017150
+    second: Zombie Sprite Sheet Animation Frames_189
+  - first:
+      213: -8306367476393460191
+    second: Zombie Sprite Sheet Animation Frames_190
+  - first:
+      213: 4125972643257016323
+    second: Zombie Sprite Sheet Animation Frames_191
+  - first:
+      213: -1145080367166303073
+    second: Zombie Sprite Sheet Animation Frames_192
+  - first:
+      213: -6031209527241226873
+    second: Zombie Sprite Sheet Animation Frames_193
+  - first:
+      213: 6977603107620600449
+    second: Zombie Sprite Sheet Animation Frames_194
+  - first:
+      213: 4518578087384467406
+    second: Zombie Sprite Sheet Animation Frames_195
+  - first:
+      213: 660633673357151830
+    second: Zombie Sprite Sheet Animation Frames_196
+  - first:
+      213: 584429978887118551
+    second: Zombie Sprite Sheet Animation Frames_197
+  - first:
+      213: 7710704365176393541
+    second: Zombie Sprite Sheet Animation Frames_198
+  - first:
+      213: 4964673073329316376
+    second: Zombie Sprite Sheet Animation Frames_199
+  - first:
+      213: -8159268567171249525
+    second: Zombie Sprite Sheet Animation Frames_200
+  - first:
+      213: 8262674857747399721
+    second: Zombie Sprite Sheet Animation Frames_201
+  - first:
+      213: -5186176999308309900
+    second: Zombie Sprite Sheet Animation Frames_202
+  - first:
+      213: 5032791257533419109
+    second: Zombie Sprite Sheet Animation Frames_203
+  - first:
+      213: -8036445865717633222
+    second: Zombie Sprite Sheet Animation Frames_204
+  - first:
+      213: 6996603235694300063
+    second: Zombie Sprite Sheet Animation Frames_205
+  - first:
+      213: 3629949807629556397
+    second: Zombie Sprite Sheet Animation Frames_206
+  - first:
+      213: 3344757705759951952
+    second: Zombie Sprite Sheet Animation Frames_207
+  - first:
+      213: -2345702015099720747
+    second: Zombie Sprite Sheet Animation Frames_208
+  - first:
+      213: -619345742847002743
+    second: Zombie Sprite Sheet Animation Frames_209
+  - first:
+      213: 6999501754677239512
+    second: Zombie Sprite Sheet Animation Frames_210
+  - first:
+      213: -3706702871610827169
+    second: Zombie Sprite Sheet Animation Frames_211
+  - first:
+      213: -7676155451298080674
+    second: Zombie Sprite Sheet Animation Frames_212
+  - first:
+      213: 3494611326024079637
+    second: Zombie Sprite Sheet Animation Frames_213
+  - first:
+      213: -5110150718858001486
+    second: Zombie Sprite Sheet Animation Frames_214
+  - first:
+      213: 4860531683292183803
+    second: Zombie Sprite Sheet Animation Frames_215
+  - first:
+      213: -1633859623492523964
+    second: Zombie Sprite Sheet Animation Frames_216
+  - first:
+      213: 6645996749444878349
+    second: Zombie Sprite Sheet Animation Frames_217
+  - first:
+      213: 2540042637353467809
+    second: Zombie Sprite Sheet Animation Frames_218
+  - first:
+      213: 8415845844564311514
+    second: Zombie Sprite Sheet Animation Frames_219
+  - first:
+      213: 6103390139681797469
+    second: Zombie Sprite Sheet Animation Frames_220
+  - first:
+      213: -906547780793485236
+    second: Zombie Sprite Sheet Animation Frames_221
+  - first:
+      213: -3772450706822940062
+    second: Zombie Sprite Sheet Animation Frames_222
+  - first:
+      213: -199442218739209408
+    second: Zombie Sprite Sheet Animation Frames_223
+  - first:
+      213: 5718086361498569614
+    second: Zombie Sprite Sheet Animation Frames_224
+  - first:
+      213: -1109870670471078921
+    second: Zombie Sprite Sheet Animation Frames_225
+  - first:
+      213: 1914173378279530813
+    second: Zombie Sprite Sheet Animation Frames_226
+  - first:
+      213: 7315150247478205476
+    second: Zombie Sprite Sheet Animation Frames_227
+  - first:
+      213: -3657065922454619201
+    second: Zombie Sprite Sheet Animation Frames_228
+  - first:
+      213: -5674001105906524146
+    second: Zombie Sprite Sheet Animation Frames_229
+  - first:
+      213: 5260887252546607441
+    second: Zombie Sprite Sheet Animation Frames_230
+  - first:
+      213: -2656588978461694281
+    second: Zombie Sprite Sheet Animation Frames_231
+  - first:
+      213: 5492073530545532538
+    second: Zombie Sprite Sheet Animation Frames_232
+  - first:
+      213: 2585007485096825416
+    second: Zombie Sprite Sheet Animation Frames_233
+  - first:
+      213: 8645298719500715572
+    second: Zombie Sprite Sheet Animation Frames_234
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 64
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Zombie Sprite Sheet Animation Frames_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 916
+        width: 229
+        height: 229
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3cdf5ea8aa1edad50800000000000000
+      internalID: 6750299539089259971
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zombie Sprite Sheet Animation Frames_1
+      rect:
+        serializedVersion: 2
+        x: 229
+        y: 916
+        width: 229
+        height: 229
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1707f8d017b5b92d0800000000000000
+      internalID: -3270920163237597071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zombie Sprite Sheet Animation Frames_2
+      rect:
+        serializedVersion: 2
+        x: 458
+        y: 916
+        width: 229
+        height: 229
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b26279d0929e279b0800000000000000
+      internalID: -5083744666816928213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zombie Sprite Sheet Animation Frames_3
+      rect:
+        serializedVersion: 2
+        x: 687
+        y: 916
+        width: 229
+        height: 229
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 015a22b0026c2fd40800000000000000
+      internalID: 5616769526212502800
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zombie Sprite Sheet Animation Frames_4
+      rect:
+        serializedVersion: 2
+        x: 916
+        y: 916
+        width: 229
+        height: 229
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5423d0e909f2e8910800000000000000
+      internalID: 1841461595814572613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zombie Sprite Sheet Animation Frames_5
+      rect:
+        serializedVersion: 2
+        x: 1145
+        y: 916
+        width: 229
+        height: 229
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 105b081980c258e80800000000000000
+      internalID: -8177081133108775679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zombie Sprite Sheet Animation Frames_6
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 687
+        width: 229
+        height: 229
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2be8127073b2f590800000000000000
+      internalID: -7641848322162365649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zombie Sprite Sheet Animation Frames_7
+      rect:
+        serializedVersion: 2
+        x: 229
+        y: 687
+        width: 229
+        height: 229
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5efac92d0a491d8e0800000000000000
+      internalID: -1670390568328581147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zombie Sprite Sheet Animation Frames_8
+      rect:
+        serializedVersion: 2
+        x: 458
+        y: 687
+        width: 229
+        height: 229
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 838c04caf8339c700800000000000000
+      internalID: 561036320747604024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zombie Sprite Sheet Animation Frames_9
+      rect:
+        serializedVersion: 2
+        x: 687
+        y: 687
+        width: 229
+        height: 229
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5162651318da40010800000000000000
+      internalID: 1154238174903805461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zombie Sprite Sheet Animation Frames_10
+      rect:
+        serializedVersion: 2
+        x: 916
+        y: 687
+        width: 229
+        height: 229
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd046ffb1db6426f0800000000000000
+      internalID: -710324292604772132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zombie Sprite Sheet Animation Frames_11
+      rect:
+        serializedVersion: 2
+        x: 1145
+        y: 687
+        width: 229
+        height: 229
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c176e71ddbe824c0800000000000000
+      internalID: -4311937308385971768
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zombie Sprite Sheet Animation Frames_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 458
+        width: 229
+        height: 229
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76a128fa623221ed0800000000000000
+      internalID: -2444852998648489369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zombie Sprite Sheet Animation Frames_13
+      rect:
+        serializedVersion: 2
+        x: 229
+        y: 458
+        width: 229
+        height: 229
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f5c2e9263c703060800000000000000
+      internalID: 6931176398595999217
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zombie Sprite Sheet Animation Frames_14
+      rect:
+        serializedVersion: 2
+        x: 458
+        y: 458
+        width: 229
+        height: 229
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7464242b02f21950800000000000000
+      internalID: 6418458548621304958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zombie Sprite Sheet Animation Frames_15
+      rect:
+        serializedVersion: 2
+        x: 687
+        y: 458
+        width: 229
+        height: 229
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31aee076447965750800000000000000
+      internalID: 6293383849339447827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zombie Sprite Sheet Animation Frames_16
+      rect:
+        serializedVersion: 2
+        x: 916
+        y: 458
+        width: 229
+        height: 229
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a96de55b2a9062080800000000000000
+      internalID: -9212665393307527526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zombie Sprite Sheet Animation Frames_17
+      rect:
+        serializedVersion: 2
+        x: 1145
+        y: 458
+        width: 229
+        height: 229
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41aee9afacfa25240800000000000000
+      internalID: 4779075440916490772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zombie Sprite Sheet Animation Frames_18
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 229
+        width: 229
+        height: 229
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 556f72d5909ad2280800000000000000
+      internalID: -9066404617144240555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zombie Sprite Sheet Animation Frames_19
+      rect:
+        serializedVersion: 2
+        x: 229
+        y: 229
+        width: 229
+        height: 229
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9021fbd092e99c610800000000000000
+      internalID: 1642017438314729993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zombie Sprite Sheet Animation Frames_20
+      rect:
+        serializedVersion: 2
+        x: 458
+        y: 229
+        width: 229
+        height: 229
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2ce16579e136cce0800000000000000
+      internalID: -1385364956603356118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zombie Sprite Sheet Animation Frames_21
+      rect:
+        serializedVersion: 2
+        x: 687
+        y: 229
+        width: 229
+        height: 229
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e987414d5fd502a20800000000000000
+      internalID: 3035529459254196382
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zombie Sprite Sheet Animation Frames_22
+      rect:
+        serializedVersion: 2
+        x: 916
+        y: 229
+        width: 229
+        height: 229
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 856e9a669fc6feb20800000000000000
+      internalID: 3165868881489815128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zombie Sprite Sheet Animation Frames_23
+      rect:
+        serializedVersion: 2
+        x: 1145
+        y: 229
+        width: 229
+        height: 229
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d48a8a7725f5cb900800000000000000
+      internalID: 701540449762453581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zombie Sprite Sheet Animation Frames_24
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 229
+        height: 229
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecdc18f94b30b0a70800000000000000
+      internalID: 8794126771676106190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zombie Sprite Sheet Animation Frames_25
+      rect:
+        serializedVersion: 2
+        x: 229
+        y: 0
+        width: 229
+        height: 229
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2916df27d599018a0800000000000000
+      internalID: -6336396049070071406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zombie Sprite Sheet Animation Frames_26
+      rect:
+        serializedVersion: 2
+        x: 458
+        y: 0
+        width: 229
+        height: 229
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 651de8b167bd368a0800000000000000
+      internalID: -6312960952328335018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zombie Sprite Sheet Animation Frames_27
+      rect:
+        serializedVersion: 2
+        x: 687
+        y: 0
+        width: 229
+        height: 229
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c689420e526f7a1b0800000000000000
+      internalID: -5645272965350909844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zombie Sprite Sheet Animation Frames_28
+      rect:
+        serializedVersion: 2
+        x: 916
+        y: 0
+        width: 229
+        height: 229
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6134a4e538a03ea50800000000000000
+      internalID: 6549089842465751830
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zombie Sprite Sheet Animation Frames_29
+      rect:
+        serializedVersion: 2
+        x: 1145
+        y: 0
+        width: 229
+        height: 229
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37c2318cb85fa04d0800000000000000
+      internalID: -3167449407195763597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 0bbe72d63598133458a0e7b1256f5601
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":6.0,"y":5.0},"gridSpriteSize":{"x":229.0,"y":229.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      Zombie Sprite Sheet Animation Frames_0: 6750299539089259971
+      Zombie Sprite Sheet Animation Frames_1: -3270920163237597071
+      Zombie Sprite Sheet Animation Frames_10: -710324292604772132
+      Zombie Sprite Sheet Animation Frames_11: -4311937308385971768
+      Zombie Sprite Sheet Animation Frames_12: -2444852998648489369
+      Zombie Sprite Sheet Animation Frames_13: 6931176398595999217
+      Zombie Sprite Sheet Animation Frames_14: 6418458548621304958
+      Zombie Sprite Sheet Animation Frames_15: 6293383849339447827
+      Zombie Sprite Sheet Animation Frames_16: -9212665393307527526
+      Zombie Sprite Sheet Animation Frames_17: 4779075440916490772
+      Zombie Sprite Sheet Animation Frames_18: -9066404617144240555
+      Zombie Sprite Sheet Animation Frames_19: 1642017438314729993
+      Zombie Sprite Sheet Animation Frames_2: -5083744666816928213
+      Zombie Sprite Sheet Animation Frames_20: -1385364956603356118
+      Zombie Sprite Sheet Animation Frames_21: 3035529459254196382
+      Zombie Sprite Sheet Animation Frames_22: 3165868881489815128
+      Zombie Sprite Sheet Animation Frames_23: 701540449762453581
+      Zombie Sprite Sheet Animation Frames_24: 8794126771676106190
+      Zombie Sprite Sheet Animation Frames_25: -6336396049070071406
+      Zombie Sprite Sheet Animation Frames_26: -6312960952328335018
+      Zombie Sprite Sheet Animation Frames_27: -5645272965350909844
+      Zombie Sprite Sheet Animation Frames_28: 6549089842465751830
+      Zombie Sprite Sheet Animation Frames_29: -3167449407195763597
+      Zombie Sprite Sheet Animation Frames_3: 5616769526212502800
+      Zombie Sprite Sheet Animation Frames_4: 1841461595814572613
+      Zombie Sprite Sheet Animation Frames_5: -8177081133108775679
+      Zombie Sprite Sheet Animation Frames_6: -7641848322162365649
+      Zombie Sprite Sheet Animation Frames_7: -1670390568328581147
+      Zombie Sprite Sheet Animation Frames_8: 561036320747604024
+      Zombie Sprite Sheet Animation Frames_9: 1154238174903805461
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
