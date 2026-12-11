@@ -1,0 +1,446 @@
+fileFormatVersion: 2
+guid: 1a4914e8f5952d94fb886944ac95fb01
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8933436789846961978
+    second: Boss_Run_0
+  - first:
+      213: 2204262676466571083
+    second: Boss_Run_1
+  - first:
+      213: -4708460080709795794
+    second: Boss_Run_2
+  - first:
+      213: 97819891517350335
+    second: Boss_Run_3
+  - first:
+      213: -1767968352157704830
+    second: Boss_Run_4
+  - first:
+      213: -2970514241884975148
+    second: Boss_Run_5
+  - first:
+      213: -837126108917737969
+    second: Boss_Run_6
+  - first:
+      213: 3853172016315069404
+    second: Boss_Run_7
+  - first:
+      213: -912835885198425619
+    second: Boss_Run_8
+  - first:
+      213: 5705169922648272865
+    second: Boss_Run_9
+  - first:
+      213: -2559026650111511892
+    second: Boss_Run_10
+  - first:
+      213: -8466702769485795061
+    second: Boss_Run_11
+  - first:
+      213: -4557406672096801049
+    second: Boss_Run_12
+  - first:
+      213: -7988365850972203844
+    second: Boss_Run_13
+  - first:
+      213: 3137211200317972494
+    second: Boss_Run_14
+  - first:
+      213: -7398988939568566540
+    second: Boss_Run_15
+  - first:
+      213: 449556890110920542
+    second: Boss_Run_16
+  - first:
+      213: 2500181760427673673
+    second: Boss_Run_17
+  - first:
+      213: 2668729747744451201
+    second: Boss_Run_18
+  - first:
+      213: 539894505748623848
+    second: Boss_Run_19
+  - first:
+      213: -3739440083809786677
+    second: Boss_Run_20
+  - first:
+      213: -1059923817567394036
+    second: Boss_Run_21
+  - first:
+      213: 6634165275842311412
+    second: Boss_Run_22
+  - first:
+      213: -3159974395357719865
+    second: Boss_Run_23
+  - first:
+      213: 763704477083542221
+    second: Boss_Run_24
+  - first:
+      213: 2309484643864837820
+    second: Boss_Run_25
+  - first:
+      213: -863184397543758028
+    second: Boss_Run_26
+  - first:
+      213: -779280991509543974
+    second: Boss_Run_27
+  - first:
+      213: 5432259388745707875
+    second: Boss_Run_28
+  - first:
+      213: 1167925342518850554
+    second: Boss_Run_29
+  - first:
+      213: -5058029839391635728
+    second: Boss_Run_30
+  - first:
+      213: 7289196639901792229
+    second: Boss_Run_31
+  - first:
+      213: -4057211347578219165
+    second: Boss_Run_32
+  - first:
+      213: -3556823881401572532
+    second: Boss_Run_33
+  - first:
+      213: -7112043306650991486
+    second: Boss_Run_34
+  - first:
+      213: 5317119292206122243
+    second: Boss_Run_35
+  - first:
+      213: 5777612306542806947
+    second: Boss_Run_36
+  - first:
+      213: 7521308870079473411
+    second: Boss_Run_37
+  - first:
+      213: -2872403975391595933
+    second: Boss_Run_38
+  - first:
+      213: 1770815374940027576
+    second: Boss_Run_39
+  - first:
+      213: 328885047848245783
+    second: Boss_Run_40
+  - first:
+      213: 8738555303070670446
+    second: Boss_Run_41
+  - first:
+      213: -5896109857802823058
+    second: Boss_Run_42
+  - first:
+      213: -7972666420210843453
+    second: Boss_Run_43
+  - first:
+      213: -926672030920542890
+    second: Boss_Run_44
+  - first:
+      213: 5839905193778820542
+    second: Boss_Run_45
+  - first:
+      213: 4279055323539208702
+    second: Boss_Run_46
+  - first:
+      213: -5653320035334686749
+    second: Boss_Run_47
+  - first:
+      213: 6992226426339009494
+    second: Boss_Run_48
+  - first:
+      213: 8355210089972198933
+    second: Boss_Run_49
+  - first:
+      213: 5944647590403465548
+    second: Boss_Run_50
+  - first:
+      213: 8495035891164226706
+    second: Boss_Run_51
+  - first:
+      213: -3947860364152908569
+    second: Boss_Run_52
+  - first:
+      213: -5366016298473551684
+    second: Boss_Run_53
+  - first:
+      213: 988649539619858450
+    second: Boss_Run_54
+  - first:
+      213: -1053104394178101895
+    second: Boss_Run_55
+  - first:
+      213: 4549505098682081310
+    second: Boss_Run_56
+  - first:
+      213: 1212161581624333522
+    second: Boss_Run_57
+  - first:
+      213: 4349399751969772843
+    second: Boss_Run_58
+  - first:
+      213: -7805992241334722330
+    second: Boss_Run_59
+  - first:
+      213: -8305691806372767151
+    second: Boss_Run_60
+  - first:
+      213: -317241216649553549
+    second: Boss_Run_61
+  - first:
+      213: -3214516225153486942
+    second: Boss_Run_62
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 72
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Boss_Run_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 512
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.22}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c014cd229e060480800000000000000
+      internalID: -8933436789846961978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Run_1
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 512
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.22}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b47117eb93d179e10800000000000000
+      internalID: 2204262676466571083
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Run_2
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 512
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.22}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e208f2ac08038aeb0800000000000000
+      internalID: -4708460080709795794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Run_3
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.22}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb1ebdd4ca68b5100800000000000000
+      internalID: 97819891517350335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Run_4
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 0
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.22}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28dd18b962ae677e0800000000000000
+      internalID: -1767968352157704830
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Run_5
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 0
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.22}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4df0534190d96c6d0800000000000000
+      internalID: -2970514241884975148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 3b05c5578e180f345aa8d7659af33390
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":3.0,"y":2.0},"gridSpriteSize":{"x":512.0,"y":512.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.125},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":9,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      Boss_Run_0: -8933436789846961978
+      Boss_Run_1: 2204262676466571083
+      Boss_Run_2: -4708460080709795794
+      Boss_Run_3: 97819891517350335
+      Boss_Run_4: -1767968352157704830
+      Boss_Run_5: -2970514241884975148
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
