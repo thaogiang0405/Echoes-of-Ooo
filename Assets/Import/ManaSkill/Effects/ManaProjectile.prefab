@@ -87,7 +87,7 @@ SpriteRenderer:
   m_SortingLayer: 5
   m_SortingOrder: 20
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 21300000, guid: 910b8b95b71f36f48baa772e14ecdc8e, type: 3}
+  m_Sprite: {fileID: 21300000, guid: ea63c89eefd2ff242aae490a8348db26, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -237,6 +237,6 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 77bdccdd6d564f99a68e449f16dfb1ed, type: 3}
-  m_Name:
+  m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ManaProjectileZombieHit
   hitEffectPrefab: {fileID: 7257257278311349478, guid: d0fd2ed88b21f3c4a92dc33921029389, type: 3}
