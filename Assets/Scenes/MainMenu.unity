@@ -7377,7 +7377,7 @@ MonoBehaviour:
   m_HandleRect: {fileID: 603832547}
   m_Direction: 2
   m_Value: 1
-  m_Size: 0.47421136
+  m_Size: 0.47421128
   m_NumberOfSteps: 0
   m_OnValueChanged:
     m_PersistentCalls:
@@ -8584,7 +8584,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "\u2014 M\xC0N 3:  THUNG L\u0168NG R\u1ED2NG \u2014"
+  m_text: "\u2014 M\xC0N 3:  L\xC2U \u0110\xC0I \u2014"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 88d604848ed0aac4d9f8cb05d56a5a61, type: 2}
   m_sharedMaterial: {fileID: -5049418636778351187, guid: 88d604848ed0aac4d9f8cb05d56a5a61, type: 2}
@@ -17248,7 +17248,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: -222.52051, y: -42.679688}
+  m_AnchoredPosition: {x: -222.52054, y: -42.679688}
   m_SizeDelta: {x: -472.79, y: -94.58}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1752009540
