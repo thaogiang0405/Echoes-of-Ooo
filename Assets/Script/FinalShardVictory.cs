@@ -37,6 +37,9 @@ public class FinalShardVictory : MonoBehaviour
 
         collected = true;
         winBoard.SetActive(true);
+        Unity.VisualScripting.CustomEvent.Trigger(
+            winBoard.transform.parent.gameObject, "UpdateWinBoard");
+        gameObject.SetActive(false);
         gameObject.SetActive(false);
     }
 
