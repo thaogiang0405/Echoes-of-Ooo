@@ -22,13 +22,17 @@ public class GhostReaperAI : MonoBehaviour
     [SerializeField] private float hoverOffsetY = 1f;
 
     [Header("Attack")]
-    [SerializeField] private float attackRange = 2.8f;
-    [SerializeField] private float minAttackDistance = 1.8f;
+    [SerializeField] private float attackRange = 1.2f;
+    [SerializeField] private float minAttackDistance = 0.8f;
     [SerializeField] private float attackHeightRange = 1.5f;
     [SerializeField] private float attackCooldown = 1f;
     [SerializeField] private float attackDuration = 0.75f;
     [SerializeField] private float hitDelay = 0.375f;
     [SerializeField] private int attackDamage = 1;
+
+    [Header("Attack Hitbox")]
+    [SerializeField] private GameObject attackHitbox;
+    [SerializeField] private float hitboxDuration = 0.15f;
 
     [Header("Health")]
     [SerializeField] private int maxHealth = 3;
@@ -65,6 +69,10 @@ public class GhostReaperAI : MonoBehaviour
     private static readonly int DieHash =
         Animator.StringToHash("Die");
 
+    // ==============================
+    // KHOI TAO
+    // ==============================
+
     private void Awake()
     {
         rb = GetComponent<Rigidbody2D>();
@@ -82,6 +90,7 @@ public class GhostReaperAI : MonoBehaviour
         if (visual != null)
         {
             animator = visual.GetComponent<Animator>();
+
             spriteRenderer =
                 visual.GetComponent<SpriteRenderer>();
         }
@@ -90,6 +99,29 @@ public class GhostReaperAI : MonoBehaviour
         {
             Debug.LogError(
                 "GHOST: Khong tim thay Animator tren Visual!",
+                this
+            );
+        }
+
+        // Tim AttackHitbox
+        if (attackHitbox == null)
+        {
+            Transform hitbox =
+                transform.Find("AttackHitbox");
+
+            if (hitbox != null)
+                attackHitbox = hitbox.gameObject;
+        }
+
+        // Tat hitbox khi bat dau game
+        if (attackHitbox != null)
+        {
+            attackHitbox.SetActive(false);
+        }
+        else
+        {
+            Debug.LogWarning(
+                "GHOST: Khong tim thay AttackHitbox!",
                 this
             );
         }
@@ -123,6 +155,10 @@ public class GhostReaperAI : MonoBehaviour
         SetMoving(true);
     }
 
+    // ==============================
+    // AI
+    // ==============================
+
     private void FixedUpdate()
     {
         if (isDead || isAttacking)
@@ -147,7 +183,9 @@ public class GhostReaperAI : MonoBehaviour
         if (distance <= detectionRange)
         {
             isChasing = true;
-            loseTimer = Mathf.Max(0f, loseTargetTime);
+
+            loseTimer =
+                Mathf.Max(0f, loseTargetTime);
         }
         else if (isChasing)
         {
@@ -180,7 +218,7 @@ public class GhostReaperAI : MonoBehaviour
             return;
         }
 
-        // Chi tan cong khi dung khoang cach
+        // Kiem tra khoang cach tan cong
         if (Mathf.Abs(dx) >= minAttackDistance &&
             Mathf.Abs(dx) <= attackRange &&
             Mathf.Abs(dy) <= attackHeightRange)
@@ -207,11 +245,13 @@ public class GhostReaperAI : MonoBehaviour
         if (edgeWaitTimer > 0f)
         {
             edgeWaitTimer -= Time.fixedDeltaTime;
+
             SetMoving(false);
             return;
         }
 
-        float distance = Mathf.Max(0f, patrolDistance);
+        float distance =
+            Mathf.Max(0f, patrolDistance);
 
         float targetX = patrolCenter.x +
             patrolDirection * distance;
@@ -253,7 +293,8 @@ public class GhostReaperAI : MonoBehaviour
         if (player == null)
             return;
 
-        float dx = player.position.x - rb.position.x;
+        float dx =
+            player.position.x - rb.position.x;
 
         if (Mathf.Abs(dx) > 0.05f)
         {
@@ -264,8 +305,6 @@ public class GhostReaperAI : MonoBehaviour
         float standDistance =
             (minAttackDistance + attackRange) * 0.5f;
 
-        // Bay den ben canh Player,
-        // khong bay thang vao nguoi Player
         Vector2 target = new Vector2(
             player.position.x -
             facingDirection * standDistance,
@@ -295,6 +334,7 @@ public class GhostReaperAI : MonoBehaviour
             yield break;
 
         isAttacking = true;
+
         SetMoving(false);
 
         // Xac dinh huong Player truoc khi chem
@@ -305,32 +345,45 @@ public class GhostReaperAI : MonoBehaviour
 
             if (Mathf.Abs(dx) > 0.05f)
             {
-                facingDirection = dx > 0f ? 1 : -1;
+                facingDirection =
+                    dx > 0f ? 1 : -1;
             }
         }
 
         UpdateFacing(facingDirection);
 
+        // Dam bao hitbox dang tat
+        DisableAttackHitbox();
+
         // Chay animation Attack
         if (animator != null)
         {
             animator.ResetTrigger(AttackHash);
-            if (animator.HasState(0, Animator.StringToHash("Base Layer.Ghost_Attack")))
-                animator.Play("Ghost_Attack", 0, 0f);
+
+            if (animator.HasState(
+                0,
+                Animator.StringToHash(
+                    "Base Layer.Ghost_Attack"
+                )))
+            {
+                animator.Play(
+                    "Ghost_Attack",
+                    0,
+                    0f
+                );
+            }
             else
             {
-                Debug.LogWarning("GHOST: Missing Ghost_Attack state; using Attack trigger.", this);
                 animator.SetTrigger(AttackHash);
             }
+
             animator.Update(0f);
         }
 
         Debug.Log("GHOST: Dang chem Player!");
 
-        float duration = Mathf.Max(
-            0.01f,
-            attackDuration
-        );
+        float duration =
+            Mathf.Max(0.01f, attackDuration);
 
         float delay = Mathf.Clamp(
             hitDelay,
@@ -338,52 +391,49 @@ public class GhostReaperAI : MonoBehaviour
             duration
         );
 
-        // Doi den frame gay sat thuong
+        // Doi den frame chem
         yield return new WaitForSeconds(delay);
 
-        if (!isDead && player != null)
+        float activeTime = Mathf.Clamp(
+            hitboxDuration,
+            0f,
+            duration - delay
+        );
+
+        // Bat hitbox de Player nhan sat thuong
+        if (!isDead && activeTime > 0f)
         {
-            float dx =
-                player.position.x - rb.position.x;
-
-            float dy =
-                player.position.y - rb.position.y;
-
-            bool playerInFront =
-                Mathf.Abs(dx) < 0.1f ||
-                Mathf.Sign(dx) == facingDirection;
-
-            // Chi gay sat thuong khi Player
-            // nam trong tam danh va dung huong
-            if (Mathf.Abs(dx) <= attackRange &&
-                Mathf.Abs(dy) <= attackHeightRange &&
-                playerInFront)
-            {
-                player.SendMessage(
-                    "TakeDamage",
-                    attackDamage,
-                    SendMessageOptions.DontRequireReceiver
-                );
-
-                Debug.Log(
-                    "GHOST: Don chem trung Player!"
-                );
-            }
+            EnableAttackHitbox();
         }
+
+        // Giu hitbox trong thoi gian ngan
+        yield return new WaitForSeconds(activeTime);
+
+        // Tat hitbox sau khi chem
+        DisableAttackHitbox();
 
         // Doi animation tan cong ket thuc
         yield return new WaitForSeconds(
-            Mathf.Max(0f, duration - delay)
+            Mathf.Max(
+                0f,
+                duration - delay - activeTime
+            )
         );
 
-        // Wait for the actual attack state to finish.
+        // Doi animation Attack chay het
         if (animator != null)
         {
             while (!isDead)
             {
-                AnimatorStateInfo state = animator.GetCurrentAnimatorStateInfo(0);
-                if (!state.IsName("Ghost_Attack") || state.normalizedTime >= 1f)
+                AnimatorStateInfo state =
+                    animator.GetCurrentAnimatorStateInfo(0);
+
+                if (!state.IsName("Ghost_Attack") ||
+                    state.normalizedTime >= 1f)
+                {
                     break;
+                }
+
                 yield return null;
             }
         }
@@ -397,6 +447,42 @@ public class GhostReaperAI : MonoBehaviour
 
         nextAttackTime = Time.time +
             Mathf.Max(0f, attackCooldown);
+    }
+
+    // ==============================
+    // BAT VA TAT ATTACK HITBOX
+    // ==============================
+
+    private void EnableAttackHitbox()
+    {
+        if (attackHitbox == null || isDead)
+            return;
+
+        Vector3 pos =
+            attackHitbox.transform.localPosition;
+
+        // Dua hitbox ve phia Player
+        pos.x = Mathf.Abs(pos.x) *
+            facingDirection;
+
+        attackHitbox.transform.localPosition = pos;
+
+        attackHitbox.SetActive(true);
+
+        Debug.Log("GHOST: Hitbox da duoc bat!");
+    }
+
+    private void DisableAttackHitbox()
+    {
+        if (attackHitbox == null)
+            return;
+
+        attackHitbox.SetActive(false);
+    }
+
+    private void OnDisable()
+    {
+        DisableAttackHitbox();
     }
 
     // ==============================
@@ -473,44 +559,73 @@ public class GhostReaperAI : MonoBehaviour
     // ==============================
 
     private void Die()
+{
+    if (isDead)
+        return;
+
+    isDead = true;
+    isAttacking = false;
+
+    StopAllCoroutines();
+
+    DisableAttackHitbox();
+
+    if (bodyCollider != null)
+        bodyCollider.enabled = false;
+
+    if (animator != null)
     {
-        if (isDead)
-            return;
+        animator.ResetTrigger(AttackHash);
+        animator.ResetTrigger(DieHash);
+        animator.SetBool(IsMovingHash, false);
 
-        isDead = true;
-        isAttacking = false;
-        StopAllCoroutines();
+        animator.speed = 1f;
 
-        if (animator != null)
+        animator.Play(
+            "Base Layer.Ghost_Death",
+            0,
+            0f
+        );
+
+        animator.Update(0f);
+    }
+
+    Debug.Log("GHOST: Da chet!");
+
+    StartCoroutine(DestroyAfterDeath());
+}
+private IEnumerator DestroyAfterDeath()
+{
+    yield return null;
+
+    if (animator != null)
+    {
+        while (true)
         {
-            animator.ResetTrigger(AttackHash);
-            animator.ResetTrigger(DieHash);
-            animator.SetBool(IsMovingHash, false);
-            animator.Play("Base Layer.Ghost_Death", 0, 0f);
-            animator.Update(0f);
+            AnimatorStateInfo state =
+                animator.GetCurrentAnimatorStateInfo(0);
+
+            if (state.IsName("Base Layer.Ghost_Death") &&
+                state.normalizedTime >= 1f)
+            {
+                break;
+            }
+
+            yield return null;
         }
-        else
-        {
-            Debug.LogError("GHOST: Visual khong co Animator!", this);
-        }
-
-        Debug.Log("GHOST: Da chet!");
-        StartCoroutine(DestroyAfterDeath());
     }
 
-    private IEnumerator DestroyAfterDeath()
+    Destroy(gameObject);
+}
+
+[ContextMenu("Test Death")]
+private void TestDeath()
+{
+    if (Application.isPlaying)
     {
-        yield return new WaitForSeconds(2f);
-        Destroy(gameObject);
+        TakeDamage(maxHealth);
     }
-
-    [ContextMenu("Test Death")]
-    private void TestDeath()
-    {
-        if (Application.isPlaying)
-            TakeDamage(maxHealth);
-    }
-
+}
     // ==============================
     // HIEN THI PHAM VI TRONG SCENE
     // ==============================
@@ -525,10 +640,8 @@ public class GhostReaperAI : MonoBehaviour
             )
             : transform.position;
 
-        float distance = Mathf.Max(
-            0f,
-            patrolDistance
-        );
+        float distance =
+            Mathf.Max(0f, patrolDistance);
 
         // Duong tuan tra
         Gizmos.color = Color.cyan;
@@ -558,6 +671,7 @@ public class GhostReaperAI : MonoBehaviour
         Gizmos.DrawLine(
             transform.position +
             Vector3.left * attackRange,
+
             transform.position +
             Vector3.right * attackRange
         );
@@ -568,6 +682,7 @@ public class GhostReaperAI : MonoBehaviour
         Gizmos.DrawLine(
             transform.position +
             Vector3.left * minAttackDistance,
+
             transform.position +
             Vector3.right * minAttackDistance
         );

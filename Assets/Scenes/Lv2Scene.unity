@@ -446,8 +446,8 @@ CircleCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: 0.08997476, y: -0.082476705}
-  m_Radius: 0.32754853
+  m_Offset: {x: 0.18533368, y: -0.23631848}
+  m_Radius: 0.65821236
 --- !u!1 &46371032
 GameObject:
   m_ObjectHideFlags: 0
@@ -1637,7 +1637,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6497384042612466957, guid: 1c47f01d6ed4bd045b6b12aeb84151df, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -6.12
+      value: -6.21
       objectReference: {fileID: 0}
     - target: {fileID: 6497384042612466957, guid: 1c47f01d6ed4bd045b6b12aeb84151df, type: 3}
       propertyPath: m_LocalPosition.z
@@ -6267,7 +6267,7 @@ Transform:
   m_GameObject: {fileID: 519420028}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -36.18277, y: -7.9319253, z: -10}
+  m_LocalPosition: {x: -37.476612, y: -7.9219775, z: -10}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -6659,7 +6659,7 @@ Transform:
   m_GameObject: {fileID: 564643412}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -45, y: -8.6, z: -10}
+  m_LocalPosition: {x: -52.23, y: -8.9, z: -10}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -8773,7 +8773,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 6497384042612466957, guid: 1c47f01d6ed4bd045b6b12aeb84151df, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 21.11
+      value: 21.2
       objectReference: {fileID: 0}
     - target: {fileID: 6497384042612466957, guid: 1c47f01d6ed4bd045b6b12aeb84151df, type: 3}
       propertyPath: m_LocalPosition.y
@@ -10971,7 +10971,7 @@ Transform:
   m_GameObject: {fileID: 827090679}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -2.23, y: 0.09, z: 0}
+  m_LocalPosition: {x: -1.42, y: 0.09, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -11011,8 +11011,8 @@ CircleCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: 0.6385747, y: -0.71291804}
-  m_Radius: 1.0654775
+  m_Offset: {x: 1.2556515, y: -0.71291804}
+  m_Radius: 0.9680424
 --- !u!114 &827090682
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -11361,11 +11361,11 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 6497384042612466957, guid: 1c47f01d6ed4bd045b6b12aeb84151df, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 38.44
+      value: 37.81
       objectReference: {fileID: 0}
     - target: {fileID: 6497384042612466957, guid: 1c47f01d6ed4bd045b6b12aeb84151df, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -4.38
+      value: -3.7
       objectReference: {fileID: 0}
     - target: {fileID: 6497384042612466957, guid: 1c47f01d6ed4bd045b6b12aeb84151df, type: 3}
       propertyPath: m_LocalPosition.z
@@ -11432,7 +11432,7 @@ GameObject:
   - component: {fileID: 911512673}
   m_Layer: 0
   m_Name: GhostReaper
-  m_TagString: Enemy
+  m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -11474,14 +11474,16 @@ MonoBehaviour:
   detectionRange: 8
   chaseSpeed: 2.5
   loseTargetTime: 1.5
-  hoverOffsetY: 1
-  attackRange: 2
-  minAttackDistance: 1.8
+  hoverOffsetY: 1.5
+  attackRange: 1.2
+  minAttackDistance: 0.8
   attackHeightRange: 1.5
   attackCooldown: 1
   attackDuration: 0.75
   hitDelay: 0.375
   attackDamage: 1
+  attackHitbox: {fileID: 0}
+  hitboxDuration: 0.15
   maxHealth: 3
   faceRightByDefault: 1
   reverseAttackFacing: 0
@@ -11519,8 +11521,8 @@ CircleCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: 0.03845799, y: -0.07860184}
-  m_Radius: 1.4115481
+  m_Offset: {x: 1.0777435, y: -0.07860184}
+  m_Radius: 1.6713676
 --- !u!50 &911512668
 Rigidbody2D:
   serializedVersion: 5
@@ -11592,6 +11594,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::GhostHitboxDebug
   takeDamageOnHit: 1
   damage: 1
+  manaDamage: 3
 --- !u!95 &911512672
 Animator:
   serializedVersion: 7
@@ -11663,7 +11666,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_MaskInteraction: 0
-  m_Sprite: {fileID: -2096255846, guid: f6eee55ec698c2b4aa64c7769566e598, type: 3}
+  m_Sprite: {fileID: 1576387700, guid: 0a084872639633744981dfdfb08db65c, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -11689,7 +11692,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!4 &917150200
 Transform:
   m_ObjectHideFlags: 0
@@ -11941,6 +11944,7 @@ GameObject:
   - component: {fileID: 994429548}
   - component: {fileID: 994429550}
   - component: {fileID: 994429549}
+  - component: {fileID: 994429551}
   m_Layer: 0
   m_Name: Visual
   m_TagString: Untagged
@@ -11957,7 +11961,7 @@ Transform:
   m_GameObject: {fileID: 994429547}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalPosition: {x: 1.06, y: -0.19, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -12034,16 +12038,52 @@ SpriteRenderer:
   m_SortingLayer: 6
   m_SortingOrder: 0
   m_MaskInteraction: 0
-  m_Sprite: {fileID: -2096255846, guid: f6eee55ec698c2b4aa64c7769566e598, type: 3}
+  m_Sprite: {fileID: 1576387700, guid: 0a084872639633744981dfdfb08db65c, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 1
   m_FlipY: 0
   m_DrawMode: 0
-  m_Size: {x: 16, y: 16}
+  m_Size: {x: 4, y: 4}
   m_AdaptiveModeThreshold: 0.5
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!58 &994429551
+CircleCollider2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 994429547}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Density: 1
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_ForceSendLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ForceReceiveLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ContactCaptureLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_CallbackLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_IsTrigger: 1
+  m_UsedByEffector: 0
+  m_CompositeOperation: 0
+  m_CompositeOrder: 0
+  m_Offset: {x: 0, y: -0.13694811}
+  m_Radius: 1.6102257
 --- !u!1 &1002215191
 GameObject:
   m_ObjectHideFlags: 0
@@ -12902,7 +12942,7 @@ Transform:
   m_GameObject: {fileID: 1102410087}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -45, y: -8.6, z: 0}
+  m_LocalPosition: {x: -52.23, y: -8.9, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -14153,11 +14193,11 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 6497384042612466957, guid: 1c47f01d6ed4bd045b6b12aeb84151df, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -8.484516
+      value: -4.42
       objectReference: {fileID: 0}
     - target: {fileID: 6497384042612466957, guid: 1c47f01d6ed4bd045b6b12aeb84151df, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 2.5206354
+      value: 2.24
       objectReference: {fileID: 0}
     - target: {fileID: 6497384042612466957, guid: 1c47f01d6ed4bd045b6b12aeb84151df, type: 3}
       propertyPath: m_LocalPosition.z
@@ -18360,7 +18400,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6497384042612466957, guid: 1c47f01d6ed4bd045b6b12aeb84151df, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -6.07
+      value: -6.18
       objectReference: {fileID: 0}
     - target: {fileID: 6497384042612466957, guid: 1c47f01d6ed4bd045b6b12aeb84151df, type: 3}
       propertyPath: m_LocalPosition.z
@@ -21158,11 +21198,11 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 6497384042612466957, guid: 1c47f01d6ed4bd045b6b12aeb84151df, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 60.4
+      value: 60.43
       objectReference: {fileID: 0}
     - target: {fileID: 6497384042612466957, guid: 1c47f01d6ed4bd045b6b12aeb84151df, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 6.7
+      value: 6.44
       objectReference: {fileID: 0}
     - target: {fileID: 6497384042612466957, guid: 1c47f01d6ed4bd045b6b12aeb84151df, type: 3}
       propertyPath: m_LocalPosition.z
@@ -22484,11 +22524,11 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 6497384042612466957, guid: 1c47f01d6ed4bd045b6b12aeb84151df, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 32.71
+      value: 33.73
       objectReference: {fileID: 0}
     - target: {fileID: 6497384042612466957, guid: 1c47f01d6ed4bd045b6b12aeb84151df, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -4.29
+      value: -3.69
       objectReference: {fileID: 0}
     - target: {fileID: 6497384042612466957, guid: 1c47f01d6ed4bd045b6b12aeb84151df, type: 3}
       propertyPath: m_LocalPosition.z
@@ -23119,7 +23159,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Unity.VisualScripting.Core::Unity.VisualScripting.Variables
   _data:
-    _json: '{"declarations":{"Kind":"Scene","collection":{"$content":[{"name":"LevelCoinCount","value":{"$content":0,"$type":"System.Int32"},"typeHandle":{"Identification":"System.Int32,
+    _json: '{"declarations":{"Kind":"Scene","collection":{"$content":[{"name":"HasKey","value":{"$content":false,"$type":"System.Boolean"},"typeHandle":{"Identification":"System.Boolean,
+      mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089","$version":"A"},"$version":"A"},{"name":"LevelCoinCount","value":{"$content":0,"$type":"System.Int32"},"typeHandle":{"Identification":"System.Int32,
       mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089","$version":"A"},"$version":"A"},{"name":"LevelGoldMax","value":{"$content":66,"$type":"System.Int32"},"typeHandle":{"Identification":"System.Int32,
       mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089","$version":"A"},"$version":"A"},{"name":"StartHealth","value":{"$content":0,"$type":"System.Int32"},"typeHandle":{"Identification":"System.Int32,
       mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089","$version":"A"},"$version":"A"},{"name":"StartCoinCount","value":{"$content":0,"$type":"System.Int32"},"typeHandle":{"Identification":"System.Int32,

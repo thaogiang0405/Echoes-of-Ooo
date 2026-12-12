@@ -6,55 +6,46 @@ public class GhostHitboxDebug : MonoBehaviour
     [Header("Damage")]
     [SerializeField] private bool takeDamageOnHit = true;
     [SerializeField] private int damage = 1;
+    [SerializeField] private int manaDamage = 3;
 
     private GhostReaperAI ghostAI;
 
     private void Awake()
     {
         ghostAI = GetComponentInParent<GhostReaperAI>();
-
-        if (ghostAI == null)
-        {
-            Debug.LogError(
-                "GHOST: Khong tim thay GhostReaperAI!",
-                this
-            );
-        }
     }
 
     private void OnTriggerEnter2D(Collider2D other)
     {
-        Debug.Log(
-            "GHOST HIT: " + other.name +
-            " | TAG: " + other.tag,
-            this
-        );
-
-        if (!other.CompareTag("PlayerSword"))
+        if (ghostAI == null || !takeDamageOnHit)
             return;
 
-        Debug.Log(
-            "GHOST: Bi kiem Player chem trung!",
-            this
-        );
-
-        if (!takeDamageOnHit)
+        // Nhan sat thuong tu kiem
+        if (other.CompareTag("PlayerSword"))
         {
-            Debug.LogWarning(
-                "GHOST: Take Damage On Hit dang tat!",
-                this
-            );
+            ghostAI.TakeDamage(Mathf.Max(1, damage));
             return;
         }
 
-        if (ghostAI == null)
-            return;
+        // Nhan dien dan Mana
+        Transform target = other.transform;
 
-        ghostAI.TakeDamage(Mathf.Max(1, damage));
-    }
+        while (target != null)
+        {
+            if (target.name == "ManaProjectile(Clone)" ||
+                target.name == "ManaProjectile")
+            {
+                Debug.Log("GHOST: Bi Mana danh trung!");
 
-    private void OnTriggerStay2D(Collider2D other)
-    {
-        // Khong tru mau lien tuc.
+                ghostAI.TakeDamage(
+                    Mathf.Max(1, manaDamage)
+                );
+
+                Destroy(target.gameObject);
+                return;
+            }
+
+            target = target.parent;
+        }
     }
 }
