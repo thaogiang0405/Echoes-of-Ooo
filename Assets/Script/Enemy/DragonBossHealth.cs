@@ -26,10 +26,16 @@ public class DragonBossHealth : MonoBehaviour
 
     private void OnTriggerEnter2D(Collider2D other)
     {
-        if (currentHealth <= 0 || !other.CompareTag("PlayerSword"))
+        if (other.CompareTag("PlayerSword"))
+            TakeDamage(1);
+    }
+
+    public void TakeDamage(int damage)
+    {
+        if (damage <= 0 || currentHealth <= 0)
             return;
 
-        currentHealth--;
+        currentHealth = Mathf.Max(0, currentHealth - damage);
         Debug.Log($"Dragon HP: {currentHealth}/{maxHealth}", this);
 
         if (currentHealth == 0)

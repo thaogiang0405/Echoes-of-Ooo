@@ -240,3 +240,4 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ManaProjectileZombieHit
   hitEffectPrefab: {fileID: 7257257278311349478, guid: d0fd2ed88b21f3c4a92dc33921029389, type: 3}
+  damage: 1
