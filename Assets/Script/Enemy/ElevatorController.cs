@@ -15,19 +15,24 @@ public class ElevatorController : MonoBehaviour
     [Header("Settings")]
     [SerializeField] private bool autoMove = false;
 
+    [Header("Safety")]
+    [SerializeField] private BoxCollider2D safetySensor;
+
     private Rigidbody2D rb;
     private Vector2 targetPosition;
 
     private bool moving = false;
     private bool goingDown = true;
     private bool activated = false;
+    private bool blockedByPlayer = false;
 
     private float waitTimer;
     private float fixedX;
 
-    public bool IsMoving => moving;
+    public bool IsMoving => moving && !blockedByPlayer;
     public bool IsActivated => activated;
     public bool IsGoingDown => goingDown;
+    public bool IsBlocked => blockedByPlayer;
 
     private void Awake()
     {
@@ -35,6 +40,19 @@ public class ElevatorController : MonoBehaviour
 
         rb.bodyType = RigidbodyType2D.Kinematic;
         rb.gravityScale = 0f;
+
+        if (safetySensor == null)
+        {
+            Transform sensor = transform.Find("SafetySensor");
+
+            if (sensor != null)
+                safetySensor = sensor.GetComponent<BoxCollider2D>();
+        }
+
+        if (safetySensor != null)
+            safetySensor.isTrigger = true;
+        else
+            Debug.LogWarning("ELEVATOR: Chua gan SafetySensor!", this);
     }
 
     private void Start()
@@ -50,7 +68,6 @@ public class ElevatorController : MonoBehaviour
             return;
         }
 
-        // Giu nguyen vi tri Platform trong Scene
         fixedX = rb.position.x;
 
         targetPosition = new Vector2(
@@ -73,11 +90,9 @@ public class ElevatorController : MonoBehaviour
 
     private void FixedUpdate()
     {
-        // Chua nhan cong tac thi dung yen
         if (!activated)
             return;
 
-        // Khi dang dung o mot tang
         if (!moving)
         {
             waitTimer -= Time.fixedDeltaTime;
@@ -88,7 +103,7 @@ public class ElevatorController : MonoBehaviour
             return;
         }
 
-        // Chi di chuyen theo truc Y
+        // Tinh vi tri di chuyen tiep theo
         Vector2 nextPosition = Vector2.MoveTowards(
             rb.position,
             new Vector2(fixedX, targetPosition.y),
@@ -96,14 +111,44 @@ public class ElevatorController : MonoBehaviour
             Time.fixedDeltaTime
         );
 
+        // Kiem tra Player khi thang di xuong
+        float downwardStep = Mathf.Max(
+            0f, rb.position.y - nextPosition.y
+        );
+
+        if (downwardStep > 0f &&
+            HasPlayerBelow(downwardStep))
+        {
+            if (!blockedByPlayer)
+            {
+                blockedByPlayer = true;
+
+                Debug.Log(
+                    "ELEVATOR: Co Player ben duoi, tam dung!"
+                );
+            }
+
+            return;
+        }
+
+        // Player da roi khoi vung nguy hiem
+        if (blockedByPlayer)
+        {
+            blockedByPlayer = false;
+
+            Debug.Log(
+                "ELEVATOR: An toan, tiep tuc di chuyen!"
+            );
+        }
+
         rb.MovePosition(nextPosition);
 
-        // Kiem tra da den tang chua
         if (Mathf.Abs(
             nextPosition.y - targetPosition.y
         ) <= 0.001f)
         {
             moving = false;
+            blockedByPlayer = false;
 
             Debug.Log(
                 goingDown
@@ -111,15 +156,54 @@ public class ElevatorController : MonoBehaviour
                 : "ELEVATOR: Da den tang tren!"
             );
 
-            // Dao chieu cho chuyen tiep theo
             goingDown = !goingDown;
 
-            // Dung lai tai tang
             waitTimer = Mathf.Max(0f, waitTime);
         }
     }
 
-    // Goi tu cong tac de khoi dong he thong
+    // KIEM TRA PLAYER BEN DUOI
+    private bool HasPlayerBelow(float downwardStep)
+    {
+        if (safetySensor == null ||
+            !safetySensor.isActiveAndEnabled)
+            return false;
+
+        Bounds bounds = safetySensor.bounds;
+
+        Vector2 center = bounds.center;
+        Vector2 size = bounds.size;
+
+        // Mo rong vung kiem tra theo buoc di xuong
+        center.y -= downwardStep * 0.5f;
+        size.y += downwardStep;
+
+        Collider2D[] hits = Physics2D.OverlapBoxAll(
+            center,
+            size,
+            0f
+        );
+
+        foreach (Collider2D hit in hits)
+        {
+            if (hit == null || hit.isTrigger)
+                continue;
+
+            Transform current = hit.transform;
+
+            while (current != null)
+            {
+                if (current.CompareTag("Player"))
+                    return true;
+
+                current = current.parent;
+            }
+        }
+
+        return false;
+    }
+
+    // GOI TU CONG TAC
     public void StartElevatorSystem()
     {
         if (activated || !isActiveAndEnabled)
@@ -136,11 +220,10 @@ public class ElevatorController : MonoBehaviour
             "ELEVATOR: Da kich hoat, bat dau che do len xuong!"
         );
 
-        // Lan dau tien cho thang di xuong ngay
         ActivateElevator();
     }
 
-    // Bat dau mot luot di chuyen
+    // BAT DAU MOT LUOT DI CHUYEN
     public void ActivateElevator()
     {
         if (moving || !isActiveAndEnabled)
@@ -155,6 +238,7 @@ public class ElevatorController : MonoBehaviour
                 "ELEVATOR: Move Speed phai lon hon 0!",
                 this
             );
+
             return;
         }
 
@@ -169,6 +253,7 @@ public class ElevatorController : MonoBehaviour
             destinationY
         );
 
+        blockedByPlayer = false;
         moving = true;
 
         Debug.Log(

@@ -20,6 +20,16 @@ public class FireTrap : MonoBehaviour
     [SerializeField] private int damage = 1;
     [SerializeField] private float damageInterval = 0.5f;
 
+    [Header("Audio")]
+    [SerializeField] private AudioSource fireSound;
+    [SerializeField] private Transform player;
+
+    [SerializeField, Range(0f, 1f)]
+    private float fireVolume = 0.6f;
+
+    [SerializeField] private float minSoundDistance = 3f;
+    [SerializeField] private float maxSoundDistance = 15f;
+
     private BoxCollider2D fireCollider;
     private Rigidbody2D rb;
 
@@ -66,6 +76,101 @@ public class FireTrap : MonoBehaviour
         }
 
         fireEffect.SetActive(false);
+
+        // Tu dong tim Audio Source
+        if (fireSound == null)
+        {
+            Transform sound =
+                transform.Find("Audio/FireSound");
+
+            if (sound != null)
+                fireSound = sound.GetComponent<AudioSource>();
+        }
+
+        // Cau hinh am thanh
+        if (fireSound != null)
+        {
+            fireSound.Stop();
+            fireSound.playOnAwake = false;
+            fireSound.loop = false;
+            fireSound.spatialBlend = 0f;
+            fireSound.volume = 0f;
+        }
+        else
+        {
+            Debug.LogWarning(
+                "FIRE TRAP: Chua gan Fire Sound!",
+                this
+            );
+        }
+    }
+
+    private void Start()
+    {
+        FindPlayer();
+    }
+
+    private void FindPlayer()
+    {
+        if (player != null)
+            return;
+
+        GameObject playerObject =
+            GameObject.FindGameObjectWithTag("Player");
+
+        if (playerObject != null)
+            player = playerObject.transform;
+    }
+
+    // Cap nhat am luong theo khoang cach
+    private void Update()
+    {
+        if (player == null)
+            FindPlayer();
+
+        if (fireSound != null)
+        {
+            fireSound.volume =
+                Mathf.Clamp01(fireVolume * SoundFactor());
+        }
+    }
+
+    private float SoundFactor()
+    {
+        if (player == null)
+            return 0f;
+
+        float distance = Vector2.Distance(
+            transform.position,
+            player.position
+        );
+
+        float min = Mathf.Max(0f, minSoundDistance);
+
+        float max = Mathf.Max(
+            min + 0.01f,
+            maxSoundDistance
+        );
+
+        return 1f - Mathf.InverseLerp(
+            min,
+            max,
+            distance
+        );
+    }
+
+    // Phat am thanh khi lua bat dau phun
+    private void PlayFireSound()
+    {
+        if (fireSound == null || fireSound.clip == null)
+            return;
+
+        fireSound.Stop();
+
+        fireSound.volume =
+            Mathf.Clamp01(fireVolume * SoundFactor());
+
+        fireSound.Play();
     }
 
     private void OnEnable()
@@ -87,6 +192,9 @@ public class FireTrap : MonoBehaviour
 
         if (fireEffect != null)
             fireEffect.SetActive(false);
+
+        if (fireSound != null)
+            fireSound.Stop();
     }
 
     private IEnumerator FireCycle()
@@ -101,6 +209,9 @@ public class FireTrap : MonoBehaviour
             fireCollider.enabled = false;
             fireEffect.SetActive(false);
 
+            if (fireSound != null)
+                fireSound.Stop();
+
             yield return new WaitForSeconds(
                 Mathf.Max(0.01f, idleTime)
             );
@@ -112,6 +223,9 @@ public class FireTrap : MonoBehaviour
             fireEffect.SetActive(true);
 
             fireAnimator.Play("Fire_Start", 0, 0f);
+
+            // PHAT AM THANH LUA
+            PlayFireSound();
 
             yield return new WaitForSeconds(
                 Mathf.Max(0.01f, startTime)

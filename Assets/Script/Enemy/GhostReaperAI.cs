@@ -11,7 +11,8 @@ public class GhostReaperAI : MonoBehaviour
     [SerializeField] private Transform visual;
 
     [Header("Patrol")]
-    [SerializeField] private float patrolDistance = 3f;
+    [SerializeField, Min(0f)] private float leftRange = 10f;
+    [SerializeField, Min(0f)] private float rightRange = 5f;
     [SerializeField] private float patrolSpeed = 1.2f;
     [SerializeField] private float waitAtEdge = 0.5f;
 
@@ -41,12 +42,30 @@ public class GhostReaperAI : MonoBehaviour
     [SerializeField] private bool faceRightByDefault = true;
     [SerializeField] private bool reverseAttackFacing = false;
 
+    [Header("Audio")]
+    [SerializeField] private AudioSource patrolSound;
+    [SerializeField] private AudioSource chaseSound;
+    [SerializeField] private AudioSource attackSound;
+    [SerializeField] private AudioSource hurtSound;
+    [SerializeField] private AudioSource deathSound;
+    [SerializeField, Range(0f, 1f)] private float patrolVolume = 0.4f;
+    [SerializeField, Range(0f, 1f)] private float chaseVolume = 0.5f;
+    [SerializeField, Range(0f, 1f)] private float attackVolume = 0.6f;
+    [SerializeField, Range(0f, 1f)] private float hurtVolume = 0.3f;
+    [SerializeField, Range(0f, 1f)] private float deathVolume = 0.5f;
+    [SerializeField] private float minSoundDistance = 5f;
+    [SerializeField] private float maxSoundDistance = 20f;
+    
+    private bool deathAudioPlayed;
+
     private Rigidbody2D rb;
     private CircleCollider2D bodyCollider;
     private Animator animator;
     private SpriteRenderer spriteRenderer;
 
     private Vector2 patrolCenter;
+    private float LeftLimit => patrolCenter.x - Mathf.Max(0f, leftRange);
+    private float RightLimit => patrolCenter.x + Mathf.Max(0f, rightRange);
 
     private int patrolDirection = 1;
     private int facingDirection = 1;
@@ -127,6 +146,11 @@ public class GhostReaperAI : MonoBehaviour
         }
 
         currentHealth = Mathf.Max(1, maxHealth);
+        ConfigureAudio(patrolSound, true);
+        ConfigureAudio(chaseSound, true);
+        ConfigureAudio(attackSound, false);
+        ConfigureAudio(hurtSound, false);
+        ConfigureAudio(deathSound, false);
     }
 
     private void Start()
@@ -159,6 +183,99 @@ public class GhostReaperAI : MonoBehaviour
     // AI
     // ==============================
 
+    private void ConfigureAudio(AudioSource source, bool loop)
+    {
+        if (source == null) return;
+        source.Stop();
+        source.playOnAwake = false;
+        source.loop = loop;
+        source.spatialBlend = 0f;
+        source.volume = 0f;
+    }
+
+    private float SoundFactor()
+    {
+        if (player == null) return 0f;
+        float min = Mathf.Max(0f, minSoundDistance);
+        float max = Mathf.Max(min + 0.01f, maxSoundDistance);
+        return 1f - Mathf.InverseLerp(min, max,
+            Vector2.Distance(transform.position, player.position));
+    }
+
+    private void PlaySound(AudioSource source, float volume)
+    {
+        if (source == null || source.clip == null) return;
+        source.volume = Mathf.Clamp01(volume * SoundFactor());
+        if (source.volume > 0f) source.Play();
+    }
+
+    private void Update()
+    {
+        if (isDead) return;
+
+        float factor = SoundFactor();
+
+        UpdateLoopSound(patrolSound, patrolVolume * factor,
+            !isChasing && !isAttacking);
+        UpdateLoopSound(chaseSound, chaseVolume * factor,
+            isChasing && !isAttacking);
+
+        if (attackSound != null)
+            attackSound.volume = Mathf.Clamp01(attackVolume * factor);
+        if (hurtSound != null)
+            hurtSound.volume = Mathf.Clamp01(hurtVolume * factor);
+    }
+
+    private void UpdateLoopSound(AudioSource source, float volume, bool shouldPlay)
+    {
+        if (source == null || source.clip == null ||
+            !source.isActiveAndEnabled) return;
+
+        float target = shouldPlay ? Mathf.Clamp01(volume) : 0f;
+        source.volume = Mathf.MoveTowards(source.volume, target,
+            2f * Time.deltaTime);
+
+        if (target > 0f && !source.isPlaying)
+            source.Play();
+        else if (target <= 0f && source.volume <= 0.001f && source.isPlaying)
+            source.Stop();
+    }
+
+    private void StopGhostAudio()
+    {
+        if (patrolSound != null) patrolSound.Stop();
+        if (chaseSound != null) chaseSound.Stop();
+        if (attackSound != null) attackSound.Stop();
+        if (hurtSound != null) hurtSound.Stop();
+        if (deathSound != null) deathSound.Stop();
+    }
+
+    private void PlayDeathSound()
+    {
+        if (deathAudioPlayed) return;
+        deathAudioPlayed = true;
+        StopGhostAudio();
+        if (deathSound == null || deathSound.clip == null)
+        {
+            Debug.LogWarning("GHOST: Chua gan Death Sound!", this);
+            return;
+        }
+        float volume = Mathf.Clamp01(deathVolume * SoundFactor());
+        if (volume <= 0f) return;
+        GameObject audioObject = new GameObject("GhostDeathAudio");
+        audioObject.transform.position = transform.position;
+        AudioSource source = audioObject.AddComponent<AudioSource>();
+        source.clip = deathSound.clip;
+        source.outputAudioMixerGroup = deathSound.outputAudioMixerGroup;
+        source.playOnAwake = false;
+        source.loop = false;
+        source.spatialBlend = 0f;
+        source.volume = volume;
+        source.Play();
+        Destroy(audioObject, source.clip.length + 0.2f);
+        Debug.Log("GHOST: DA PHAT AM THANH CHET!", this);
+    }
+
     private void FixedUpdate()
     {
         if (isDead || isAttacking)
@@ -178,6 +295,16 @@ public class GhostReaperAI : MonoBehaviour
             myPosition,
             playerPosition
         );
+
+        // Khong duoi Player qua xa pham vi hoat dong.
+        if (playerPosition.x < LeftLimit - attackRange ||
+            playerPosition.x > RightLimit + attackRange)
+        {
+            isChasing = false;
+            loseTimer = 0f;
+            Patrol();
+            return;
+        }
 
         // Phat hien Player
         if (distance <= detectionRange)
@@ -250,11 +377,7 @@ public class GhostReaperAI : MonoBehaviour
             return;
         }
 
-        float distance =
-            Mathf.Max(0f, patrolDistance);
-
-        float targetX = patrolCenter.x +
-            patrolDirection * distance;
+        float targetX = patrolDirection > 0 ? RightLimit : LeftLimit;
 
         Vector2 target = new Vector2(
             targetX,
@@ -288,40 +411,50 @@ public class GhostReaperAI : MonoBehaviour
     // TRUY DUOI VA GIU KHOANG CACH
     // ==============================
 
-    private void ChasePlayer()
+    
+private void ChasePlayer()
     {
         if (player == null)
             return;
 
-        float dx =
-            player.position.x - rb.position.x;
+        float dx = player.position.x - rb.position.x;
+        float standDistance = (minAttackDistance + attackRange) * 0.5f;
+        float leftTarget = player.position.x - standDistance;
+        float rightTarget = player.position.x + standDistance;
 
-        if (Mathf.Abs(dx) > 0.05f)
-        {
-            UpdateFacing(dx > 0f ? 1 : -1);
-        }
+        // Chon phia co du cho dung chem trong pham vi.
+        bool leftValid = leftTarget >= LeftLimit && leftTarget <= RightLimit;
+        bool rightValid = rightTarget >= LeftLimit && rightTarget <= RightLimit;
+        float targetX;
 
-        // Khoang cach dung chem Player
-        float standDistance =
-            (minAttackDistance + attackRange) * 0.5f;
+        if (leftValid && rightValid)
+            targetX = facingDirection > 0 ? leftTarget : rightTarget;
+        else if (leftValid)
+            targetX = leftTarget;
+        else if (rightValid)
+            targetX = rightTarget;
+        else if (player.position.x < LeftLimit)
+            targetX = LeftLimit;
+        else if (player.position.x > RightLimit)
+            targetX = RightLimit;
+        else
+            targetX = player.position.x - LeftLimit >= RightLimit - player.position.x
+                ? LeftLimit : RightLimit;
 
         Vector2 target = new Vector2(
-            player.position.x -
-            facingDirection * standDistance,
-
+            Mathf.Clamp(targetX, LeftLimit, RightLimit),
             player.position.y + hoverOffsetY
         );
 
-        Vector2 next = Vector2.MoveTowards(
-            rb.position,
-            target,
-            Mathf.Max(0f, chaseSpeed) *
-            Time.fixedDeltaTime
-        );
-
+        Vector2 next = Vector2.MoveTowards(rb.position, target,
+            Mathf.Max(0f, chaseSpeed) * Time.fixedDeltaTime);
+        next.x = Mathf.Clamp(next.x, LeftLimit, RightLimit);
         rb.MovePosition(next);
 
-        SetMoving(true);
+        if (Mathf.Abs(dx) > 0.05f)
+            UpdateFacing(dx > 0f ? 1 : -1);
+
+        SetMoving(Vector2.Distance(next, rb.position) > 0.001f);
     }
 
     // ==============================
@@ -394,6 +527,8 @@ public class GhostReaperAI : MonoBehaviour
         // Doi den frame chem
         yield return new WaitForSeconds(delay);
 
+        if (!isDead) PlaySound(attackSound, attackVolume);
+
         float activeTime = Mathf.Clamp(
             hitboxDuration,
             0f,
@@ -453,24 +588,39 @@ public class GhostReaperAI : MonoBehaviour
     // BAT VA TAT ATTACK HITBOX
     // ==============================
 
-    private void EnableAttackHitbox()
-    {
-        if (attackHitbox == null || isDead)
-            return;
+    
 
-        Vector3 pos =
-            attackHitbox.transform.localPosition;
+private void EnableAttackHitbox()
+{
+    if (attackHitbox == null || isDead || player == null)
+        return;
 
-        // Dua hitbox ve phia Player
-        pos.x = Mathf.Abs(pos.x) *
-            facingDirection;
+    // Xac dinh huong Player
+    int direction = player.position.x >= rb.position.x
+        ? 1 : -1;
 
-        attackHitbox.transform.localPosition = pos;
+    UpdateFacing(direction);
 
-        attackHitbox.SetActive(true);
+    // Dat Hitbox ve phia Player theo toa do the gioi
+    Vector3 pos = attackHitbox.transform.position;
 
-        Debug.Log("GHOST: Hitbox da duoc bat!");
-    }
+    pos.x = rb.position.x + direction * 0.9f;
+    pos.y = rb.position.y;
+
+    attackHitbox.transform.position = pos;
+
+    // Loai bo do lech cua Collider
+    Collider2D col = attackHitbox.GetComponent<Collider2D>();
+
+    if (col != null)
+        col.offset = Vector2.zero;
+
+    attackHitbox.SetActive(true);
+
+    Debug.Log("GHOST: Hitbox direction = " + direction);
+}
+
+
 
     private void DisableAttackHitbox()
     {
@@ -482,6 +632,7 @@ public class GhostReaperAI : MonoBehaviour
 
     private void OnDisable()
     {
+        StopGhostAudio();
         DisableAttackHitbox();
     }
 
@@ -552,6 +703,10 @@ public class GhostReaperAI : MonoBehaviour
         {
             Die();
         }
+        else
+        {
+            PlaySound(hurtSound, hurtVolume);
+        }
     }
 
     // ==============================
@@ -565,6 +720,7 @@ public class GhostReaperAI : MonoBehaviour
 
     isDead = true;
     isAttacking = false;
+    PlayDeathSound();
 
     StopAllCoroutines();
 
@@ -640,17 +796,14 @@ private void TestDeath()
             )
             : transform.position;
 
-        float distance =
-            Mathf.Max(0f, patrolDistance);
-
         // Duong tuan tra
         Gizmos.color = Color.cyan;
 
         Vector3 left = center +
-            Vector3.left * distance;
+            Vector3.left * Mathf.Max(0f, leftRange);
 
         Vector3 right = center +
-            Vector3.right * distance;
+            Vector3.right * Mathf.Max(0f, rightRange);
 
         Gizmos.DrawLine(left, right);
 

@@ -1,4 +1,3 @@
-
 using System.Collections;
 using UnityEngine;
 
@@ -43,7 +42,17 @@ public class BatAI : MonoBehaviour
 
     [Header("Debug")]
     [SerializeField] private bool showDebug = true;
+    [Header("Audio")]
+    [SerializeField] private AudioSource patrolSound;
+    [SerializeField] private AudioSource attackSound;
+    [SerializeField] private AudioSource deathSound;
 
+    [SerializeField] private float patrolVolume = 0.15f;
+    [SerializeField] private float attackVolume = 0.5f;
+    [SerializeField] private float deathVolume = 0.4f;
+
+    [SerializeField] private float minSoundDistance = 2f;
+    [SerializeField] private float maxSoundDistance = 12f;
     private Rigidbody2D rb;
     private Animator animator;
     private SpriteRenderer spriteRenderer;
@@ -58,6 +67,7 @@ public class BatAI : MonoBehaviour
     private bool isAttacking;
     private bool isChasing;
     private bool isDead;
+    private bool deathAudioPlayed;
 
     private Coroutine attackRoutine;
     private Collider2D playerBody;
@@ -99,6 +109,11 @@ public class BatAI : MonoBehaviour
         rb.bodyType = RigidbodyType2D.Kinematic;
         rb.gravityScale = 0f;
 
+        ConfigureAudio(patrolSound, true);
+        ConfigureAudio(attackSound, false);
+        ConfigureAudio(deathSound, false);
+        if (patrolSound != null) patrolSound.volume = 0f;
+
         if (attackHitbox != null)
         {
             attackHitbox.SetActive(false);
@@ -137,6 +152,97 @@ public class BatAI : MonoBehaviour
                 this
             );
         }
+    }
+
+    private void ConfigureAudio(AudioSource source, bool loop)
+    {
+        if (source == null) return;
+        source.playOnAwake = false;
+        source.loop = loop;
+        source.spatialBlend = 0f;
+        source.Stop();
+    }
+
+    private float SoundFactor()
+    {
+        if (player == null) return 0f;
+        float distance = Vector2.Distance(transform.position, PlayerBounds().center);
+        float min = Mathf.Max(0f, minSoundDistance);
+        float max = Mathf.Max(min + 0.01f, maxSoundDistance);
+        return 1f - Mathf.InverseLerp(min, max, distance);
+    }
+
+    private void Update()
+    {
+        if (isDead) return;
+        float factor = SoundFactor();
+        if (patrolSound != null)
+        {
+            patrolSound.volume = Mathf.MoveTowards(patrolSound.volume,
+                isAttacking ? 0f : Mathf.Clamp01(patrolVolume * factor),
+                2f * Time.deltaTime);
+            if (!isAttacking && factor > 0f && patrolSound.clip != null)
+            {
+                if (!patrolSound.isPlaying) patrolSound.Play();
+            }
+            else if (patrolSound.volume <= 0.001f)
+                patrolSound.Stop();
+        }
+        if (attackSound != null)
+            attackSound.volume = Mathf.Clamp01(attackVolume * factor);
+    }
+
+    private void PlayAttackSound()
+    {
+        if (patrolSound != null)
+        {
+            patrolSound.Stop();
+            patrolSound.volume = 0f;
+        }
+        if (attackSound == null || attackSound.clip == null) return;
+        attackSound.volume = Mathf.Clamp01(attackVolume * SoundFactor());
+        attackSound.Play();
+    }
+
+    private void LateUpdate()
+    {
+        if (animator == null || deathAudioPlayed) return;
+        if (animator.GetCurrentAnimatorStateInfo(0).IsName("Dead"))
+        {
+            isDead = true;
+            isChasing = false;
+            isAttacking = false;
+            StopAllCoroutines();
+            attackRoutine = null;
+            if (attackHitbox != null) attackHitbox.SetActive(false);
+            Debug.Log("BAT: DA PHAT HIEN ANIMATION DEAD!", this);
+            PlayDeathSound();
+        }
+    }
+
+    public void PlayDeathSound()
+    {
+        if (deathAudioPlayed) return;
+        if (patrolSound != null) patrolSound.Stop();
+        if (attackSound != null) attackSound.Stop();
+        if (deathSound == null || deathSound.clip == null)
+        {
+            Debug.LogError("BAT: THIEU AM THANH CHET!", this);
+            return;
+        }
+        deathAudioPlayed = true;
+        GameObject audioObject = new GameObject("BatDeathAudio");
+        audioObject.transform.position = transform.position;
+        AudioSource source = audioObject.AddComponent<AudioSource>();
+        source.clip = deathSound.clip;
+        source.volume = Mathf.Clamp01(deathVolume);
+        source.spatialBlend = 0f;
+        source.loop = false;
+        source.playOnAwake = false;
+        source.pitch = 1f;
+        source.Play();
+        Debug.Log("BAT: DA PHAT AM THANH CHET!", this);
+        Destroy(audioObject, source.clip.length + 0.2f);
     }
 
     private void FixedUpdate()
@@ -308,6 +414,7 @@ public class BatAI : MonoBehaviour
     private IEnumerator Attack()
     {
         isAttacking = true;
+        PlayAttackSound();
 
         // Lao xuong gan Player truoc khi phat animation can.
         float elapsed = 0f;
@@ -411,30 +518,23 @@ public class BatAI : MonoBehaviour
     }
 
     public void TakeDamage(int damage)
+{
+    if (isDead || damage <= 0)
+        return;
+
+    currentHealth -= damage;
+
+    Debug.Log("BAT HP: " + currentHealth);
+
+    if (currentHealth <= 0)
     {
-        if (isDead || damage <= 0)
-            return;
-
-        currentHealth -= damage;
-
-        if (showDebug)
-        {
-            Debug.Log(
-                $"BAT NHAN SAT THUONG: {damage}" +
-                $" | HP: {currentHealth}",
-                this
-            );
-        }
-
-        if (currentHealth <= 0)
-        {
-            Die();
-        }
-        else if (animator != null)
-        {
-            animator.SetTrigger("Hurt");
-        }
+        Die();
     }
+    else if (animator != null)
+    {
+        animator.SetTrigger("Hurt");
+    }
+}
 
     private void Die()
     {
@@ -442,6 +542,13 @@ public class BatAI : MonoBehaviour
             return;
 
         isDead = true;
+
+        Debug.Log("BAT: DA GOI HAM DIE!");
+
+        PlayDeathSound();
+
+        Debug.Log("BAT: DA CHAY QUA PLAY DEATH SOUND!");
+
         isChasing = false;
 
         if (attackRoutine != null)
@@ -469,9 +576,19 @@ public class BatAI : MonoBehaviour
 
         Destroy(gameObject, deathDuration);
     }
+    [ContextMenu("Test Death")]
+private void TestDeath()
+{
+    if (Application.isPlaying)
+    {
+        Die();
+    }
+}
 
     private void OnDisable()
     {
+        if (patrolSound != null) patrolSound.Stop();
+        if (attackSound != null) attackSound.Stop();
         if (attackHitbox != null)
         {
             attackHitbox.SetActive(false);

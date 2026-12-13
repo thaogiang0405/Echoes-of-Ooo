@@ -19,6 +19,12 @@ public class ElevatorPressureButton : MonoBehaviour
     [Header("Delay")]
     [SerializeField] private float elevatorDelay = 1f;
 
+    [Header("Audio")]
+    [SerializeField] private AudioSource switchSound;
+
+    [SerializeField, Range(0f, 1f)]
+    private float switchVolume = 0.6f;
+
     private BoxCollider2D triggerZone;
     private bool isPressed = false;
 
@@ -29,6 +35,19 @@ public class ElevatorPressureButton : MonoBehaviour
 
         if (buttonAnimator == null)
             buttonAnimator = GetComponent<Animator>();
+
+        // Tu dong tim Audio Source
+        if (switchSound == null)
+            switchSound = GetComponentInChildren<AudioSource>();
+
+        // Cau hinh am thanh
+        if (switchSound != null)
+        {
+            switchSound.playOnAwake = false;
+            switchSound.loop = false;
+            switchSound.spatialBlend = 0f;
+            switchSound.volume = 1f;
+        }
     }
 
     private void OnTriggerEnter2D(Collider2D other)
@@ -83,10 +102,26 @@ public class ElevatorPressureButton : MonoBehaviour
         if (buttonAnimator != null)
             buttonAnimator.SetTrigger("Press");
 
+        // Phat am thanh cong tac
+        PlaySwitchSound();
+
         Debug.Log("BUTTON: Da nhan nut!");
 
         // Doi mot luc roi moi chay thang may
         StartCoroutine(StartElevatorAfterDelay());
+    }
+
+    private void PlaySwitchSound()
+    {
+        if (switchSound == null || switchSound.clip == null)
+            return;
+
+        switchSound.PlayOneShot(
+            switchSound.clip,
+            switchVolume
+        );
+
+        Debug.Log("BUTTON: Da phat am thanh!");
     }
 
     private IEnumerator StartElevatorAfterDelay()
