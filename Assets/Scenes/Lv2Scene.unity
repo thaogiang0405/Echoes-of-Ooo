@@ -5535,6 +5535,11 @@ Transform:
   - {fileID: 2116403095}
   m_Father: {fileID: 1858120749}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &445670628 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 672539868748358026, guid: 4abaf7a8b6adc624eab868700311672e, type: 3}
+  m_PrefabInstance: {fileID: 1847645041}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &453856977
 GameObject:
   m_ObjectHideFlags: 0
@@ -5664,11 +5669,6 @@ AudioSource:
     m_PreInfinity: 2
     m_PostInfinity: 2
     m_RotationOrder: 4
---- !u!1 &445670628 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 672539868748358026, guid: 4abaf7a8b6adc624eab868700311672e, type: 3}
-  m_PrefabInstance: {fileID: 1847645041}
-  m_PrefabAsset: {fileID: 0}
 --- !u!1 &457799718
 GameObject:
   m_ObjectHideFlags: 0
@@ -7032,7 +7032,7 @@ Transform:
   m_GameObject: {fileID: 519420028}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -28.985891, y: -7.9869995, z: -10}
+  m_LocalPosition: {x: -27.356918, y: -7.999419, z: -10}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -7245,7 +7245,7 @@ MonoBehaviour:
       m_Calls: []
   m_text: "C\u1ED4NG \u0110ANG B\u1ECA KH\xD3A!"
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 88d604848ed0aac4d9f8cb05d56a5a61, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
@@ -7312,7 +7312,7 @@ MonoBehaviour:
   m_margin: {x: 0, y: 0, z: 0, w: 0}
   m_isUsingLegacyAnimationComponent: 0
   m_isVolumetricText: 0
-  m_hasFontAssetChanged: 0
+  m_hasFontAssetChanged: 1
   m_baseMaterial: {fileID: 0}
   m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
 --- !u!222 &539218737
@@ -7401,6 +7401,11 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 1.5848575, y: 0.33864367}
   m_EdgeRadius: 0
+--- !u!1 &552343327 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 6049408739756657056, guid: 4abaf7a8b6adc624eab868700311672e, type: 3}
+  m_PrefabInstance: {fileID: 1847645041}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &557041747
 GameObject:
   m_ObjectHideFlags: 0
@@ -7530,11 +7535,6 @@ Transform:
   m_Children: []
   m_Father: {fileID: 246522875}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!1 &552343327 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 6049408739756657056, guid: 4abaf7a8b6adc624eab868700311672e, type: 3}
-  m_PrefabInstance: {fileID: 1847645041}
-  m_PrefabAsset: {fileID: 0}
 --- !u!1 &564643412
 GameObject:
   m_ObjectHideFlags: 0
@@ -7637,7 +7637,7 @@ Transform:
   m_GameObject: {fileID: 564643412}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -22.9, y: -8.3, z: -10}
+  m_LocalPosition: {x: -51.3, y: -9, z: -10}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -14281,7 +14281,7 @@ Transform:
   m_GameObject: {fileID: 1102410087}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -22.9, y: -8.3, z: 0}
+  m_LocalPosition: {x: -51.3, y: -9, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -23795,7 +23795,7 @@ MonoBehaviour:
       m_Calls: []
   m_text: "H\xE3y t\xECm ch\xECa kh\xF3a trong r\u01B0\u01A1ng kho b\xE1u."
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 88d604848ed0aac4d9f8cb05d56a5a61, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
@@ -23862,7 +23862,7 @@ MonoBehaviour:
   m_margin: {x: 0, y: 0, z: 0, w: 0}
   m_isUsingLegacyAnimationComponent: 0
   m_isVolumetricText: 0
-  m_hasFontAssetChanged: 0
+  m_hasFontAssetChanged: 1
   m_baseMaterial: {fileID: 0}
   m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
 --- !u!222 &1977022052

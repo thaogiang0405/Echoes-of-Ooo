@@ -1,0 +1,460 @@
+fileFormatVersion: 2
+guid: d0352ca46738eec45904a2a2e08fe6f6
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7899737846856229172
+    second: boder-ending_0
+  - first:
+      213: 8936688718252449615
+    second: boder-ending_1
+  - first:
+      213: -832416254670586010
+    second: boder-ending_2
+  - first:
+      213: -2306178788787512242
+    second: boder-ending_3
+  - first:
+      213: 1549303878322119302
+    second: boder-ending_4
+  - first:
+      213: -3236589170245021683
+    second: boder-ending_5
+  - first:
+      213: -6453764462446650167
+    second: boder-ending_6
+  - first:
+      213: -3057983730218656716
+    second: boder-ending_7
+  - first:
+      213: -5023325417552869915
+    second: boder-ending_8
+  - first:
+      213: 3333968910526228556
+    second: boder-ending_9
+  - first:
+      213: -5191548250014419726
+    second: boder-ending_10
+  - first:
+      213: -7849050050006693282
+    second: boder-ending_11
+  - first:
+      213: -1922495601345941457
+    second: boder-ending_12
+  - first:
+      213: -5275199273434876828
+    second: boder-ending_13
+  - first:
+      213: 9193326397142212318
+    second: boder-ending_14
+  - first:
+      213: 494275424658355012
+    second: boder-ending_15
+  - first:
+      213: 8950780651107442371
+    second: boder-ending_16
+  - first:
+      213: -2661671608531501899
+    second: boder-ending_17
+  - first:
+      213: 8507176468665231032
+    second: boder-ending_18
+  - first:
+      213: 711584937412857154
+    second: boder-ending_19
+  - first:
+      213: -3751508649729555073
+    second: boder-ending_20
+  - first:
+      213: 1877045438433649667
+    second: boder-ending_21
+  - first:
+      213: 622066108553022314
+    second: boder-ending_22
+  - first:
+      213: -2414254414429489201
+    second: boder-ending_23
+  - first:
+      213: 7980693541128728849
+    second: boder-ending_24
+  - first:
+      213: -208708704100589807
+    second: boder-ending_25
+  - first:
+      213: -8119800074509903857
+    second: boder-ending_26
+  - first:
+      213: 3255324341092583710
+    second: boder-ending_27
+  - first:
+      213: -6765051300707412463
+    second: boder-ending_28
+  - first:
+      213: -9172873826186910383
+    second: boder-ending_29
+  - first:
+      213: 2776280619919769515
+    second: boder-ending_30
+  - first:
+      213: 5379259659902441717
+    second: boder-ending_31
+  - first:
+      213: -7126812595687644443
+    second: boder-ending_32
+  - first:
+      213: -4733071112995265524
+    second: boder-ending_33
+  - first:
+      213: -1629910930221757237
+    second: boder-ending_34
+  - first:
+      213: -4556987514528382093
+    second: boder-ending_35
+  - first:
+      213: -452871022548620715
+    second: boder-ending_36
+  - first:
+      213: 1883039939701033032
+    second: boder-ending_37
+  - first:
+      213: 6925970757270669896
+    second: boder-ending_38
+  - first:
+      213: -4511901789627494130
+    second: boder-ending_39
+  - first:
+      213: -459045096008852791
+    second: boder-ending_40
+  - first:
+      213: -1955163002210328362
+    second: boder-ending_41
+  - first:
+      213: -3012052780947239667
+    second: boder-ending_42
+  - first:
+      213: -8483868090417812360
+    second: boder-ending_43
+  - first:
+      213: -1339833497503557738
+    second: boder-ending_44
+  - first:
+      213: -6608559847030589616
+    second: boder-ending_45
+  - first:
+      213: -6950140594496026787
+    second: boder-ending_46
+  - first:
+      213: -644088984158587495
+    second: boder-ending_47
+  - first:
+      213: 2235915244777056265
+    second: boder-ending_48
+  - first:
+      213: 1677311877781722326
+    second: boder-ending_49
+  - first:
+      213: -1474015679632145616
+    second: boder-ending_50
+  - first:
+      213: 8772129710760787841
+    second: boder-ending_51
+  - first:
+      213: 8527106610577036646
+    second: boder-ending_52
+  - first:
+      213: -3004926775126891172
+    second: boder-ending_53
+  - first:
+      213: 4972120086538592548
+    second: boder-ending_54
+  - first:
+      213: -2248516128912459854
+    second: boder-ending_55
+  - first:
+      213: -7189865355652185808
+    second: boder-ending_56
+  - first:
+      213: 6503306595677544019
+    second: boder-ending_57
+  - first:
+      213: -395836272522040142
+    second: boder-ending_58
+  - first:
+      213: 6309435645243168672
+    second: boder-ending_59
+  - first:
+      213: 7339623479215796952
+    second: boder-ending_60
+  - first:
+      213: 5601405740717115689
+    second: boder-ending_61
+  - first:
+      213: 5367411420972706602
+    second: boder-ending_62
+  - first:
+      213: 4267858638341025846
+    second: boder-ending_63
+  - first:
+      213: -3511471344001908812
+    second: boder-ending_64
+  - first:
+      213: 2558973148451812302
+    second: boder-ending_65
+  - first:
+      213: 6255371886048979727
+    second: boder-ending_66
+  - first:
+      213: 6446089585006191771
+    second: boder-ending_67
+  - first:
+      213: -2390962061825845655
+    second: boder-ending_68
+  - first:
+      213: -5535352863889897901
+    second: boder-ending_69
+  - first:
+      213: 134941520096278478
+    second: boder-ending_70
+  - first:
+      213: 5461702984124803746
+    second: boder-ending_71
+  - first:
+      213: 6394216579625641999
+    second: boder-ending_72
+  - first:
+      213: 8618834708260233562
+    second: boder-ending_73
+  - first:
+      213: 8677839909675044129
+    second: boder-ending_74
+  - first:
+      213: -147738873746074208
+    second: boder-ending_75
+  - first:
+      213: -5855378243725756084
+    second: boder-ending_76
+  - first:
+      213: 950580997162647195
+    second: boder-ending_77
+  - first:
+      213: 241523108712210151
+    second: boder-ending_78
+  - first:
+      213: -2791874123668330763
+    second: boder-ending_79
+  - first:
+      213: 3921391056625096127
+    second: boder-ending_80
+  - first:
+      213: 659031551251938520
+    second: boder-ending_81
+  - first:
+      213: 309606056976630605
+    second: boder-ending_82
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: boder-ending_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 634
+        width: 1086
+        height: 90
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 431239497b181ad60800000000000000
+      internalID: 7899737846856229172
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boder-ending_1
+      rect:
+        serializedVersion: 2
+        x: 1086
+        y: 628
+        width: 1086
+        height: 96
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4f9da76a0f750c70800000000000000
+      internalID: 8936688718252449615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boder-ending_2
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1086
+        height: 78
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66f3913a3d9a274f0800000000000000
+      internalID: -832416254670586010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boder-ending_3
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 197
+        width: 2129
+        height: 329
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4c97c93c9eceffd0800000000000000
+      internalID: -2306178788787512242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 4c4382f038ea01645a83fa3ac3139f29
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":2.0,"y":2.0},"gridSpriteSize":{"x":1086.0,"y":362.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      boder-ending_0: 7899737846856229172
+      boder-ending_1: 8936688718252449615
+      boder-ending_2: -832416254670586010
+      boder-ending_3: -2306178788787512242
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
